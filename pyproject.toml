@@ -5,27 +5,27 @@ description = "Local web app that tailors ATS-friendly CVs and cover letters for
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "anthropic>=2.6.0,<3",
-    "fastapi>=0.162.2",
-    "uvicorn[standard]>=0.54",
-    "sse-starlette>=3.7.0",
-    "sqlmodel>=0.0.48",
+    "anthropic>=2.17.0,<3",
+    "fastapi>=0.165.2",
+    "uvicorn[standard]>=0.55.0",
+    "sse-starlette>=3.7.1",
+    "sqlmodel>=0.0.50",
     "alembic>=1.20",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "extruct>=0.18",
-    "trafilatura>=2.3",
+    "trafilatura>=2.4.0",
     "lingua-language-detector>=2.2",
-    "rapidfuzz>=3.14",
+    "rapidfuzz>=3.14.7",
     "fastembed>=0.9.1,<0.10",
-    "pypdf>=7.0.0",
+    "pypdf>=7.2.0",
 ]
 
 [dependency-groups]
 dev = [
     "pytest>=8.4",
-    "pytest-asyncio>=1.2",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=6",
-    "ruff>=0.17.4",
+    "ruff>=0.17.6",
 ]
 
 [build-system]
