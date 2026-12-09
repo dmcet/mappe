@@ -13,6 +13,7 @@ import {
   groupResults,
   hasRole,
   rankingText,
+  sectorsOf,
   salaryText,
   toggleRole,
   workMode,
@@ -166,6 +167,34 @@ describe("search page", () => {
     expect(screen.queryByLabelText("apply")).not.toBeInTheDocument();
     expect(screen.getByText("Open listing →")).toHaveAttribute("href", "https://example.com/job");
     expect(screen.getByText("Dismiss")).toBeInTheDocument();
+  });
+
+  it("filters company career pages by sector", async () => {
+    const company = (id: number, title: string, sector: string) =>
+      item(hit({ id, title, source: "companies", source_label: "Company career pages", tags: [sector] }));
+    const withSectors = {
+      ...detail,
+      results: [company(1, "Clerk at a bank", "Banking"), company(2, "Clerk at a city", "Authorities"), item(hit({ id: 3, title: "From a portal" }))],
+    };
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) =>
+        new Response(JSON.stringify(url.startsWith("/api/searches/7") ? withSectors : []), { status: 200 }),
+      ),
+    );
+    render(
+      <MemoryRouter initialEntries={["/search?id=7"]}>
+        <SearchPage />
+      </MemoryRouter>,
+    );
+    expect(await screen.findByText("Clerk at a bank")).toBeInTheDocument();
+    expect(sectorsOf(withSectors.results)).toEqual(["Authorities", "Banking"]);
+    fireEvent.change(screen.getByLabelText("Sector"), { target: { value: "Banking" } });
+    expect(screen.getByText("Clerk at a bank")).toBeInTheDocument();
+    expect(screen.queryByText("Clerk at a city")).not.toBeInTheDocument();
+    expect(screen.queryByText("From a portal")).not.toBeInTheDocument();
+    fireEvent.change(screen.getByLabelText("Sector"), { target: { value: "" } });
+    expect(screen.getByText("From a portal")).toBeInTheDocument();
   });
 
   it("offers the full export once listings have applications", () => {

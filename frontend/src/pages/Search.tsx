@@ -61,6 +61,16 @@ export function groupResults(results: SearchResultItem[], shown: Set<HiddenReaso
   return { visible, counts };
 }
 
+/** The sector of a listing from a company career page (its only tag), else null. */
+export const sectorOf = (item: SearchResultItem): string | null =>
+  item.hit.source === "companies" ? (item.hit.tags[0] ?? null) : null;
+
+/** The sectors among the results, by name. */
+export function sectorsOf(results: SearchResultItem[]): string[] {
+  const names = new Set(results.map(sectorOf).filter((s): s is string => s !== null));
+  return [...names].sort((a, b) => a.localeCompare(b, "de"));
+}
+
 export function rankingText(r: SearchDetail["ranking"]): string {
   if (r.semantic) {
     const reused = r.reused ? `, ${r.reused} from earlier searches` : "";
@@ -255,11 +265,16 @@ function Results({
   const [selected, setSelected] = useState<Set<number>>(new Set());
   const action = useAction();
   const navigate = useNavigate();
-  const { visible, counts } = useMemo(
+  const { visible: grouped, counts } = useMemo(
     () => groupResults(search.results, shown),
     [search.results, shown],
   );
   useEffect(() => setSelected(new Set()), [search.id]);
+  // Company career pages carry their employer's sector: show one sector only, if wanted.
+  const [sector, setSector] = useState("");
+  useEffect(() => setSector(""), [search.id]);
+  const sectors = useMemo(() => sectorsOf(grouped), [grouped]);
+  const visible = sector ? grouped.filter((r) => sectorOf(r) === sector) : grouped;
 
   const toggle = (set: Set<number>, id: number) => {
     const next = new Set(set);
@@ -296,6 +311,19 @@ function Results({
         <span className="muted">
           {visible.length} shown{search.new > 0 && ` · ${search.new} new`}
         </span>
+        {sectors.length > 1 && (
+          <label className="check">
+            Sector
+            <select value={sector} onChange={(e) => setSector(e.target.value)}>
+              <option value="">all</option>
+              {sectors.map((s) => (
+                <option key={s} value={s}>
+                  {s}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         {HIDDEN_ORDER.filter((r) => counts[r]).map((reason) => (
           <label key={reason} className="check">
             <input
