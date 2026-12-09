@@ -23,8 +23,8 @@ semantic ranking (scheduled searches are not built).
   forgotten. A search that finds the index older than `refresh_hours` starts a run and does
   not wait for it. State and failures: `GET /api/search/feeds`; by hand:
   `POST /api/search/feeds/refresh`. Demo mode fills the index from `samples/companies.json`.
-  A real run over all feeds takes several minutes (80 feeds: 24 s). Not built: a filter by
-  sector on the search page (the sector is a tag on each hit).
+  A real run over all feeds takes several minutes (80 feeds: 24 s). The results can be narrowed
+  to one sector of employers (the sector is a tag on each hit; the filter is in the browser).
 - Titles are chips (the CV's titles, on by default, plus the user's own); places and remote
   come from the requirements form, so there is one place to enter cities. Each city has its
   own radius (`"Nürnberg (30 km), Fürth (10 km)"` in the `location` requirement; without one,
