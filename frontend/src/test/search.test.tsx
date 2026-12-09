@@ -145,6 +145,28 @@ describe("search page", () => {
     expect(screen.queryByText(/Export with/)).not.toBeInTheDocument();
   });
 
+  it("links to the listing instead of offering to apply in job-search-only mode", async () => {
+    const status = {
+      jobs: [],
+      queued: [],
+      waiting_for_you: [],
+      demo: false,
+      search_only: true,
+      costs: { total_usd: 0, today_usd: 0, limit_per_run_usd: 2 },
+    };
+    render(
+      <LiveContext.Provider value={{ status, connected: true, version: () => 0 }}>
+        <MemoryRouter initialEntries={["/search?id=7"]}>
+          <SearchPage />
+        </MemoryRouter>
+      </LiveContext.Provider>,
+    );
+    expect(await screen.findByText("Backend Engineer")).toBeInTheDocument();
+    expect(screen.queryByLabelText("apply")).not.toBeInTheDocument();
+    expect(screen.getByText("Open listing →")).toHaveAttribute("href", "https://example.com/job");
+    expect(screen.getByText("Dismiss")).toBeInTheDocument();
+  });
+
   it("offers the full export once listings have applications", () => {
     const applied = {
       ...detail,

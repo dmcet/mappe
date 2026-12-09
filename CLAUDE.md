@@ -71,6 +71,9 @@ Python; Claude is only used for reasoning workloads").
 - **Fact safety**: every generated bullet cites CV fact IDs (e.g. `pos2.resp3`); the fact
   check (`checks/facts.py`) must stay strict. Nothing outside the parsed CV may appear in output.
 - **Job search never calls Claude.** Ranking is Python + the local embedding model.
+- **Job-search-only mode** (`APP_SEARCH_ONLY=1`): no run is created, continued or resumed.
+  `Engine.enqueue` is the last line of defence; routes that start or continue a run call
+  `require_pipeline()` (`web/deps.py`).
 - **Demo mode** (`APP_DEMO=1`): every Claude step needs a canned answer in `llm/demo.py`,
   and job search uses `search/samples/*.json`. Add both when adding a step or a source.
 - Schema changes need a new Alembic migration in `mappe/migrations/versions/`.

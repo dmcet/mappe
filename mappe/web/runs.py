@@ -18,7 +18,7 @@ from mappe.runner import aborts
 from mappe.runner.engine import InvalidTransition, run_title, set_status
 from mappe.runner.states import WORKING, CVStatus, RunStatus
 from mappe.steps.final import DocumentEdit, bundle, final_draft, save_user_draft
-from mappe.web.deps import SessionDep, engine_of, remove_run
+from mappe.web.deps import SessionDep, engine_of, remove_run, require_pipeline
 from mappe.web.live import MODEL_NAMES
 from mappe.web.pipeline import pipeline
 
@@ -49,6 +49,8 @@ def _get(session: Session, run_id: int) -> Run:
 
 def _resume(request: Request, session: Session, run: Run, target: RunStatus) -> dict:
     """Move a run out of a user gate and hand it back to the engine."""
+    if target in WORKING:
+        require_pipeline()
     try:
         set_status(session, run, target)
     except InvalidTransition as exc:
@@ -182,6 +184,7 @@ def start_runs(
     requirements: list[Requirement],
 ) -> list[Run]:
     """Create one run per (url, text) and queue them. With text, the fetch step is skipped."""
+    require_pipeline()
     reqs = [r.model_dump(mode="json") for r in requirements]
     runs = [
         Run(cv_id=cv.id, listing_url=url, listing_text=text, requirements=reqs)  # type: ignore[arg-type]

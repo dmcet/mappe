@@ -66,6 +66,8 @@ created
 
 CV parsing is a separate, per-CV flow (`parsing → waiting_for_confirmation → confirmed`); runs can only be created with a confirmed CV.
 
+**Job-search-only mode** (`APP_SEARCH_ONLY=1`): the engine queues no runs, neither new ones nor those interrupted in a working status (they continue when the app starts without the flag), and the API refuses to create or continue one with 409. CV jobs and the job search are untouched.
+
 **Live status:** steps emit events (`step_started`, `step_progress`, `iteration_result`, `step_finished`, `usage`) into an `events` table; the SSE endpoint streams them to the browser.
 
 ## 4. Steps: Python vs. Claude

@@ -1,6 +1,6 @@
 import { Button, GlassCard, GradientText } from "performative-ui";
 import { useEffect, useState } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, Navigate, useNavigate } from "react-router";
 import { api } from "../api";
 import { MiniPipeline } from "../components/Pipeline";
 import {
@@ -140,6 +140,10 @@ export function Dashboard() {
   const { version, status } = useLive();
   const runs = useResource(() => api.runs(), [version("any")]);
   const waiting = status?.waiting_for_you ?? [];
+  const searchOnly = status?.search_only ?? false;
+
+  // Job search only and nothing to show here: the search is the start page.
+  if (searchOnly && runs.data && runs.data.length === 0) return <Navigate to="/search" replace />;
 
   return (
     <div className="page">
@@ -176,7 +180,16 @@ export function Dashboard() {
             ))}
           </div>
         </div>
-        <NewApplication onCreated={runs.reload} />
+        {searchOnly ? (
+          <Section title="Job search only" eyebrow="Switched off">
+            <p>
+              New applications can't be started in this mode, and paused ones stay as they are.{" "}
+              <Link to="/search">Find jobs →</Link>
+            </p>
+          </Section>
+        ) : (
+          <NewApplication onCreated={runs.reload} />
+        )}
       </div>
     </div>
   );

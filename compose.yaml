@@ -11,6 +11,7 @@ services:
     environment:
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}   # not needed with APP_DEMO=1
       APP_DEMO: ${APP_DEMO:-0}
+      APP_SEARCH_ONLY: ${APP_SEARCH_ONLY:-0}   # 1 = job search only, no applications
       APP_DEMO_DELAY: ${APP_DEMO_DELAY:-0}  # seconds per sample "Claude call" in demo mode
     volumes:
       - data:/data
