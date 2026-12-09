@@ -103,6 +103,7 @@ def status_snapshot(request: Request, session: Session) -> dict:
             for r in sorted(gates, key=lambda r: r.updated_at)
         ],
         "demo": settings.demo,
+        "search_only": settings.search_only,
         "costs": {
             "total_usd": _sum(session),
             "today_usd": _sum(session, datetime.now(UTC).replace(hour=0, minute=0, second=0)),

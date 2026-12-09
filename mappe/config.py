@@ -60,6 +60,7 @@ class Settings:
     fetch: FetchConfig = field(default_factory=FetchConfig)
     demo: bool = False  # canned Claude responses, no API calls (APP_DEMO=1)
     demo_delay_s: float = 0.0  # pause per demo "Claude call" (APP_DEMO_DELAY), to see the status
+    search_only: bool = False  # job search only: no applications are built (APP_SEARCH_ONLY=1)
 
     @property
     def db_path(self) -> Path:
@@ -71,6 +72,10 @@ class Settings:
 
     def llm_for(self, step: str) -> StepLLMConfig:
         return self.llm_steps.get(step, self.llm_default)
+
+
+def _flag(name: str) -> bool:
+    return os.environ.get(name, "").strip().lower() in {"1", "true", "yes"}
 
 
 def load_settings(path: Path | None = None) -> Settings:
@@ -101,8 +106,9 @@ def load_settings(path: Path | None = None) -> Settings:
         llm_steps=llm_steps,
         search=SearchConfig(**search_raw),
         fetch=FetchConfig(**raw.get("fetch", {})),
-        demo=os.environ.get("APP_DEMO", "").strip().lower() in {"1", "true", "yes"},
+        demo=_flag("APP_DEMO"),
         demo_delay_s=float(os.environ.get("APP_DEMO_DELAY", "0") or 0),
+        search_only=_flag("APP_SEARCH_ONLY"),
     )
 
 

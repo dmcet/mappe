@@ -22,6 +22,11 @@ export function Shell({ children }: { children: ReactNode }) {
           Demo mode: Claude is not called, every CV and listing is sample data.
         </StickyBanner>
       )}
+      {status?.search_only && (
+        <StickyBanner className="demo-banner">
+          Job search only: applications are switched off. Start Mappe without APP_SEARCH_ONLY to build them.
+        </StickyBanner>
+      )}
       <header className="topbar">
         <div className="topbar__row">
           <NavLink to="/" className="brand">

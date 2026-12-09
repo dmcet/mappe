@@ -5,7 +5,7 @@ from __future__ import annotations
 import shutil
 from typing import Annotated
 
-from fastapi import Depends, Request
+from fastapi import Depends, HTTPException, Request
 from sqlmodel import Session, delete
 
 from mappe.config import get_settings
@@ -17,6 +17,14 @@ SessionDep = Annotated[Session, Depends(get_session)]
 
 def engine_of(request: Request) -> Engine:
     return request.app.state.engine
+
+
+def require_pipeline() -> None:
+    """Refuse to build applications in job-search-only mode (APP_SEARCH_ONLY=1)."""
+    if get_settings().search_only:
+        raise HTTPException(
+            409, "Mappe runs in job-search-only mode; applications are switched off"
+        )
 
 
 def remove_run(session: Session, run: Run) -> None:

@@ -121,6 +121,7 @@ function HitCard({
   const mode = workMode(hit);
   const applied = hit.status === "applied" && hit.run_id !== null;
   const dismissed = hit.status === "dismissed";
+  const searchOnly = useLive().status?.search_only ?? false;
   return (
     <GlassCard className={`hit${selected ? " hit--selected" : ""}${item.hidden ? " hit--hidden" : ""}`}>
       <div
@@ -169,7 +170,7 @@ function HitCard({
           </a>
           {hit.also_on.length > 0 && <> · also on {hit.also_on.join(", ")}</>}
           {reasons.basis === "title only" && <> · scored on the title only</>}
-          {!hit.full_text && <> · listing is fetched when you apply</>}
+          {!hit.full_text && !searchOnly && <> · listing is fetched when you apply</>}
         </p>
         <ErrorNote error={action.error} />
       </div>
@@ -178,10 +179,16 @@ function HitCard({
           <Link to={`/runs/${hit.run_id}`}>Application →</Link>
         ) : (
           <>
-            <label className="check">
-              <input type="checkbox" checked={selected} onChange={onToggle} disabled={dismissed} />
-              apply
-            </label>
+            {searchOnly ? (
+              <a href={hit.view_url} target="_blank" rel="noreferrer">
+                Open listing →
+              </a>
+            ) : (
+              <label className="check">
+                <input type="checkbox" checked={selected} onChange={onToggle} disabled={dismissed} />
+                apply
+              </label>
+            )}
             <Button
               variant="ghost"
               size="sm"

@@ -77,8 +77,13 @@ jobs:
       - name: Start the app in demo mode
         run: |
           docker run -d --name mappe-e2e -e APP_DEMO=1 -p 127.0.0.1:8123:8000 mappe:e2e
-          for i in $(seq 60); do curl -sf http://127.0.0.1:8123/health && exit 0; sleep 1; done
-          docker logs mappe-e2e; exit 1
+          docker run -d --name mappe-e2e-search-only -e APP_DEMO=1 -e APP_SEARCH_ONLY=1 \
+            -p 127.0.0.1:8124:8000 mappe:e2e
+          for i in $(seq 60); do
+            curl -sf http://127.0.0.1:8123/health && curl -sf http://127.0.0.1:8124/health && exit 0
+            sleep 1
+          done
+          docker logs mappe-e2e; docker logs mappe-e2e-search-only; exit 1
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -91,6 +96,7 @@ jobs:
         working-directory: frontend
         env:
           E2E_BASE_URL: http://127.0.0.1:8123
+          E2E_SEARCH_ONLY_URL: http://127.0.0.1:8124
         run: npm run e2e
       - name: E2E summary
         if: always()
@@ -106,7 +112,7 @@ jobs:
           PY
       - name: App logs
         if: failure()
-        run: docker logs mappe-e2e
+        run: docker logs mappe-e2e; docker logs mappe-e2e-search-only
       - uses: actions/upload-artifact@v7
         if: always()
         with:

@@ -72,6 +72,20 @@ APP_DEMO=1 APP_DEMO_DELAY=4 docker compose up -d --build
 `APP_DEMO_DELAY` (seconds) makes every sample "Claude call" take a while, so you can watch
 the live status. Leave it out for instant answers.
 
+### Job search only
+
+To use Mappe only for finding jobs, start it with `APP_SEARCH_ONLY=1`. No application can be
+started, by URL or from a search result, and applications that were under way are not
+resumed: they stay as they are and continue when Mappe starts without the flag. Earlier
+applications stay readable, with their downloads and exports.
+
+```bash
+APP_SEARCH_ONLY=1 docker compose up -d --build
+```
+
+The search itself never calls Claude. What still costs something is adding a CV: it is
+parsed once, and once it is confirmed Claude suggests other roles to search for.
+
 ## Using the app
 
 ### 1. Add your CV (once)
@@ -271,6 +285,7 @@ Environment variables:
 | `ANTHROPIC_API_KEY` | Claude API key (required unless `APP_DEMO=1`) |
 | `APP_DEMO` | `1` = demo mode with sample data, no API calls |
 | `APP_DEMO_DELAY` | seconds per sample "Claude call" in demo mode |
+| `APP_SEARCH_ONLY` | `1` = job search only: applications are switched off and not resumed |
 | `APP_DATA_DIR` | data directory (default `/data` in the container) |
 | `APP_CONFIG` | path to an alternative `config.toml` |
 
@@ -322,6 +337,13 @@ docker stop mappe-e2e
 ```
 
 `E2E_BASE_URL` points the tests at another server (default `http://127.0.0.1:8123`).
+The test of the job-search-only mode needs a second server and is skipped without it:
+
+```bash
+docker run -d --rm --name mappe-e2e-search-only -e APP_DEMO=1 -e APP_SEARCH_ONLY=1 \
+  -p 127.0.0.1:8124:8000 mappe:e2e
+E2E_SEARCH_ONLY_URL=http://127.0.0.1:8124 npm run e2e
+```
 
 CI (GitHub Actions, `.github/workflows/ci.yml`) runs on every pull request and push to `main`:
 ruff lint and format check, the same Docker test build and backend tests as above, with

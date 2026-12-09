@@ -51,6 +51,8 @@ export interface Status {
   queued: { kind: string; id: number }[];
   waiting_for_you: WaitingRun[];
   demo: boolean;
+  /** Job search only (APP_SEARCH_ONLY=1): no applications are built. */
+  search_only?: boolean;
   costs: { total_usd: number; today_usd: number; limit_per_run_usd: number };
   changed?: { runs: number[]; cvs: number[] };
 }

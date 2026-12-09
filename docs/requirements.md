@@ -16,6 +16,7 @@
 - As much work as possible is done in Python; Claude is only used for reasoning workloads. Everything deterministic (fetching, language detection, date math, skill matching, requirement checks, ATS checks, rendering, file handling) is performed in Python
 - The models sent to/received from the AI are as simple as possible: flat Pydantic models, lists of strings, max. 2 levels of nesting
 - Runs are persisted and resumable: a run waiting for user input survives container restarts
+- Job-search-only mode (`APP_SEARCH_ONLY=1`): only CVs and the job search work; no run is created, continued or resumed, so no tokens are spent on applications
 
 ### Input/Output
 - Inputs:

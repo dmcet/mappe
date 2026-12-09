@@ -35,6 +35,8 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         log.warning("Demo mode: Claude is replaced by canned sample data")
     elif not os.environ.get("ANTHROPIC_API_KEY"):
         log.warning("ANTHROPIC_API_KEY is not set; Claude calls will fail (use APP_DEMO=1)")
+    if settings.search_only:
+        log.warning("Job search only: applications are switched off and not resumed")
     engine = Engine(settings)
     await engine.start()
     app.state.engine = engine
@@ -61,6 +63,7 @@ def health() -> dict[str, object]:
         "status": "ok",
         "typst": typst_available(),
         "demo": settings.demo,
+        "search_only": settings.search_only,
         "frontend": (FRONTEND_DIR / "index.html").is_file(),
         "semantic_ranking": semantic.unavailable_reason(settings.search) or "ok",
     }

@@ -123,6 +123,10 @@ class Engine:
         await asyncio.gather(*self._workers, return_exceptions=True)
 
     def enqueue(self, run_id: int) -> None:
+        if self.settings.search_only:
+            # The last line of defence: whatever asked for it, no application is built.
+            log.warning("Job search only: application %s stays where it is", run_id)
+            return
         self._put(("run", run_id))
 
     def enqueue_cv(self, cv_id: int) -> None:
@@ -153,6 +157,8 @@ class Engine:
             )
             for cv_id in session.exec(stmt):
                 self.enqueue_cv(cv_id)
+            if self.settings.search_only:
+                return  # applications stay where they are until the app starts without the flag
             stmt = select(Run.id).where(Run.status.in_([s.value for s in WORKING]))  # type: ignore[attr-defined]
             for run_id in session.exec(stmt):
                 self.enqueue(run_id)
