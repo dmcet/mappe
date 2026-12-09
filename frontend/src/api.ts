@@ -1,9 +1,10 @@
 import type {
   ApplicationEmail,
-  CostSummary,
   CVDetail,
   CVSummary,
+  CostSummary,
   EditData,
+  FeedIndex,
   Requirement,
   RolesStatus,
   RunDetail,
@@ -104,6 +105,8 @@ export const api = {
     ),
   saveSearchPrefs: (cvId: number, prefs: SearchPrefs) =>
     request<SearchPrefs>("PUT", `/api/search/prefs/${cvId}`, prefs),
+  feedIndex: () => request<FeedIndex>("GET", "/api/search/feeds"),
+  refreshFeedIndex: () => request<FeedIndex>("POST", "/api/search/feeds/refresh"),
   searches: () => request<SearchSummary[]>("GET", "/api/searches"),
   search: (id: number) => request<SearchDetail>("GET", `/api/searches/${id}`),
   createSearch: (body: {

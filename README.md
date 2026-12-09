@@ -141,6 +141,14 @@ in Python only and costs nothing; Claude is only called for the listings you pic
   remote-only sources are skipped.
 - The whole form (titles, requirements, sources) is kept **per CV** and restored when you
   come back.
+- **Company career pages**: Mappe ships a list of about 1,200 employers with the address of
+  their job list (banks, insurers, health insurers, authorities, municipal IT, utilities and
+  more). Reading them all takes several minutes, so it happens in the background into a
+  local index, and the search only looks into that index. The first search starts the first
+  read: search again when the live status says it is done. After that the index is read
+  again when it is older than a day, or with **Refresh company sources**. The search page
+  shows how many listings the index holds, how old it is, and which pages could not be read.
+  A hit links straight to the employer's own listing.
 - Public-sector jobs come from three portals: service.bund.de (searched around your cities,
   with the portal's own radius), Interamt, and the job board of Lower Saxony's state
   administration. They mostly state a pay grade (e.g. "TVöD E 11") instead of a salary.
@@ -279,8 +287,9 @@ and text extraction together, and `max_mb` (default 5) for the page size. Past e
 the application asks for the pasted text.
 
 The `[search]` section sets the job search: default sources, results per source, maximum
-listing age, search radius, timeouts, the score below which listings are hidden, and the
-semantic ranking (`semantic = false` turns it off). The model is baked into the image at
+listing age, search radius, timeouts, the score below which listings are hidden, the index
+of company career pages (`[search.feeds]`: how often it is refreshed, how many pages are
+read at once), and the semantic ranking (`semantic = false` turns it off). The model is baked into the image at
 build time; to use another one, set `semantic_model` and rebuild with
 `docker compose build --build-arg SEMANTIC_MODEL=<model>`.
 

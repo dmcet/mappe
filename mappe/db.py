@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterator
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
@@ -123,6 +123,41 @@ class JobHitRecord(SQLModel, table=True):
     embedding_key: str | None = None  # "<model>:<hash of the embedded text>"
     first_seen_at: datetime = Field(default_factory=_now)
     last_seen_at: datetime = Field(default_factory=_now)
+
+
+class FeedJob(SQLModel, table=True):
+    """A listing on an employer's career page, as the feed index last saw it (unfiltered)."""
+
+    __tablename__ = "feed_job"
+    __table_args__ = (UniqueConstraint("feed", "external_id"),)
+
+    id: int | None = Field(default=None, primary_key=True)
+    feed: str = Field(index=True)  # FeedState.feed
+    external_id: str
+    company: str
+    sector: str | None = None
+    url: str
+    title: str
+    location: str | None = None
+    remote: str | None = None  # "remote" | "hybrid"
+    posted_at: date | None = None
+    first_seen_at: datetime = Field(default_factory=_now)
+    last_seen_at: datetime = Field(default_factory=_now)
+
+
+class FeedState(SQLModel, table=True):
+    """The last attempt to read one feed."""
+
+    __tablename__ = "feed_state"
+
+    feed: str = Field(primary_key=True)  # the feed's address, or "ba:<employer>"
+    company: str
+    kind: str  # reader type
+    fetched_at: datetime = Field(default_factory=_now)
+    ok_at: datetime | None = None  # last attempt that returned listings
+    count: int = 0
+    error: str | None = None
+    seconds: float = 0.0
 
 
 class SearchResult(SQLModel, table=True):

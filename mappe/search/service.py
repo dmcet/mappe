@@ -337,7 +337,7 @@ def hit_view(record: JobHitRecord) -> dict:
         "status": record.status,
         "run_id": record.run_id,
         "source_label": source.label if source else hit.source,
-        "source_home": source.home if source else None,
+        "source_home": (source.home or None) if source else None,
         "full_text": bool(source and source.full_text and hit.description),
         "first_seen_at": record.first_seen_at,
         **hit.model_dump(mode="json", exclude={"description"}),

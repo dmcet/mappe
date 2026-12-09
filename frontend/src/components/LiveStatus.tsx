@@ -5,7 +5,7 @@ import { useLive } from "../live";
 import type { Job } from "../types";
 
 function JobLine({ job }: { job: Job }) {
-  const href = { run: `/runs/${job.id}`, cv: `/cvs/${job.id}`, search: "/search" }[job.kind];
+  const href = { run: `/runs/${job.id}`, cv: `/cvs/${job.id}`, search: "/search", feeds: "/search" }[job.kind];
   const info = [
     duration(job.detail_elapsed_s),
     modelName(job.model),

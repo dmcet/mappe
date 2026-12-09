@@ -20,7 +20,8 @@ max_mb = 5                # larger pages are not listings
 [search]
 # Also available: "remoteok" (mostly US jobs).
 # "bund", "interamt" and "niedersachsen" are public-sector job portals.
-sources = ["ba", "bund", "interamt", "niedersachsen", "arbeitnow", "remotive", "jobicy", "himalayas", "hn"]
+# "companies" searches the local index of employers' career pages ([search.feeds]).
+sources = ["ba", "companies", "bund", "interamt", "niedersachsen", "arbeitnow", "remotive", "jobicy", "himalayas", "hn"]
 max_results_per_source = 100
 max_age_days = 30
 radius_km = 30
@@ -34,6 +35,14 @@ semantic = true
 semantic_model = "jinaai/jina-embeddings-v2-base-de"
 semantic_max_listings = 200
 semantic_chars = 800
+
+# Employers' career pages: read in the background into a local index, which the source
+# "companies" searches. Reading takes several minutes (hundreds of sites).
+[search.feeds]
+refresh_hours = 24        # a search starts a refresh when the index is older
+concurrency = 8           # feeds read at the same time, never two from one host
+timeout_seconds = 60      # per feed
+keep_days = 14            # listings of a feed that keeps failing are dropped after this
 
 # Per-step model and effort. See docs/architecture.md, section 4.
 [llm.default]

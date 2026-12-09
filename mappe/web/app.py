@@ -19,6 +19,7 @@ from mappe.db import init_engine
 from mappe.render.typst import typst_available
 from mappe.runner.engine import Engine
 from mappe.search import semantic
+from mappe.search.feeds import index
 from mappe.web import cvs, export, live, runs, search
 
 log = logging.getLogger(__name__)
@@ -40,11 +41,13 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     engine = Engine(settings)
     await engine.start()
     app.state.engine = engine
+    feed_index = index.init(settings)
     # Load the semantic ranking model in the background (~20 s), not on the first search.
     app.state.model_warmup = asyncio.create_task(
         asyncio.to_thread(semantic.get_embedder, settings.search)
     )
     yield
+    await feed_index.stop()
     await engine.stop()
 
 

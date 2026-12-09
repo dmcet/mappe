@@ -27,7 +27,7 @@ export interface SourceProgress {
 }
 
 export interface Job {
-  kind: "run" | "cv" | "search";
+  kind: "run" | "cv" | "search" | "feeds";
   id: number;
   title: string;
   phase: string;
@@ -388,6 +388,19 @@ export interface SearchSource {
   /** Only lists tech jobs; preselected only for a CV that looks technical. */
   tech_only?: boolean;
   default: boolean;
+}
+
+/** The local index of employers' career pages (the source "companies"). */
+export interface FeedIndex {
+  running: boolean;
+  progress: { done: number; total: number; errors: number } | null;
+  feeds: number;
+  failing: number;
+  listings: number;
+  employers: number;
+  updated_at: string | null;
+  stale: boolean;
+  errors: { company: string; kind: string; error: string; at: string }[];
 }
 
 export interface SourceStatus {

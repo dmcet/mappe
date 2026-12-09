@@ -97,6 +97,12 @@ def as_draft(target: AuthorCV, previous: AuthorCV | None):
     return draft
 
 
+@pytest.fixture(autouse=True)
+def no_career_pages(monkeypatch):
+    """No test reads the real career pages: the feed list is empty unless a test sets one."""
+    monkeypatch.setattr("mappe.search.feeds.index.load_feeds", lambda path=None: [])
+
+
 @pytest.fixture
 def fake_llm(monkeypatch):
     """Replace Claude with a canned extraction. Set ``fake_llm.result`` or ``.error``."""
@@ -239,6 +245,8 @@ def job_apis(monkeypatch):
         changes = {"parse": lambda p, parse=parse: service._as_of_today(parse(p))}
         if source in PORTALS:
             changes["fetch"] = portal_fetch(source)
+        if key == "companies":  # reads the local index, not a sample
+            changes = {}
         monkeypatch.setitem(SOURCES, key, dataclasses.replace(source, **changes))
     monkeypatch.setattr(
         "mappe.search.service.make_client",

@@ -348,6 +348,58 @@ function Results({
   );
 }
 
+/**
+ * The state of the local index behind the source "Company career pages": how many listings
+ * it holds, how old it is, which pages failed, and a button to read them all again.
+ */
+export function FeedIndexNote() {
+  const { status } = useLive();
+  const running = status?.jobs.some((j) => j.kind === "feeds") ?? false;
+  const index = useResource(() => api.feedIndex(), [running]);
+  const action = useAction();
+  const data = index.data;
+  if (!data) return null;
+  const busy = running || data.running;
+  return (
+    <div className="feed-index">
+      <p className="hint">
+        Company career pages:{" "}
+        {data.feeds === 0
+          ? "not read yet. The first search reads them in the background (several minutes); search again afterwards."
+          : `${data.listings.toLocaleString("en")} listings from ${data.employers} employers, read ${when(data.updated_at ?? "")}.`}
+        {busy && " Reading them now…"}
+        {!busy && data.failing > 0 && (
+          <>
+            {" "}
+            <details className="feed-index__errors">
+              <summary>{data.failing} could not be read</summary>
+              <ul>
+                {data.errors.map((e) => (
+                  <li key={`${e.company}-${e.kind}`}>
+                    {e.company}: {e.error}
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </>
+        )}
+      </p>
+      <ErrorNote error={action.error} />
+      <Button
+        variant="ghost"
+        size="sm"
+        disabled={busy}
+        loading={action.busy}
+        onClick={async () => {
+          if (await action.run(() => api.refreshFeedIndex())) index.reload();
+        }}
+      >
+        Refresh company sources
+      </Button>
+    </div>
+  );
+}
+
 const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
 const includes = (list: string[], t: string) => list.some((x) => same(x, t));
 const without = (list: string[], drop: string[]) => list.filter((x) => !includes(drop, x));
@@ -675,6 +727,7 @@ function SearchForm({ onSearched }: { onSearched: (s: SearchDetail) => void }) {
                   {s.tech_only && <span className="muted">tech jobs</span>}
                 </label>
               ))}
+              {form.chosen.has("companies") && <FeedIndexNote />}
             </fieldset>
           </>
         )}

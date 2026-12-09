@@ -37,20 +37,20 @@ def _same(a: JobHit, b: JobHit) -> bool:
     return fuzz.token_set_ratio(ta, tb) >= TITLE_SIMILARITY
 
 
+def _better(hit: JobHit, other: JobHit) -> bool:
+    """The longer description wins; without one, the employer's own page beats a portal."""
+    if len(hit.description) != len(other.description):
+        return len(hit.description) > len(other.description)
+    return hit.source == "companies" and other.source != "companies"
+
+
 def dedupe(hits: list[JobHit]) -> list[JobHit]:
     """Keep the hit with the longest description; note the other sources on it."""
     kept: list[JobHit] = []
     for hit in hits:
         for i, other in enumerate(kept):
             if hit.key == other.key or _same(hit, other):
-                best, rest = (
-                    (hit, other)
-                    if len(hit.description) > len(other.description)
-                    else (
-                        other,
-                        hit,
-                    )
-                )
+                best, rest = (hit, other) if _better(hit, other) else (other, hit)
                 sources = {*best.also_on, *rest.also_on, rest.source} - {best.source}
                 kept[i] = best.model_copy(update={"also_on": sorted(sources)})
                 break
