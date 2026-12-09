@@ -1,0 +1,200 @@
+{
+ "typ": "html",
+ "firma": "MBS GmbH (MB-Satellite)",
+ "feed": {
+  "company": "MBS GmbH (MB-Satellite)",
+  "url": "https://career.mb-satellite.com/de/stellenangebote/",
+  "type": "html",
+  "muster": "/stellenangebot/[0-9]"
+ },
+ "aufgenommen": "2026-12-04",
+ "abrufe": [
+  {
+   "url": "https://career.mb-satellite.com/de/stellenangebote/",
+   "body": null,
+   "antwort": "<!--\n* Template Name: Inhaltsseite\n* Description: Raster/Satzspiegel mit Weißraum\n* @package WordPress\n* @subpackage v\n* @author vist\n-->\n<!DOCTYPE html>\n<html lang=\"de-DE\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width\">\n<!-- iOS Support -->\n<meta name=\"viewport\" content=\"width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0\">\n<meta name=\"apple-mobile-web-app-capable\" content=\"no\">\n<meta name=\"format-detection\" content=\"telephone=no\">\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<link rel=\"alternate\" href=\"https://career.mb-satellite.com/de/stellenangebote/\" hreflang=\"de\" />\n<link rel=\"alternate\" href=\"https://career.mb-satellite.com/en/vacancies/\" hreflang=\"en\" />\n<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Stellenangebote * MBS GmbH</title>\n<meta name=\"description\" content=\"Ob berufserfahrene Experten, Absolventen, Talente oder Studierende: Wir bieten ein Universum voller Möglichkeiten und freuen uns auf Ihre Bewerbung.\" />\n<link rel=\"canonical\" href=\"https://career.mb-satellite.com/de/stellenangebote/\" />\n<meta property=\"og:locale\" content=\"de_DE\" />\n<meta property=\"og:locale:alternate\" content=\"en_GB\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Stellenangebote ~ Media Broadcast Satellite\" />\n<meta property=\"og:description\" content=\"Greifen Sie nach den Sternen!\" />\n<meta property=\"og:url\" content=\"https://career.mb-satellite.com/de/stellenangebote/\" />\n<meta property=\"og:site_name\" content=\"MBS GmbH\" />\n<meta property=\"article:modified_time\" content=\"2026-02-02T13:30:07+00:00\" />\n<meta property=\"og:image\" content=\"https://career.mb-satellite.com/wp-content/uploads/2025/03/AdobeStock_568710235-1125x750.jpeg\" />\n<meta property=\"og:image:width\" content=\"1125\" />\n<meta property=\"og:image:height\" content=\"750\" />\n<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:title\" content=\"Stellenangebote ~ Media Broadcast Satellite\" />\n<meta name=\"twitter:description\" content=\"Greifen Sie nach den Sternen!\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/\",\"url\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/\",\"name\":\"Stellenangebote * MBS GmbH\",\"isPartOf\":{\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/career.mb-satellite.com\\/wp-content\\/uploads\\/2025\\/03\\/AdobeStock_568710235-1125x750.jpeg\",\"datePublished\":\"2021-08-10T09:09:41+00:00\",\"dateModified\":\"2026-02-02T13:30:07+00:00\",\"description\":\"Ob berufserfahrene Experten, Absolventen, Talente oder Studierende: Wir bieten ein Universum voller Möglichkeiten und freuen uns auf Ihre Bewerbung.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/#breadcrumb\"},\"inLanguage\":\"de\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"de\",\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/#primaryimage\",\"url\":\"https:\\/\\/career.mb-satellite.com\\/wp-content\\/uploads\\/2025\\/03\\/AdobeStock_568710235-1125x750.jpeg\",\"contentUrl\":\"https:\\/\\/career.mb-satellite.com\\/wp-content\\/uploads\\/2025\\/03\\/AdobeStock_568710235-1125x750.jpeg\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/stellenangebote\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Stellenangebote\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/#website\",\"url\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/\",\"name\":\"MBS GmbH\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"de\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/#organization\",\"name\":\"MBS GmbH\",\"url\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"de\",\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/career.mb-satellite.com\\/wp-content\\/uploads\\/2024\\/06\\/cropped-favicon.png\",\"contentUrl\":\"https:\\/\\/career.mb-satellite.com\\/wp-content\\/uploads\\/2024\\/06\\/cropped-favicon.png\",\"width\":512,\"height\":512,\"caption\":\"MBS GmbH\"},\"image\":{\"@id\":\"https:\\/\\/career.mb-satellite.com\\/de\\/startseite\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->\n<link rel=\"preload\" href=\"https://career.mb-satellite.com/wp-content/cache/borlabs-cookie/1/borlabs-cookie-config-de.json.js?ver=3.5.0-21\" as=\"script\">\n<link rel=\"preload\" href=\"https://career.mb-satellite.com/wp-content/cache/borlabs-cookie/1/borlabs-cookie-1-de.css?ver=3.5.0-20\" as=\"style\">\n<link rel=\"alternate\" title=\"oEmbed (JSON)\" type=\"application/json+oembed\" href=\"https://career.mb-satellite.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcareer.mb-satellite.com%2Fde%2Fstellenangebote%2F&#038;lang=de\" />\n<link rel=\"alternate\" title=\"oEmbed (XML)\" type=\"text/xml+oembed\" href=\"https://career.mb-satellite.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcareer.mb-satellite.com%2Fde%2Fstellenangebote%2F&#038;format=xml&#038;lang=de\" />\n<link onload=\"this.media='all';this.onload=null\" data-borlabs-cookie-deferred-style=\"1\" rel='stylesheet' id='borlabs-cookie-custom-css' href='https://career.mb-satellite.com/wp-content/cache/borlabs-cookie/1/borlabs-cookie-1-de.css?ver=3.5.0-20' media=\"print\" />\n<script data-no-optimize=\"1\" data-no-minify=\"1\" data-cfasync=\"false\" id=\"borlabs-cookie-config-js\" src=\"https://career.mb-satellite.com/wp-content/cache/borlabs-cookie/1/borlabs-cookie-config-de.json.js?ver=3.5.0-21\"></script>\n<link rel=\"https://api.w.org/\" href=\"https://career.mb-satellite.com/wp-json/\" /><link rel=\"alternate\" title=\"JSON\" type=\"application/json\" href=\"https://career.mb-satellite.com/wp-json/wp/v2/pages/86\" /><link rel=\"icon\" href=\"https://career.mb-satellite.com/wp-content/uploads/2024/06/cropped-favicon-32x32.png\" sizes=\"32x32\" />\n<link rel=\"icon\" href=\"https://career.mb-satellite.com/wp-content/uploads/2024/06/cropped-favicon-192x192.png\" sizes=\"192x192\" />\n<link rel=\"apple-touch-icon\" href=\"https://career.mb-satellite.com/wp-content/uploads/2024/06/cropped-favicon-180x180.png\" />\n<meta name=\"msapplication-TileImage\" content=\"https://career.mb-satellite.com/wp-content/uploads/2024/06/cropped-favicon-270x270.png\" />\n<link rel=\"stylesheet\" href=\"https://career.mb-satellite.com/wp-content/themes/v/app/css/MyFontsWebfontsKit.css\">\n<link rel=\"stylesheet\" href=\"https://career.mb-satellite.com/wp-content/themes/v/app/css/animate.min.css\">\n<link rel=\"stylesheet\" href=\"https://career.mb-satellite.com/wp-content/themes/v/app/css/owl.carousel.min.css\">\n<link rel=\"stylesheet\" href=\"https://career.mb-satellite.com/wp-content/themes/v/app/css/ui.min.css\">\n</head>\n<body>\n<header>\n<div class=\"nav\">\n<div class=\"nav-bt\">\n<cite data-open=\"Mehr erfahren\" data-close=\"Schließen\">Mehr erfahren</cite>\n<a href=\"#\" class=\"nav-show\">\n<img src=\"https://career.mb-satellite.com/wp-content/themes/v/app/img/kontakt@example.org\" alt=\"\">\n</a>\n</div>\n<div class=\"nav-brand\">\n<a href=\"https://career.mb-satellite.com/de/startseite/\">\n<figure>\n<img src=\"https://career.mb-satellite.com/wp-content/themes/v/app/img/logo.svg\" alt=\"MBS GmbH Logo\" title=\"MBS GmbH\">\n</figure>\n</a>\n</div>\n<div class=\"nav-nav\">\n<nav class=\"animate__animated animate__slideInDown\">\n<ul id=\"menu-hnav-de\" class=\"hnav-de\"><li id=\"menu-item-560\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-560\"><a href=\"https://career.mb-satellite.com/de/startseite/\">Startseite</a></li>\n<li id=\"menu-item-93\" class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-86 current_page_item menu-item-93\"><a href=\"https://career.mb-satellite.com/de/stellenangebote/\" aria-current=\"page\">Stellenangebote</a></li>\n<li id=\"menu-item-92\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-92\"><a href=\"https://career.mb-satellite.com/de/wir-als-arbeitgeber/\">Wir als Arbeitgeber</a></li>\n<li id=\"menu-item-94\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-94\"><a target=\"_blank\" href=\"https://mb-satellite.com\">mb-satellite.com</a></li>\n</ul>\t\t\t\t\t</nav>\n</div>\n<div class=\"nav-more\">\n<ul>\n<ul>\n<li class=\"polylang-item lang-item lang-item-5 lang-item-de current-lang lang-item-first\"><a lang=\"de-DE\" hreflang=\"de-DE\" href=\"https://career.mb-satellite.com/de/stellenangebote/\" aria-current=\"true\"><span class=\"pll-switcher-label\">DE</span></a></li>\n<li class=\"polylang-item lang-item lang-item-7 lang-item-en\"><a lang=\"en-GB\" hreflang=\"en-GB\" href=\"https://career.mb-satellite.com/en/vacancies/\"><span class=\"pll-switcher-label\">EN</span></a></li>\n</ul>\n</ul>\n</div>\n</div>\n</header>\n<main>\n<section>\n<article>\n<div style=\"height:50px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<h1 class=\"wp-block-heading has-text-color has-link-color wp-elements-1\" style=\"color:#00324c\">Stellenangebote</h1>\n<p></p>\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-table\">\n<table class=\"has-fixed-layout hp-jobs\">\n<thead>\n<tr>\n<th>Offene Stellen</th>\n<th class=\"has-text-align-right\" data-align=\"right\">Jetzt bewerben</th>\n</tr>\n</thead>\n<tbody>\n<tr><td>Head of Operations (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/46414\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>(Senior) Fullstack Developer (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/50852\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Service Manager (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52121\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>IT Firewall Administrator (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52179\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>IT Network Architect (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52232\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>IT Linux Administrator (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52234\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Teamlead IT Operations (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52480\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Teamlead Network (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52481\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Junior Product Manager – Satellite Communications & Networking (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/53377\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Programmleitung Space – LEO/GEO (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/53851\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Bid Manager (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/54356\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Head of Accounting (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/55837\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Projektmanager – Bau (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/55854\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Ground Segment Engineer – Satellite Communications (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/55930\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Senior Sales - Government & Defense (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56103\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>IT Senior Netzwerkadministrator (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56659\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>(Senior) Kotlin Developer (New Space) (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56661\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Senior Accountant (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56694\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Functional Controller (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56699\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Group Controller (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56702\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Junior Accountant (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56820\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Werkstudent Project Manager New Space (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/57541\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Elektriker (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58208\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Embedded Linux Software Engineer (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58537\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Test Engineer (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58539\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Embedded Software Integration Engineer (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58555\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Fachkraft für Lagerlogistik (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58824\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Legal Counsel (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58868\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Systems Engineer – Satellite Telecommunications (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59205\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Systems Engineer – GEO Spacecraft Simulation & Environment Analysis (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59206\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Junior Satellite Operator (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59324\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Systems Engineer – Hochfrequenztechnik (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59338\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Senior Satellite Operator (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59339\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Project Manager Space Software (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59411\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Kaufmännischer Sachbearbeiter (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59417\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr><tr><td>Project Manager Space (m/w/d)</td><td class=\"has-text-align-right\" data-align=\"right\"><a href=\"https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59419\" target=\"_blank\" rel=\"noopener\">Zum Stellenangebot</a></td></tr>\t\t</tbody>\n</table>\n</figure>\n</div>\n</div>\n<div style=\"height:50px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<div class=\"wp-block-columns fs is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large\"><img fetchpriority=\"high\" decoding=\"async\" width=\"1125\" height=\"750\" src=\"https://career.mb-satellite.com/wp-content/uploads/2025/03/AdobeStock_568710235-1125x750.jpeg\" alt=\"Junge Frau im Ausbildung von MBS\" class=\"wp-image-863\" title=\"Ausbildung und Praktika bei Media Broadcast Satellite\" srcset=\"https://career.mb-satellite.com/wp-content/uploads/2025/03/AdobeStock_568710235-1125x750.jpeg 1125w, https://career.mb-satellite.com/wp-content/uploads/2025/03/AdobeStock_568710235-750x500.jpeg 750w, https://career.mb-satellite.com/wp-content/uploads/2025/03/AdobeStock_568710235-768x512.jpeg 768w, https://career.mb-satellite.com/wp-content/uploads/2025/03/AdobeStock_568710235-1536x1025.jpeg 1536w\" sizes=\"(max-width: 1125px) 100vw, 1125px\" /></figure>\n</div>\n<div class=\"wp-block-column is-vertically-aligned-center txt txt-re is-layout-flow wp-block-column-is-layout-flow\">\n<h2 class=\"wp-block-heading\">Ausbildung und Praktika bei MBS GmbH</h2>\n<p></p>\n</div>\n</div>\n<div style=\"height:50px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<figure class=\"wp-block-table\">\n<table class=\"has-fixed-layout hp-jobs\">\n<thead>\n<tr>\n<th>Ausbildungsplätze</th>\n<th class=\"has-text-align-right\" data-align=\"right\">Jetzt bewerben</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table>\n</figure>\n<div class=\"wp-block-group praktikum\"><div class=\"wp-block-group__inner-container is-layout-constrained wp-block-group-is-layout-constrained\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<div style=\"height:25px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<figure class=\"wp-block-table\">\n<table class=\"has-fixed-layout hp-jobs\">\n<thead>\n<tr>\n<th>Student/in</th>\n<th class=\"has-text-align-right\" data-align=\"right\">Jetzt bewerben</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table>\n</figure>\n<div style=\"height:25px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<figure class=\"wp-block-table\">\n<table class=\"has-fixed-layout hp-jobs\">\n<thead>\n<tr>\n<th>Praktika</th>\n<th class=\"has-text-align-right\" data-align=\"right\">Jetzt bewerben</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table>\n</figure>\n</div>\n</div>\n</div></div>\n<div style=\"height:50px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<h2 class=\"wp-block-heading has-text-align-left\">Initiativbewerbung</h2>\n<p></p>\n<p class=\"wp-block-paragraph\"><a href=\"https://jobs.mb-satellite.com/HPv3.ApplicationForm/Application/Start/12235\" target=\"_blank\" rel=\"noreferrer noopener\">Jetzt bewerben</a></p>\n<div style=\"height:50px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<p></p>\n<div style=\"height:150px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<div class=\"sitelinks\">\n</div>\n</article>\n</section>\n</main>\n<footer>\n<div class=\"footer\">\n<div class=\"lnks\">\n<div class=\"cc footernav\">\n<ul id=\"menu-fnav-de\" class=\"\"><li id=\"menu-item-17\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-17\"><a href=\"https://career.mb-satellite.com/de/startseite/\">Startseite</a></li>\n<li id=\"menu-item-91\" class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-86 current_page_item menu-item-91\"><a href=\"https://career.mb-satellite.com/de/stellenangebote/\" aria-current=\"page\">Stellenangebote</a></li>\n<li id=\"menu-item-90\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-90\"><a href=\"https://career.mb-satellite.com/de/wir-als-arbeitgeber/\">Wir als Arbeitgeber</a></li>\n</ul>\t\t\t\t<figure>\n<img src=\"https://career.mb-satellite.com/wp-content/themes/v/app/img/kontakt@example.org\" alt=\"IHK Logo: Wir bilden aus\" title=\"Wir bilden aus | IHK-Ausbildungsbetrieb 2021/2022\">\n</figure>\n</div>\n<div class=\"cc\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column gmaps is-layout-flow wp-block-column-is-layout-flow\">\n<p> <div class=\"brlbs-cmpnt-container brlbs-cmpnt-content-blocker brlbs-cmpnt-with-individual-styles\" data-borlabs-cookie-content-blocker-id=\"google-maps\" data-borlabs-cookie-content=\"PGlmcmFtZSBzcmM9Imh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy9lbWJlZD9wYj0hMW0xOCExbTEyITFtMyExZDI1NDYuNzIwOTE4NTMzNTI4NyEyZDguNDc5OTM2NjIxODU3NTA4ITNkNTAuMzM0NDU3Nzc3NDQ4NTM0ITJtMyExZjAhMmYwITNmMCEzbTIhMWkxMDI0ITJpNzY4ITRmMTMuMSEzbTMhMW0yITFzMHg0N2JkYWNmOTc5MWYzMTQ3JTNBMHhiNTA0YjNhMTMyZWE4YTgxITJzTWVkaWElMjBCcm9hZGNhc3QlMjBTYXRlbGxpdGUlMjBHbWJIITVlMCEzbTIhMXNkZSEyc2RlITR2MTYyODYwMjgxNzg5MyE1bTIhMXNkZSEyc2RlIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIzMDAiIHN0eWxlPSJib3JkZXI6MDsiIGFsbG93ZnVsbHNjcmVlbj0iIiBsb2FkaW5nPSJsYXp5Ij48L2lmcmFtZT4=\"><div class=\"brlbs-cmpnt-cb-preset-b brlbs-cmpnt-cb-google-maps\"> <div class=\"brlbs-cmpnt-cb-thumbnail\" style=\"background-image: url('https://career.mb-satellite.com/wp-content/uploads/borlabs-cookie/1/brlbs-cb-google-maps-main.png')\"></div> <div class=\"brlbs-cmpnt-cb-main\"> <div class=\"brlbs-cmpnt-cb-content\"> <p></p> <a class=\"brlbs-cmpnt-cb-provider-toggle\" href=\"#\" data-borlabs-cookie-show-provider-information role=\"button\">Mehr Informationen</a> </div> <div class=\"brlbs-cmpnt-cb-buttons\"> <a class=\"brlbs-cmpnt-cb-btn\" href=\"#\" data-borlabs-cookie-unblock role=\"button\">Inhalt entsperren</a> <a class=\"brlbs-cmpnt-cb-btn\" href=\"#\" data-borlabs-cookie-accept-service role=\"button\" style=\"display: inherit\">Erforderlichen Service akzeptieren und Inhalte entsperren</a> </div> </div> </div></div></p>\n</div>\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\"><p>\t\t<h5>Teleport und HQ</h5>\n<p></p>\n</p>\n<div style=\"height:15px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n<p></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"rechtliches\">\n<ul id=\"menu-fnavgdpr-de\" class=\"\"><li id=\"menu-item-16\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-16\"><a href=\"https://career.mb-satellite.com/de/datenschutzerklaerung/\">Datenschutzerklärung</a></li>\n<li id=\"menu-item-15\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-15\"><a href=\"https://career.mb-satellite.com/de/impressum/\">Impressum</a></li>\n</ul>\t</div>\n</footer>\n<script src=\"https://career.mb-satellite.com/wp-content/themes/v/app/js/app.min.js\"></script>\n<script type=\"speculationrules\">\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp-*.php\",\"/wp-admin/*\",\"/wp-content/uploads/*\",\"/wp-content/*\",\"/wp-content/plugins/*\",\"/wp-content/themes/v/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n</script>\n<script data-cfasync=\"false\" data-no-minify=\"1\" data-no-optimize=\"1\" id=\"borlabs-cookie-core-js-module\" src=\"https://career.mb-satellite.com/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.5.0\" type=\"module\"></script>\n<!--googleoff: all--><div data-nosnippet data-borlabs-cookie-consent-required='true' id='BorlabsCookieBox'></div><div id='BorlabsCookieWidget' class='brlbs-cmpnt-container'></div><!--googleon: all--><script id=\"wp-emoji-settings\" type=\"application/json\">\n{\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://career.mb-satellite.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5\"}}\n</script>\n<script type=\"module\">\n/*! This file is auto-generated */\nvar e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,\"wpEmojiSettingsSupports\"),o=[\"flag\",\"emoji\"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case\"flag\":return n(e,\"\\ud83c\\udff3\\ufe0f\\u200d\\u26a7\\ufe0f\",\"\\ud83c\\udff3\\ufe0f\\u200b\\u26a7\\ufe0f\")?!1:!n(e,\"\\ud83c\\udde8\\ud83c\\uddf6\",\"\\ud83c\\udde8\\u200b\\ud83c\\uddf6\")&&!n(e,\"\\ud83c\\udff4\\udb40\\udc67\\udb40\\udc62\\udb40\\udc65\\udb40\\udc6e\\udb40\\udc67\\udb40\\udc7f\",\"\\ud83c\\udff4\\u200b\\udb40\\udc67\\u200b\\udb40\\udc62\\u200b\\udb40\\udc65\\u200b\\udb40\\udc6e\\u200b\\udb40\\udc67\\u200b\\udb40\\udc7f\");case\"emoji\":return!r(e,\"\\ud83e\\u1fac8\")}return!1}function f(e,t,n,r){let a;const s=(a=\"undefined\"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement(\"canvas\")).getContext(\"2d\",{willReadFrequently:!0}),o=(s.textBaseline=\"top\",s.font=\"600 32px Arial\",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if(\"object\"==typeof e&&\"number\"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&\"object\"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if(\"undefined\"!=typeof Worker&&\"undefined\"!=typeof OffscreenCanvas&&\"undefined\"!=typeof URL&&URL.createObjectURL&&\"undefined\"!=typeof Blob)try{var e=\"postMessage(\"+f.toString()+\"(\"+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(\",\")+\"));\",r=new Blob([e],{type:\"text/javascript\"});const a=new Worker(URL.createObjectURL(r),{name:\"wpTestEmojiSupports\"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],\"flag\"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});\n//# sourceURL=https://career.mb-satellite.com/wp-includes/js/wp-emoji-loader.min.js\n</script>\n</body>\n</html>\n"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "46414",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/46414",
+   "title": "Head of Operations (m/w/d)"
+  },
+  {
+   "id": "50852",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/50852",
+   "title": "(Senior) Fullstack Developer (m/w/d)"
+  },
+  {
+   "id": "52121",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52121",
+   "title": "Service Manager (m/w/d)"
+  },
+  {
+   "id": "52179",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52179",
+   "title": "IT Firewall Administrator (m/w/d)"
+  },
+  {
+   "id": "52232",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52232",
+   "title": "IT Network Architect (m/w/d)"
+  },
+  {
+   "id": "52234",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52234",
+   "title": "IT Linux Administrator (m/w/d)"
+  },
+  {
+   "id": "52480",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52480",
+   "title": "Teamlead IT Operations (m/w/d)"
+  },
+  {
+   "id": "52481",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/52481",
+   "title": "Teamlead Network (m/w/d)"
+  },
+  {
+   "id": "53377",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/53377",
+   "title": "Junior Product Manager – Satellite Communications & Networking (m/w/d)"
+  },
+  {
+   "id": "53851",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/53851",
+   "title": "Programmleitung Space – LEO/GEO (m/w/d)"
+  },
+  {
+   "id": "54356",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/54356",
+   "title": "Bid Manager (m/w/d)"
+  },
+  {
+   "id": "55837",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/55837",
+   "title": "Head of Accounting (m/w/d)"
+  },
+  {
+   "id": "55854",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/55854",
+   "title": "Projektmanager – Bau (m/w/d)"
+  },
+  {
+   "id": "55930",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/55930",
+   "title": "Ground Segment Engineer – Satellite Communications (m/w/d)"
+  },
+  {
+   "id": "56103",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56103",
+   "title": "Senior Sales - Government & Defense (m/w/d)"
+  },
+  {
+   "id": "56659",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56659",
+   "title": "IT Senior Netzwerkadministrator (m/w/d)"
+  },
+  {
+   "id": "56661",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56661",
+   "title": "(Senior) Kotlin Developer (New Space) (m/w/d)"
+  },
+  {
+   "id": "56694",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56694",
+   "title": "Senior Accountant (m/w/d)"
+  },
+  {
+   "id": "56699",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56699",
+   "title": "Functional Controller (m/w/d)"
+  },
+  {
+   "id": "56702",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56702",
+   "title": "Group Controller (m/w/d)"
+  },
+  {
+   "id": "56820",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/56820",
+   "title": "Junior Accountant (m/w/d)"
+  },
+  {
+   "id": "57541",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/57541",
+   "title": "Werkstudent Project Manager New Space (m/w/d)"
+  },
+  {
+   "id": "58208",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58208",
+   "title": "Elektriker (m/w/d)"
+  },
+  {
+   "id": "58537",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58537",
+   "title": "Embedded Linux Software Engineer (m/w/d)"
+  },
+  {
+   "id": "58539",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58539",
+   "title": "Test Engineer (m/w/d)"
+  },
+  {
+   "id": "58555",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58555",
+   "title": "Embedded Software Integration Engineer (m/w/d)"
+  },
+  {
+   "id": "58824",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58824",
+   "title": "Fachkraft für Lagerlogistik (m/w/d)"
+  },
+  {
+   "id": "58868",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/58868",
+   "title": "Legal Counsel (m/w/d)"
+  },
+  {
+   "id": "59205",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59205",
+   "title": "Systems Engineer – Satellite Telecommunications (m/w/d)"
+  },
+  {
+   "id": "59206",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59206",
+   "title": "Systems Engineer – GEO Spacecraft Simulation & Environment Analysis (m/w/d)"
+  },
+  {
+   "id": "59324",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59324",
+   "title": "Junior Satellite Operator (m/w/d)"
+  },
+  {
+   "id": "59338",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59338",
+   "title": "Systems Engineer – Hochfrequenztechnik (m/w/d)"
+  },
+  {
+   "id": "59339",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59339",
+   "title": "Senior Satellite Operator (m/w/d)"
+  },
+  {
+   "id": "59411",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59411",
+   "title": "Project Manager Space Software (m/w/d)"
+  },
+  {
+   "id": "59417",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59417",
+   "title": "Kaufmännischer Sachbearbeiter (m/w/d)"
+  },
+  {
+   "id": "59419",
+   "url": "https://jobs.mb-satellite.com/HPv3.Jobs/MB-Satellite/stellenangebot/59419",
+   "title": "Project Manager Space (m/w/d)"
+  }
+ ]
+}

@@ -141,7 +141,10 @@ in Python only and costs nothing; Claude is only called for the listings you pic
   remote-only sources are skipped.
 - The whole form (titles, requirements, sources) is kept **per CV** and restored when you
   come back.
-- Sources: Bundesagentur für Arbeit, Arbeitnow, Remotive, Jobicy, Himalayas, the monthly
+- Public-sector jobs come from three portals: service.bund.de (searched around your cities,
+  with the portal's own radius), Interamt, and the job board of Lower Saxony's state
+  administration. They mostly state a pay grade (e.g. "TVöD E 11") instead of a salary.
+- Other sources: Bundesagentur für Arbeit, Arbeitnow, Remotive, Jobicy, Himalayas, the monthly
   Hacker News "Who is hiring?" thread, and Remote OK (off by default, mostly US jobs). Hacker
   News posts are free text; the app reads their first line (company, role, place) and keeps
   the ones in Germany or remote and open to Germany. It only lists tech jobs, so it is

@@ -1,0 +1,83 @@
+{
+ "typ": "schwarz",
+ "firma": "Schwarz Digits / Schwarz IT",
+ "feed": {
+  "company": "Schwarz Digits / Schwarz IT",
+  "url": "https://schwarz-digits.de/",
+  "type": "schwarz"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://schwarz-digits.de/api/v1/job/search?page=1&perPage=100",
+   "body": null,
+   "antwort": "{\"jobs\": [{\"id\": \"5300\", \"title\": \"(Junior) Computer Vision Engineer für industrielle Anwendungen (m/w/d)\", \"entryLevel\": \"Berufseinsteiger\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/junior-computer-vision-engineer-fuer-industrielle-anwendungen-m-w-d-GT5300\", \"brand\": null}, {\"id\": \"4134\", \"title\": \"(Junior) Consultant IT Master Data Manager SAP (m/w/d)\", \"entryLevel\": \"Berufserfahrene\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/junior-consultant-it-master-data-manager-sap-m-w-d-GT4134\", \"brand\": null}, {\"id\": \"4933\", \"title\": \"(Junior) Engineer - Mobile Device Management & Enterprise Mobility (m/w/d)\", \"entryLevel\": \"Berufserfahrene\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/junior-engineer-mobile-device-management-enterprise-mobility-m-w-d-GT4933\", \"brand\": null}], \"pagination\": {\"count\": 100, \"totalCount\": 250, \"page\": 1, \"resultsPerPage\": 100}, \"filters\": {\"groups\": []}}"
+  },
+  {
+   "url": "https://schwarz-digits.de/api/v1/job/search?page=2&perPage=100",
+   "body": null,
+   "antwort": "{\"jobs\": [{\"id\": \"4689\", \"title\": \"Engineering Manager - OpenStack & Cloud Infrastructure (m/w/d)\", \"entryLevel\": \"Führungskraft\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/engineering-manager-openstack-cloud-infrastructure-m-w-d-GT4689\", \"brand\": null}, {\"id\": \"4184\", \"title\": \"Engineering Manager / Teamleiter - DATA and AI Cloud - STACKIT (m/w/d)\", \"entryLevel\": \"Führungskraft\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/engineering-manager-teamleiter-data-and-ai-cloud-stackit-m-w-d-GT4184\", \"brand\": null}, {\"id\": \"5365\", \"title\": \"Engineering Manager Kubernetes - STACKIT (m/w/d)\", \"entryLevel\": \"Führungskraft\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/engineering-manager-kubernetes-stackit-m-w-d-GT5365\", \"brand\": null}], \"pagination\": {\"count\": 100, \"totalCount\": 250, \"page\": 2, \"resultsPerPage\": 100}, \"filters\": {\"groups\": []}}"
+  },
+  {
+   "url": "https://schwarz-digits.de/api/v1/job/search?page=3&perPage=100",
+   "body": null,
+   "antwort": "{\"jobs\": [{\"id\": \"5113\", \"title\": \"Senior Cloud Development Engineer - STACKIT (m/w/d)\", \"entryLevel\": \"Berufserfahrene\", \"location\": \"Dresden\", \"url\": \"https://schwarz-digits.de/jobsearch/hr/senior-cloud-development-engineer-stackit-m-w-d-GT5113\", \"brand\": null}, {\"id\": \"4481\", \"title\": \"Senior Cloud Security Developer - STACKIT (m/w/d)\", \"entryLevel\": \"Berufserfahrene\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/senior-cloud-security-developer-stackit-m-w-d-GT4481\", \"brand\": null}, {\"id\": \"4480\", \"title\": \"Senior Cloud Security Platform Engineer - STACKIT (m/w/d)\", \"entryLevel\": \"Berufserfahrene\", \"location\": \"Bad Friedrichshall \", \"url\": \"https://schwarz-digits.de/jobsearch/hr/senior-cloud-security-platform-engineer-stackit-m-w-d-GT4480\", \"brand\": null}], \"pagination\": {\"count\": 50, \"totalCount\": 250, \"page\": 3, \"resultsPerPage\": 100}, \"filters\": {\"groups\": []}}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "GT5300",
+   "url": "https://schwarz-digits.de/jobsearch/hr/junior-computer-vision-engineer-fuer-industrielle-anwendungen-m-w-d-GT5300",
+   "title": "(Junior) Computer Vision Engineer für industrielle Anwendungen (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT4134",
+   "url": "https://schwarz-digits.de/jobsearch/hr/junior-consultant-it-master-data-manager-sap-m-w-d-GT4134",
+   "title": "(Junior) Consultant IT Master Data Manager SAP (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT4933",
+   "url": "https://schwarz-digits.de/jobsearch/hr/junior-engineer-mobile-device-management-enterprise-mobility-m-w-d-GT4933",
+   "title": "(Junior) Engineer - Mobile Device Management & Enterprise Mobility (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT4689",
+   "url": "https://schwarz-digits.de/jobsearch/hr/engineering-manager-openstack-cloud-infrastructure-m-w-d-GT4689",
+   "title": "Engineering Manager - OpenStack & Cloud Infrastructure (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT4184",
+   "url": "https://schwarz-digits.de/jobsearch/hr/engineering-manager-teamleiter-data-and-ai-cloud-stackit-m-w-d-GT4184",
+   "title": "Engineering Manager / Teamleiter - DATA and AI Cloud - STACKIT (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT5365",
+   "url": "https://schwarz-digits.de/jobsearch/hr/engineering-manager-kubernetes-stackit-m-w-d-GT5365",
+   "title": "Engineering Manager Kubernetes - STACKIT (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT5113",
+   "url": "https://schwarz-digits.de/jobsearch/hr/senior-cloud-development-engineer-stackit-m-w-d-GT5113",
+   "title": "Senior Cloud Development Engineer - STACKIT (m/w/d)",
+   "location": "Dresden"
+  },
+  {
+   "id": "GT4481",
+   "url": "https://schwarz-digits.de/jobsearch/hr/senior-cloud-security-developer-stackit-m-w-d-GT4481",
+   "title": "Senior Cloud Security Developer - STACKIT (m/w/d)",
+   "location": "Bad Friedrichshall"
+  },
+  {
+   "id": "GT4480",
+   "url": "https://schwarz-digits.de/jobsearch/hr/senior-cloud-security-platform-engineer-stackit-m-w-d-GT4480",
+   "title": "Senior Cloud Security Platform Engineer - STACKIT (m/w/d)",
+   "location": "Bad Friedrichshall"
+  }
+ ]
+}

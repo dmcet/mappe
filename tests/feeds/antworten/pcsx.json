@@ -1,0 +1,43 @@
+{
+ "typ": "pcsx",
+ "firma": "Vodafone Deutschland",
+ "feed": {
+  "company": "Vodafone Deutschland",
+  "url": "https://jobs.vodafone.com/",
+  "type": "pcsx",
+  "param": {
+   "domain": "vodafone.com"
+  }
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Germany&start=0",
+   "body": null,
+   "antwort": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"positions\": [{\"id\": 563018698030825, \"displayJobId\": \"290251\", \"name\": \"Ausbildung zum Kaufmann im Dialogmarketing (m/w/d) in Erfurt (2027)\", \"locations\": [\"Erfurt, Germany\"], \"standardizedLocations\": [\"EF, TH, DE\"], \"postedTs\": 1789559597, \"solrScore\": null, \"stars\": 0, \"department\": \"Talent Acquisition\", \"creationTs\": 1789559196, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"290251\", \"positionUrl\": \"/careers/job/563018698030825\", \"location\": \"Erfurt, Germany\"}, {\"id\": 563018698030836, \"displayJobId\": \"290249\", \"name\": \"Ausbildung zum Kaufmann im Dialogmarketing (m/w/d) in Kabelsketal (2027)\", \"locations\": [\"Kabelsketal, Germany\"], \"standardizedLocations\": [\"Kabelsketal, SA, DE\"], \"postedTs\": 1789642539, \"solrScore\": null, \"stars\": 0, \"department\": \"Talent Acquisition\", \"creationTs\": 1789559134, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"290249\", \"positionUrl\": \"/careers/job/563018698030836\", \"location\": \"Kabelsketal, Germany\"}, {\"id\": 563018697998611, \"displayJobId\": \"289969\", \"name\": \"Ausbildung zum Kaufmann im Einzelhandel (m/w/d) in Braunschweig (2027)\", \"locations\": [\"Braunschweig, Germany\"], \"standardizedLocations\": [\"BS, NDS, DE\"], \"postedTs\": 1789115896, \"solrScore\": null, \"stars\": 0, \"department\": \"Talent Acquisition\", \"creationTs\": 1789115297, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"289969\", \"positionUrl\": \"/careers/job/563018697998611\", \"location\": \"Braunschweig, Germany\"}], \"filterDef\": {\"facets\": {\"locations\": [[\"Remote\", 999999], [\"Pune, MH, India\", 263], [\"Düsseldorf, NRW, Germany\", 182]]}, \"smartFilters\": [{\"type\": \"multi_select\", \"filterName\": \"seniority\", \"title\": \"Seniority\", \"options\": [{\"label\": \"Mid/Senior\", \"value\": \"2\"}, {\"label\": \"Entry\", \"value\": \"1\"}, {\"label\": \"Intern\", \"value\": \"0\"}], \"tooltip\": null, \"extraData\": {}, \"displayCount\": 10, \"translateOptions\": true, \"allowFreeText\": false}, {\"type\": \"multi_select\", \"filterName\": \"work_location_option\", \"title\": \"Location Type\", \"options\": [{\"label\": \"On-Site\", \"value\": \"onsite\"}, {\"label\": \"Hybrid\", \"value\": \"hybrid\"}, {\"label\": \"Remote\", \"value\": \"remote_local\"}], \"tooltip\": null, \"extraData\": {}, \"displayCount\": 10, \"translateOptions\": true, \"allowFreeText\": false}, {\"type\": \"toggle\", \"filterName\": \"include_remote\", \"title\": \"Include Eligible Remote Jobs\", \"options\": null, \"tooltip\": \"When selected, the results will include remote job opportunities\", \"extraData\": {}, \"displayCount\": 10, \"translateOptions\": false, \"allowFreeText\": false}], \"allFilters\": [{\"type\": \"multi_select_suggest\", \"filterName\": \"skills\", \"title\": \"Skills\", \"options\": [{\"label\": \"Teamwork\", \"value\": \"Teamwork\"}, {\"label\": \"German\", \"value\": \"German\"}, {\"label\": \"Microsoft Office\", \"value\": \"Microsoft Office\"}], \"tooltip\": null, \"extraData\": {}, \"displayCount\": 10, \"translateOptions\": false, \"allowFreeText\": false}, {\"type\": \"multi_select\", \"filterName\": \"country\", \"title\": \"Country\", \"options\": [{\"label\": \"India\", \"value\": \"India\"}, {\"label\": \"Germany\", \"value\": \"Germany\"}, {\"label\": \"United Kingdom\", \"value\": \"United Kingdom\"}], \"tooltip\": null, \"extraData\": {}, \"displayCount\": 10, \"translateOptions\": true, \"allowFreeText\": false}]}, \"count\": 337, \"sortBy\": \"distance\", \"appliedFilters\": {\"includeRemote\": [\"1\"], \"includeRelocation\": [\"0\"]}, \"debug\": {}, \"savedSearchMetadata\": {}, \"resultsMetaData\": {\"usedFuzzSearch\": false, \"mocTitle\": null}}, \"metadata\": null}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "563018698030825",
+   "url": "https://jobs.vodafone.com/careers/job/563018698030825",
+   "title": "Ausbildung zum Kaufmann im Dialogmarketing (m/w/d) in Erfurt (2027)",
+   "location": "EF, TH, DE",
+   "posted": "2026-09-16"
+  },
+  {
+   "id": "563018698030836",
+   "url": "https://jobs.vodafone.com/careers/job/563018698030836",
+   "title": "Ausbildung zum Kaufmann im Dialogmarketing (m/w/d) in Kabelsketal (2027)",
+   "location": "Kabelsketal, SA, DE",
+   "posted": "2026-09-17"
+  },
+  {
+   "id": "563018697998611",
+   "url": "https://jobs.vodafone.com/careers/job/563018697998611",
+   "title": "Ausbildung zum Kaufmann im Einzelhandel (m/w/d) in Braunschweig (2027)",
+   "location": "BS, NDS, DE",
+   "posted": "2026-09-11"
+  }
+ ]
+}

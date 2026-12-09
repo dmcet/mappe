@@ -1,0 +1,41 @@
+{
+ "typ": "rss",
+ "firma": "ASTRUM IT",
+ "feed": {
+  "company": "ASTRUM IT",
+  "url": "https://karriere.astrum-it.de/jobs.rss"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://karriere.astrum-it.de/jobs.rss",
+   "body": null,
+   "antwort": "<rss xmlns:ns0=\"https://teamtailor.com/locations\" version=\"2.0\">\n  <channel>\n    <title>ASTRUM IT GmbH</title>\n    <description>Freie Stellen: </description>\n    <link>https://karriere.astrum-it.de/jobs</link>\n    <item>\n      <title>Softwareentwickler C#/.NET (m/w/d) Medizintechnik</title>\n      <description>&lt;h3&gt;&lt;strong&gt;ASTRUM IT – Wir leben digitale Vitalität&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;Du hast ein abgefahrenes Statement-Shirt? Zieh es gleich an deinem ersten Tag an! Sei du selbst. Geh deinen eigenen Weg bei ASTRUM IT. Unseren Support hast du!&lt;/p&gt;&lt;p&gt;Unser Ziel ist kontinuierliches Wachstum in einer modernen Arbeit […]</description>\n      <pubDate>Thu, 25 Jul 2024 13:22:21 +0200</pubDate>\n      <link>https://karriere.astrum-it.de/jobs/4772629-softwareentwickler-c-net-m-w-d-medizintechnik</link>\n      <remoteStatus>hybrid</remoteStatus>\n      <guid>31fc1e83-47bd-45c7-86c0-6467daade80e</guid>\n      <ns0:locations>\n        <ns0:location>\n          <ns0:name />\n          <ns0:address />\n          <ns0:zip>91301</ns0:zip>\n          <ns0:city>Forchheim</ns0:city>\n          <ns0:country>Germany</ns0:country>\n        </ns0:location>\n        <ns0:location>\n          <ns0:name>Nürnberg</ns0:name>\n          <ns0:address>Nordostpark 33</ns0:address>\n          <ns0:zip>90411</ns0:zip>\n          <ns0:city>Nürnberg</ns0:city>\n          <ns0:country>Germany</ns0:country>\n        </ns0:location>\n      </ns0:locations>\n      <ns0:department>Software-Development</ns0:department>\n      <ns0:role />\n    </item>\n    <item>\n      <title>Senior Softwareentwickler C#/.NET (m/w/d) für unser Besuchermanagement VISIT</title>\n      <description>&lt;h2&gt;&lt;strong&gt;ASTRUM IT – Wir leben digitale Vitalität&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;Du hast ein abgefahrenes Statement-Shirt? Zieh es gern gleich an deinem ersten Tag an! Sei du selbst. Geh deinen eigenen Weg bei ASTRUM IT. Unseren Support hast du!&lt;/p&gt;&lt;p&gt;Unser Ziel ist kontinuierliches Wachstum in einer hybriden A […]</description>\n      <pubDate>Tue, 01 Feb 2022 12:29:45 +0100</pubDate>\n      <link>https://karriere.astrum-it.de/jobs/1565569-senior-softwareentwickler-c-net-m-w-d-fuer-unser-besuchermanagement-visit</link>\n      <remoteStatus>hybrid</remoteStatus>\n      <guid>bf97e695-5830-4268-8488-1aa99a2b58de</guid>\n      <ns0:locations>\n        <ns0:location>\n          <ns0:name>Nürnberg</ns0:name>\n          <ns0:address>Nordostpark 33</ns0:address>\n          <ns0:zip>90411</ns0:zip>\n          <ns0:city>Nürnberg</ns0:city>\n          <ns0:country>Germany</ns0:country>\n        </ns0:location>\n      </ns0:locations>\n      <ns0:department />\n      <ns0:role />\n    </item>\n    <item>\n      <title>Produktmarketing Manager (m/w/d) für VISIT in Teilzeit 20 Std./Woche</title>\n      <description>&lt;h3&gt;&lt;strong&gt;ASTRUM IT – Wir leben digitale Vitalität&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;Du hast ein abgefahrenes Statement-Shirt? Zieh es gleich an deinem ersten Tag an! Sei du selbst. Geh deinen eigenen Weg bei ASTRUM IT. Unseren Support hast du!&lt;/p&gt;&lt;p&gt;Unser Ziel ist kontinuierliches Wachstum in einer modernen Arbeit […]</description>\n      <pubDate>Wed, 11 Nov 2026 13:54:46 +0100</pubDate>\n      <link>https://karriere.astrum-it.de/jobs/8704923-produktmarketing-manager-m-w-d-fuer-visit-in-teilzeit-20-std-woche</link>\n      <remoteStatus>none</remoteStatus>\n      <guid>fd1f6d3f-10f6-4375-9cb6-5f7dadbd7712</guid>\n      <ns0:locations>\n        <ns0:location>\n          <ns0:name>Nürnberg</ns0:name>\n          <ns0:address>Nordostpark 33</ns0:address>\n          <ns0:zip>90411</ns0:zip>\n          <ns0:city>Nürnberg</ns0:city>\n          <ns0:country>Germany</ns0:country>\n        </ns0:location>\n      </ns0:locations>\n      <ns0:department />\n      <ns0:role />\n    </item>\n    </channel>\n</rss>"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "31fc1e83-47bd-45c7-86c0-6467daade80e",
+   "url": "https://karriere.astrum-it.de/jobs/4772629-softwareentwickler-c-net-m-w-d-medizintechnik",
+   "title": "Softwareentwickler C#/.NET (m/w/d) Medizintechnik",
+   "location": "Forchheim, Nürnberg",
+   "remote": "hybrid",
+   "posted": "2024-07-25"
+  },
+  {
+   "id": "bf97e695-5830-4268-8488-1aa99a2b58de",
+   "url": "https://karriere.astrum-it.de/jobs/1565569-senior-softwareentwickler-c-net-m-w-d-fuer-unser-besuchermanagement-visit",
+   "title": "Senior Softwareentwickler C#/.NET (m/w/d) für unser Besuchermanagement VISIT",
+   "location": "Nürnberg",
+   "remote": "hybrid",
+   "posted": "2022-02-01"
+  },
+  {
+   "id": "fd1f6d3f-10f6-4375-9cb6-5f7dadbd7712",
+   "url": "https://karriere.astrum-it.de/jobs/8704923-produktmarketing-manager-m-w-d-fuer-visit-in-teilzeit-20-std-woche",
+   "title": "Produktmarketing Manager (m/w/d) für VISIT in Teilzeit 20 Std./Woche",
+   "location": "Nürnberg",
+   "posted": "2026-11-11"
+  }
+ ]
+}

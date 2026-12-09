@@ -1,0 +1,26 @@
+{
+ "typ": "jobboard",
+ "firma": "Bayernwerk Netz GmbH",
+ "feed": {
+  "company": "Bayernwerk Netz GmbH",
+  "url": "https://jobs.eon.com/de",
+  "type": "jobboard",
+  "muster": "^Bayernwerk Netz"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://jobs.eon.com/api/filter/map",
+   "body": "{\"locale\": \"de\", \"filterSearchParams\": {\"searchQuery\": \"\", \"filter\": {}}}",
+   "antwort": "{\"jobMapPins\": [{\"_geoloc\": [{\"lat\": 47.1615598, \"lng\": 27.5837814}, {\"lat\": 46.5446253, \"lng\": 24.561196}, {\"lat\": 45.7397356, \"lng\": 21.2249155}], \"data\": {\"company\": \"E.ON Energie România S.A.\", \"idClient\": \"743\", \"locations\": [{\"city\": \"Iași\", \"cityState\": \"Iași, Iași\", \"country\": \"Rumänien\", \"countryCode\": \"RO\", \"county\": \"Jassy\", \"state\": \"Iași\", \"stateShort\": \"\", \"zipCode\": \"700014\"}, {\"city\": \"Neumarkt am Mieresch\", \"cityState\": \"Neumarkt am Mieresch, Neumarkt am Mieresch\", \"country\": \"Rumänien\", \"countryCode\": \"RO\", \"county\": \"Mieresch\", \"state\": \"Neumarkt am Mieresch\", \"stateShort\": \"\", \"zipCode\": \"540554\"}, {\"city\": \"Temeswar\", \"cityState\": \"Temeswar, Temeswar\", \"country\": \"Rumänien\", \"countryCode\": \"RO\", \"county\": \"Temesch\", \"state\": \"Temeswar\", \"stateShort\": \"\", \"zipCode\": \"300207\"}], \"title\": \"Inginer DevOps\"}}, {\"_geoloc\": [{\"lat\": 50.102482, \"lng\": 8.5474571}], \"data\": {\"city\": \"Frankfurt-Höchst\", \"company\": \"Süwag Vertrieb AG & Co KG\", \"country\": \"Deutschland\", \"idClient\": \"6462\", \"locations\": [{\"city\": \"Frankfurt-Höchst\", \"cityState\": \"Frankfurt-Höchst, Hessen\", \"coordinates\": {\"lat\": \"50,102482\", \"lng\": \"8,5474571\"}, \"country\": \"Deutschland\", \"countryCode\": \"DEU\", \"isPrimary\": true, \"state\": \"Hessen\", \"stateShort\": \"HE\", \"zipCode\": \"65929\"}], \"state\": \"Hessen\", \"title\": \"Trainee Produkt- und Vertriebskanalmanagement (m|w|d)\"}}, {\"_geoloc\": [{\"lat\": 48.56074584807807, \"lng\": 12.089724587033691}], \"data\": {\"company\": \"Bayernwerk Netz GmbH\", \"idClient\": \"1301\", \"locations\": [{\"city\": \"Altdorf\", \"cityState\": \"Altdorf, Bayern\", \"country\": \"Deutschland\", \"countryCode\": \"DE\", \"county\": \"Landkreis Landshut\", \"state\": \"Bayern\", \"stateShort\": \"BY\", \"zipCode\": \"84032\"}], \"title\": \"Ausbildung Elektroniker für Betriebstechnik (m/w/d) Altdorf\"}}], \"totalHits\": 356}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "1301",
+   "url": "https://jobs.eon.com/de/job/x/1301",
+   "title": "Ausbildung Elektroniker für Betriebstechnik (m/w/d) Altdorf",
+   "location": "Altdorf"
+  }
+ ]
+}

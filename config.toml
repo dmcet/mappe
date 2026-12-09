@@ -19,7 +19,8 @@ max_mb = 5                # larger pages are not listings
 # Job search (no Claude calls). See docs/job-search-plan.md.
 [search]
 # Also available: "remoteok" (mostly US jobs).
-sources = ["ba", "arbeitnow", "remotive", "jobicy", "himalayas", "hn"]
+# "bund", "interamt" and "niedersachsen" are public-sector job portals.
+sources = ["ba", "bund", "interamt", "niedersachsen", "arbeitnow", "remotive", "jobicy", "himalayas", "hn"]
 max_results_per_source = 100
 max_age_days = 30
 radius_km = 30

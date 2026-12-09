@@ -1,0 +1,59 @@
+{
+ "typ": "ashby",
+ "firma": "AVIV Germany (immowelt)",
+ "feed": {
+  "company": "AVIV Germany (immowelt)",
+  "url": "https://jobs.ashbyhq.com/aviv",
+  "type": "ashby"
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://api.ashbyhq.com/posting-api/job-board/aviv",
+   "body": null,
+   "antwort": "{\"jobs\": [{\"id\": \"f5a49586-e912-4808-a365-db600b254f87\", \"title\": \"Senior Analyst, Marketing Measurement & Experimentation\", \"department\": \"Technical\", \"team\": \"Data - Aviv Group\", \"employmentType\": \"FullTime\", \"location\": \"Berlin\", \"secondaryLocations\": [], \"publishedAt\": \"2026-11-13T07:48:14.712+00:00\", \"isListed\": true, \"isRemote\": true, \"workplaceType\": \"Hybrid\", \"jobUrl\": \"https://jobs.ashbyhq.com/aviv/f5a49586-e912-4808-a365-db600b254f87\", \"applyUrl\": \"https://jobs.ashbyhq.com/aviv/f5a49586-e912-4808-a365-db600b254f87/application\", \"descriptionHtml\": \"<p style=\\\"min-height:1.5em\\\">AVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust &amp; Safety exists to protect that experience, and our north star is the share of leads  […]\", \"descriptionPlain\": \"AVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust & Safety exists to protect that experience, and our north star is the share of leads that flow from good visitors to  […]\"}, {\"id\": \"7ab4fe2b-5a28-46e4-87b2-1cd0ee5ad876\", \"title\": \"Staff Backend Engineer Trust & Safety (m/w/d)\", \"department\": \"Technical\", \"team\": \"Engineering - Aviv Group\", \"employmentType\": \"FullTime\", \"location\": \"Berlin\", \"secondaryLocations\": [], \"publishedAt\": \"2026-10-26T21:44:30.580+00:00\", \"isListed\": true, \"isRemote\": true, \"workplaceType\": \"Hybrid\", \"jobUrl\": \"https://jobs.ashbyhq.com/aviv/7ab4fe2b-5a28-46e4-87b2-1cd0ee5ad876\", \"applyUrl\": \"https://jobs.ashbyhq.com/aviv/7ab4fe2b-5a28-46e4-87b2-1cd0ee5ad876/application\", \"descriptionHtml\": \"<h2>Why This Role</h2><p style=\\\"min-height:1.5em\\\">Trust is what makes a real estate marketplace work: home seekers, owners and professionals all need to know that listings, accounts and interactions are genuine. AVIV's Trust &amp; Safety organization builds the detection, scoring and verification me […]\", \"descriptionPlain\": \"WHY THIS ROLE\\n\\nTrust is what makes a real estate marketplace work: home seekers, owners and professionals all need to know that listings, accounts and interactions are genuine. AVIV's Trust & Safety organization builds the detection, scoring and verification mechanisms that protect that trust across […]\"}, {\"id\": \"bd80c167-7fcd-4369-b361-b8fdbac2a783\", \"title\": \"Staff ML Engineer - Trust & Safety \", \"department\": \"Technical\", \"team\": \"Data - Aviv Group\", \"employmentType\": \"FullTime\", \"location\": \"Berlin\", \"secondaryLocations\": [], \"publishedAt\": \"2026-10-26T23:33:07.625+00:00\", \"isListed\": true, \"isRemote\": true, \"workplaceType\": \"Hybrid\", \"jobUrl\": \"https://jobs.ashbyhq.com/aviv/bd80c167-7fcd-4369-b361-b8fdbac2a783\", \"applyUrl\": \"https://jobs.ashbyhq.com/aviv/bd80c167-7fcd-4369-b361-b8fdbac2a783/application\", \"descriptionHtml\": \"<h2>Why This Role</h2><p style=\\\"min-height:1.5em\\\">AVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust &amp; Safety exists to protect that experience, and our north star  […]\", \"descriptionPlain\": \"WHY THIS ROLE\\n\\nAVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust & Safety exists to protect that experience, and our north star is the share of leads that flow from go […]\"}, {\"id\": \"295f8e70-1429-4afa-b0f5-7df7ac9e9f9d\", \"title\": \"Senior Product Analyst - Trust and Safety\", \"department\": \"Technical\", \"team\": \"Data - Aviv Group\", \"employmentType\": \"FullTime\", \"location\": \"Berlin\", \"secondaryLocations\": [], \"publishedAt\": \"2026-10-27T14:25:51.456+00:00\", \"isListed\": true, \"isRemote\": true, \"workplaceType\": \"Hybrid\", \"jobUrl\": \"https://jobs.ashbyhq.com/aviv/295f8e70-1429-4afa-b0f5-7df7ac9e9f9d\", \"applyUrl\": \"https://jobs.ashbyhq.com/aviv/295f8e70-1429-4afa-b0f5-7df7ac9e9f9d/application\", \"descriptionHtml\": \"<p style=\\\"min-height:1.5em\\\">Why This Role<br /><br />AVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust &amp; Safety exists to protect that experience, and our north st […]\", \"descriptionPlain\": \"Why This Role\\n\\nAVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust & Safety exists to protect that experience, and our north star is the share of leads that flow from go […]\"}, {\"id\": \"54ac7816-115b-4725-99a5-b4b2b277c81a\", \"title\": \"Senior Security Architect (w/m/d)\", \"department\": \"Technical\", \"team\": \"Engineering - Aviv Group\", \"employmentType\": \"FullTime\", \"location\": \"Berlin\", \"secondaryLocations\": [], \"publishedAt\": \"2026-11-20T08:26:17.357+00:00\", \"isListed\": true, \"isRemote\": true, \"workplaceType\": \"Hybrid\", \"jobUrl\": \"https://jobs.ashbyhq.com/aviv/54ac7816-115b-4725-99a5-b4b2b277c81a\", \"applyUrl\": \"https://jobs.ashbyhq.com/aviv/54ac7816-115b-4725-99a5-b4b2b277c81a/application\", \"descriptionHtml\": \"<p style=\\\"min-height:1.5em\\\">Why This Role<br /><br />AVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust &amp; Safety exists to protect that experience, and our north st […]\", \"descriptionPlain\": \"Why This Role\\n\\nAVIV Group runs some of Europe's best-known real estate platforms, and every one of them depends on trust: people need to find a home or a tenant, not a scam or a dead listing. Trust & Safety exists to protect that experience, and our north star is the share of leads that flow from go […]\"}], \"apiVersion\": \"1\"}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "f5a49586-e912-4808-a365-db600b254f87",
+   "url": "https://jobs.ashbyhq.com/aviv/f5a49586-e912-4808-a365-db600b254f87",
+   "title": "Senior Analyst, Marketing Measurement & Experimentation",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "posted": "2026-11-13"
+  },
+  {
+   "id": "7ab4fe2b-5a28-46e4-87b2-1cd0ee5ad876",
+   "url": "https://jobs.ashbyhq.com/aviv/7ab4fe2b-5a28-46e4-87b2-1cd0ee5ad876",
+   "title": "Staff Backend Engineer Trust & Safety (m/w/d)",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "posted": "2026-10-26"
+  },
+  {
+   "id": "bd80c167-7fcd-4369-b361-b8fdbac2a783",
+   "url": "https://jobs.ashbyhq.com/aviv/bd80c167-7fcd-4369-b361-b8fdbac2a783",
+   "title": "Staff ML Engineer - Trust & Safety",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "posted": "2026-10-26"
+  },
+  {
+   "id": "295f8e70-1429-4afa-b0f5-7df7ac9e9f9d",
+   "url": "https://jobs.ashbyhq.com/aviv/295f8e70-1429-4afa-b0f5-7df7ac9e9f9d",
+   "title": "Senior Product Analyst - Trust and Safety",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "posted": "2026-10-27"
+  },
+  {
+   "id": "54ac7816-115b-4725-99a5-b4b2b277c81a",
+   "url": "https://jobs.ashbyhq.com/aviv/54ac7816-115b-4725-99a5-b4b2b277c81a",
+   "title": "Senior Security Architect (w/m/d)",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "posted": "2026-11-20"
+  }
+ ]
+}

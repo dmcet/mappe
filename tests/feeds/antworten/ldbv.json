@@ -1,0 +1,47 @@
+{
+ "typ": "ldbv",
+ "firma": "LDBV (Landesamt für Digitalisierung, Breitband und Vermessung)",
+ "feed": {
+  "company": "LDBV (Landesamt für Digitalisierung, Breitband und Vermessung)",
+  "url": "https://www.ldbv.bayern.de/api/Job/list/1",
+  "type": "ldbv"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://www.ldbv.bayern.de/api/Job/list/1",
+   "body": null,
+   "antwort": "\n<div class=\"container\">\n<table class=\"table\">\n<thead>\n<tr>\n<th scope=\"col\">Stellenangebot</th>\n<th scope=\"col\">Standort</th>\n<th scope=\"col\">Bewerbungsfrist</th>\n<th scope=\"col\">Eingruppierung / Besoldung</th>\n<th scope=\"col\">vsl. Einstellung</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"?841\" class=\"\">Initiativbewerbung</a></th>\n<td>Aichach<br>  Augsburg<br>  Landshut<br>  Marktredwitz<br>  München (Alexandrastraße)<br>  München (St-Martin-Straße)<br>  Nürnberg<br>  Regensburg<br>  Straubing<br>  </td>\n<td>31.12.2027</td>\n<td></td>\n<td>baldmöglichst</td>\n</tr>\n<tr>\n<td><a href=\"?852\" class=\"\">Duales Studium - Verwaltungsinformatik</a></th>\n<td>Augsburg<br>  Hof<br>  Marktredwitz<br>  München (St-Martin-Straße)<br>  Nürnberg<br>  </td>\n<td>26.03.2027</td>\n<td></td>\n<td>baldmöglichst</td>\n</tr>\n<tr>\n<td><a href=\"?857\" class=\"\">Bachelor Informatik - Duales Studium</a></th>\n<td>LDBV Abt. 4<br>  München (St-Martin-Straße)<br>  Nürnberg<br>  </td>\n<td>01.01.2030</td>\n<td></td>\n<td>baldmöglichst</td>\n</tr>\n<tr>\n<td><a href=\"?1013\" class=\"\">Senior Java Backend-Entwickler (w/m/d)</a></th>\n<td>München (St-Martin-Straße)<br>  </td>\n<td>14.12.2026</td>\n<td>Bis E11/ A11</td>\n<td>baldmöglichst</td>\n</tr>\n</tbody>\n</table>\n</div>"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "LDBV-841",
+   "url": "https://www.ldbv.bayern.de/job/stellenangebote/it.html?841",
+   "title": "Initiativbewerbung",
+   "location": "Aichach, Augsburg, Landshut, Marktredwitz, München (Alexandrastraße), München (St-Martin-Straße), Nürnberg, Regensburg, Straubing",
+   "ad_url": "https://www.ldbv.bayern.de/api/Job/details/841"
+  },
+  {
+   "id": "LDBV-852",
+   "url": "https://www.ldbv.bayern.de/job/stellenangebote/it.html?852",
+   "title": "Duales Studium - Verwaltungsinformatik",
+   "location": "Augsburg, Hof, Marktredwitz, München (St-Martin-Straße), Nürnberg",
+   "ad_url": "https://www.ldbv.bayern.de/api/Job/details/852"
+  },
+  {
+   "id": "LDBV-857",
+   "url": "https://www.ldbv.bayern.de/job/stellenangebote/it.html?857",
+   "title": "Bachelor Informatik - Duales Studium",
+   "location": "LDBV Abt. 4, München (St-Martin-Straße), Nürnberg",
+   "ad_url": "https://www.ldbv.bayern.de/api/Job/details/857"
+  },
+  {
+   "id": "LDBV-1013",
+   "url": "https://www.ldbv.bayern.de/job/stellenangebote/it.html?1013",
+   "title": "Senior Java Backend-Entwickler (w/m/d)",
+   "location": "München (St-Martin-Straße)",
+   "ad_url": "https://www.ldbv.bayern.de/api/Job/details/1013"
+  }
+ ]
+}

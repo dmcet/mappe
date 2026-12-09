@@ -1,0 +1,39 @@
+{
+ "typ": "greenhouse",
+ "firma": "IONOS Group SE",
+ "feed": {
+  "company": "IONOS Group SE",
+  "url": "https://boards-api.greenhouse.io/v1/boards/ionos/jobs"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://boards-api.greenhouse.io/v1/boards/ionos/jobs",
+   "body": null,
+   "antwort": "{\"jobs\": [{\"absolute_url\": \"https://job-boards.eu.greenhouse.io/ionos/jobs/5043466101\", \"data_compliance\": [{\"type\": \"gdpr\", \"requires_consent\": false, \"requires_processing_consent\": false, \"requires_retention_consent\": false, \"retention_period\": null, \"demographic_data_consent_applies\": false}], \"internal_job_id\": 4615472101, \"location\": {\"name\": \"Revaler Straße 28-31, 10245 Berlin\"}, \"metadata\": [{\"id\": 6283808101, \"name\": \"Company Name\", \"value\": [\"IONOS Cloud GmbH\"], \"value_type\": \"multi_select\"}, {\"id\": 13658638101, \"name\": \"Recruiter\", \"value\": \"Landmann, Dennis\", \"value_type\": \"single_select\"}, {\"id\": 5882518101, \"name\": \"Employment Type\", \"value\": \"Full-time\", \"value_type\": \"single_select\"}], \"id\": 5043466101, \"updated_at\": \"2026-11-25T12:36:43-05:00\", \"requisition_id\": \"1704\", \"title\": \"Business Partner Manager (f/m/d) Channel Sales\", \"company_name\": \"IONOS DE\", \"first_published\": \"2026-11-20T07:53:40-05:00\", \"language\": \"de\", \"application_deadline\": null}, {\"absolute_url\": \"https://job-boards.eu.greenhouse.io/ionos/jobs/5043465101\", \"data_compliance\": [{\"type\": \"gdpr\", \"requires_consent\": false, \"requires_processing_consent\": false, \"requires_retention_consent\": false, \"retention_period\": null, \"demographic_data_consent_applies\": false}], \"internal_job_id\": 4615472101, \"location\": {\"name\": \"Im Mediapark 6a/b, 50670 Köln\"}, \"metadata\": [{\"id\": 6283808101, \"name\": \"Company Name\", \"value\": [\"IONOS Cloud GmbH\"], \"value_type\": \"multi_select\"}, {\"id\": 13658638101, \"name\": \"Recruiter\", \"value\": \"Landmann, Dennis\", \"value_type\": \"single_select\"}, {\"id\": 5882518101, \"name\": \"Employment Type\", \"value\": \"Full-time\", \"value_type\": \"single_select\"}], \"id\": 5043465101, \"updated_at\": \"2026-11-25T12:34:07-05:00\", \"requisition_id\": \"1704\", \"title\": \"Business Partner Manager (f/m/d) Channel Sales\", \"company_name\": \"IONOS DE\", \"first_published\": \"2026-11-20T07:52:09-05:00\", \"language\": \"de\", \"application_deadline\": null}, {\"absolute_url\": \"https://job-boards.eu.greenhouse.io/ionos/jobs/5041745101\", \"data_compliance\": [{\"type\": \"gdpr\", \"requires_consent\": false, \"requires_processing_consent\": false, \"requires_retention_consent\": false, \"retention_period\": null, \"demographic_data_consent_applies\": false}], \"internal_job_id\": 4615472101, \"location\": {\"name\": \"Hinterm Hauptbahnhof 3-5, 76137 Karlsruhe\"}, \"metadata\": [{\"id\": 6283808101, \"name\": \"Company Name\", \"value\": [\"IONOS Cloud GmbH\"], \"value_type\": \"multi_select\"}, {\"id\": 13658638101, \"name\": \"Recruiter\", \"value\": \"Landmann, Dennis\", \"value_type\": \"single_select\"}, {\"id\": 5882518101, \"name\": \"Employment Type\", \"value\": \"Full-time\", \"value_type\": \"single_select\"}], \"id\": 5041745101, \"updated_at\": \"2026-11-25T12:31:09-05:00\", \"requisition_id\": \"1704\", \"title\": \"Business Partner Manager (f/m/d) Channel Sales\", \"company_name\": \"IONOS DE\", \"first_published\": \"2026-11-18T16:02:40-05:00\", \"language\": \"de\", \"application_deadline\": null}], \"meta\": {\"total\": 42}}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "5043466101",
+   "url": "https://job-boards.eu.greenhouse.io/ionos/jobs/5043466101",
+   "title": "Business Partner Manager (f/m/d) Channel Sales",
+   "location": "Revaler Straße 28-31, 10245 Berlin",
+   "posted": "2026-11-20"
+  },
+  {
+   "id": "5043465101",
+   "url": "https://job-boards.eu.greenhouse.io/ionos/jobs/5043465101",
+   "title": "Business Partner Manager (f/m/d) Channel Sales",
+   "location": "Im Mediapark 6a/b, 50670 Köln",
+   "posted": "2026-11-20"
+  },
+  {
+   "id": "5041745101",
+   "url": "https://job-boards.eu.greenhouse.io/ionos/jobs/5041745101",
+   "title": "Business Partner Manager (f/m/d) Channel Sales",
+   "location": "Hinterm Hauptbahnhof 3-5, 76137 Karlsruhe",
+   "posted": "2026-11-18"
+  }
+ ]
+}
