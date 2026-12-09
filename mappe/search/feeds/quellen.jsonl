@@ -15,6 +15,7 @@
 {"branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_muster": "Vacancies/", "feed_param": {"id_muster": "Vacancies/(\\d+)"}, "feed_typ": "html", "feed_url": ["https://recruitingapp-5499.de.umantis.com/Jobs/1?lang=ger"], "karriereseite": "https://www.abrechnungszentrum-emmendingen.de/fuer-bewerber/stellenangebote", "name": "Abrechnungszentrum Emmendingen"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "html", "feed_url": ["https://acandis.com/karriere/stellenangebote/"], "karriereseite": "https://www.acandis.com/karriere/stellenangebote/", "name": "Acandis"}
 {"feed_param": {"seite": "tx_oycimport_vacancylist[page]"}, "feed_typ": "rexx", "feed_url": ["https://karriere.adac.de/jobangebote-stellenanzeigen.html"], "karriereseite": "https://karriere.adac.de/jobangebote-stellenanzeigen.html", "name": "ADAC (inkl. ADAC IT Service GmbH, ADAC SE)"}
+{"ba_arbeitgeber": ["Adacor"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://jobs.adacor.com", "name": "Adacor Hosting"}
 {"feed_muster": "ADG Apotheken", "feed_typ": "dvinci", "feed_url": ["https://jobs.phoenixgroup.eu/portal/hp-germany/jobPublication/list.json"], "karriereseite": "https://www.adg.de/unternehmen/karriere/stellenangebote", "name": "ADG Apotheken-Dienstleistungsgesellschaft"}
 {"ba_arbeitgeber": ["adidas"], "feed_typ": "successfactors", "feed_url": ["https://jobs.adidas-group.com/search/?q=&locationsearch=Herzogenaurach"], "karriereseite": "https://jobs.adidas-group.com/search/?q=&locationsearch=Herzogenaurach", "name": "adidas"}
 {"ba_arbeitgeber": ["ADS-TEC"], "branche": "Elektrotechnik", "feed_typ": "dvinci", "feed_url": ["https://adstec-karriere.dvinci-hr.com/jobPublication/list.json"], "karriereseite": "https://adstec-karriere.dvinci-hr.com/", "name": "ADS-TEC Energy"}
@@ -22,6 +23,7 @@
 {"ba_arbeitgeber": ["Advancis"], "branche": "Elektrotechnik", "karriereseite": "https://www.advancis.de/karriere", "name": "Advancis Software & Services"}
 {"ba_arbeitgeber": ["Advantest Europe"], "feed_typ": "myjobshop", "feed_url": ["https://jobs.advantest-career.de/search"], "name": "Advantest Europe GmbH"}
 {"ba_arbeitgeber": ["Adyen"], "branche": "Finanzmarkt- & Zahlungsinfrastruktur", "karriereseite": "https://careers.adyen.com/locations/berlin", "name": "Adyen (Deutschland)"}
+{"ba_arbeitgeber": ["Aerologic"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "name": "Aerologic"}
 {"branche": "Touristik, Reise & Ticketing", "feed_typ": "personio", "feed_url": ["https://aer-group.jobs.personio.de/xml"], "karriereseite": "https://www.aerticket.de/de/karriere", "name": "AERTiCKET GmbH (AER Group)"}
 {"branche": "Kirchliche und Wohlfahrts-IT", "feed_muster": "/job/\\d+/(?!Initiativ)", "feed_typ": "html", "feed_url": ["https://agaplesion-jobs.softgarden.io/de/vacancies"], "karriereseite": "https://agaplesion-jobs.softgarden.io/de/vacancies", "name": "AGAPLESION gAG"}
 {"feed_typ": "successfactors", "feed_url": ["https://careers.agcocorp.com/search/?q=&locationsearch=Germany"], "karriereseite": "https://careers.agcocorp.com/search/?q=&locationsearch=Germany", "name": "AGCO / Fendt"}
@@ -30,6 +32,7 @@
 {"ba_arbeitgeber": ["Agilis"], "branche": "Bahn & öffentlicher Verkehr", "karriereseite": "http://karriere.agilis.de", "name": "Agilis"}
 {"ba_arbeitgeber": ["AGRAVIS Raiffeisen AG"], "feed_muster": "/jobboerse/detail/", "feed_typ": "html", "feed_url": ["https://www.agravis.de/de/unternehmen/jobs-karriere/fachbereiche/it"], "karriereseite": "https://www.agravis.de/de/unternehmen/jobs-karriere/jobboerse", "name": "AGRAVIS Raiffeisen"}
 {"ba_arbeitgeber": ["AIDA"], "branche": "Touristik, Reise & Ticketing", "karriereseite": "https://www.aida.de/karriere", "name": "AIDA Cruises (AIDA Kreuzfahrten)"}
+{"branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "html", "feed_url": ["https://www.aip.de/en/career/jobs/"], "karriereseite": "https://www.aip.de/en/career/jobs/", "name": "AIP Potsdam"}
 {"branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_typ": "workday", "feed_url": ["https://ag.wd3.myworkdayjobs.com/Airbus"], "karriereseite": "https://ag.wd3.myworkdayjobs.com/Airbus", "name": "Airbus (Commercial, Helicopters, Operations)"}
 {"ba_arbeitgeber": ["Airbus Defence and Space"], "feed_typ": "workday", "feed_url": ["https://ag.wd3.myworkdayjobs.com/Airbus"], "karriereseite": "https://ag.wd3.myworkdayjobs.com/Airbus", "name": "Airbus Defence and Space"}
 {"branche": "Finanzmarkt- & Zahlungsinfrastruktur", "feed_typ": "persis", "feed_url": ["https://airplus.mypersis.de/persis/public?fn=bm.ausschreibungsuebersicht&cfg_kbez=Internet"], "karriereseite": "https://airplus.mypersis.de/persis/public?fn=bm.ausschreibungsuebersicht&cfg_kbez=Internet", "name": "AirPlus (SEB Kort Germany)"}
@@ -63,6 +66,7 @@
 {"ba_arbeitgeber": ["Ammerländer Versicherung"], "branche": "Banken & Versicherungen inkl. Banken-IT", "karriereseite": "https://www.ammerlaender-versicherung.de/karriere", "name": "Ammerländer Versicherung"}
 {"feed_typ": "myjobshop", "feed_url": ["https://jobs.amprion.net/search"], "karriereseite": "https://jobs.amprion.net/", "name": "Amprion"}
 {"ba_arbeitgeber": ["STIHL"], "ba_ohne": ["Schweiz"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://career.stihl.com", "name": "ANDREAS STIHL AG & Co. KG"}
+{"ba_arbeitgeber": ["ANEXIA"], "branche": "Internet-Infrastruktur & Hosting", "feed_muster": "/careers/jobs/[a-z0-9]{20,}", "feed_typ": "html", "feed_url": ["https://anexia.com/de/careers/jobs"], "karriereseite": "https://anexia.com/de/careers/jobs", "name": "ANEXIA Internetdienstleistungs GmbH"}
 {"branche": "Handel Non-Food – Konzern- und Verbund-IT", "feed_typ": "rexx", "feed_url": ["https://jobs.anwr-group.com/"], "karriereseite": "https://jobs.anwr-group.com/", "name": "ANWR Group (Sport 2000, Schuh-Verbund)"}
 {"branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_muster": "AOK Baden-Württemberg", "feed_typ": "aok", "feed_url": ["https://www.aok.de/karriere/applications.json"], "karriereseite": "https://www.aok.de/karriere/stellenangebote/", "name": "AOK Baden-Württemberg"}
 {"ba_arbeitgeber": ["AOK Bayern"], "feed_muster": "AOK Bayern", "feed_typ": "aok", "feed_url": ["https://www.aok.de/karriere/applications.json"], "karriereseite": "https://www.aok.de/karriere/stellenangebote/?bundesland=bayern", "name": "AOK Bayern"}
@@ -118,6 +122,7 @@
 {"ba_arbeitgeber": ["Baader Bank"], "karriereseite": "https://www.baaderbank.de/en/career", "name": "Baader Bank"}
 {"ba_arbeitgeber": ["Babbel"], "branche": "Bildungs- & Fachverlage mit Digitalplattformen", "karriereseite": "https://www.babbel.com", "name": "Babbel"}
 {"ba_arbeitgeber": ["Bad Honnef AG"], "branche": "Energieversorger & Netzbetreiber", "feed_param": {"key": "c141ef39c57c45b65256837e8e8228bbfebc562c"}, "feed_typ": "bite", "feed_url": ["https://www.bhag.de/karriere/stellenangebote/"], "karriereseite": "http://www.bhag.de/", "name": "Bad Honnef AG"}
+{"ba_arbeitgeber": ["Baden Airpark"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "karriereseite": "https://www.baden-airpark.de/unternehmen/karriere-baden-airpark-gmbh/", "name": "Baden Airpark"}
 {"ba_arbeitgeber": ["badenova"], "branche": "Energieversorger & Netzbetreiber", "karriereseite": "https://www.badenova.de/karriere/stellenangebote", "name": "badenova AG & Co. KG"}
 {"branche": "Handel Non-Food – Konzern- und Verbund-IT", "feed_typ": "html", "feed_url": ["https://bader-karriere.de/stellenmarkt/"], "karriereseite": "https://bader-karriere.de/stellenmarkt/", "name": "Bader GmbH & Co. KG (Versandhaus, Pforzheim)"}
 {"ba_arbeitgeber": ["Bundesamt für Wirtschaft und Ausfuhrkontrolle", "BAFA"], "branche": "Behörden & Landes-/Bundes-IT", "karriereseite": "https://www.bafa.de/DE/Bundesamt/Karriere/karriere_node.html", "name": "BAFA (Bundesamt für Wirtschaft und Ausfuhrkontrolle)"}
@@ -279,7 +284,9 @@
 {"branche": "Bildungs- & Fachverlage mit Digitalplattformen", "feed_muster": "-m-w-d", "feed_typ": "html", "feed_url": ["https://karriere.hanser.de/"], "karriereseite": "https://karriere.hanser.de/", "name": "Carl Hanser Verlag"}
 {"branche": "Behörden & Landes-/Bundes-IT", "feed_typ": "html", "feed_url": ["https://uol.de/jobs"], "karriereseite": "https://uol.de/jobs", "name": "Carl von Ossietzky Universität Oldenburg"}
 {"branche": "Software Wohnungswirtschaft/Immobilienverwaltung", "feed_typ": "personio", "feed_url": ["https://casavi.jobs.personio.de/xml"], "karriereseite": "https://casavi.jobs.personio.de/", "name": "casavi GmbH"}
+{"branche": "Staatliche Lotterien", "feed_typ": "html", "feed_url": ["https://www.glueckimjob.cal-group.at/it-karriere"], "karriereseite": "https://www.glueckimjob.cal-group.at/jobs", "name": "Casinos Austria und Österreichische Lotterien (CAL Group)"}
 {"ba_arbeitgeber": ["CCV Deutschland"], "karriereseite": "https://www.ccv.eu/de/karriere/", "name": "CCV Deutschland"}
+{"ba_arbeitgeber": ["centron"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://www.centron.de/ressourcen/karriere", "name": "centron"}
 {"ba_arbeitgeber": ["CEWE"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://company.cewe.de/de/karriere.html", "name": "CEWE"}
 {"ba_arbeitgeber": ["Ceyoniq Technology"], "branche": "Kommunale IT-Dienstleister anderer Länder", "feed_muster": "/job/", "feed_typ": "html", "feed_url": ["https://ceyoniq.com/karriere/"], "karriereseite": "https://ceyoniq.com/karriere/", "name": "Ceyoniq Technology GmbH"}
 {"feed_typ": "recruitee", "feed_url": ["https://careers.chaos.com/api/offers/"], "name": "Chaos (Enscape)"}
@@ -303,6 +310,7 @@
 {"branche": "Bausparkassen und Kreditauskunfteien", "feed_typ": "personio", "feed_url": ["https://coeo-group-gmbh.jobs.personio.de/xml"], "karriereseite": "https://www.coeo-group.ai/career/", "name": "coeo Inkasso (coeo Group)"}
 {"branche": "Bausparkassen und Kreditauskunfteien", "feed_typ": "smartrecruiters", "feed_url": ["https://jobs.smartrecruiters.com/Coface"], "karriereseite": "https://jobs.smartrecruiters.com/Coface", "name": "Coface Deutschland"}
 {"ba_arbeitgeber": ["cogniport"], "branche": "Kommunale IT-Dienstleister anderer Länder", "karriereseite": "https://www.cogniport.de/", "name": "cogniport GmbH"}
+{"ba_arbeitgeber": ["ColocationIX"], "branche": "Internet-Infrastruktur & Hosting", "feed_muster": "/rechenzentrum-stellenangebote/.+", "feed_typ": "html", "feed_url": ["https://www.colocationix.de/%C3%BCber-uns/rechenzentrum-stellenangebote/"], "karriereseite": "https://www.colocationix.de/%C3%BCber-uns/rechenzentrum-stellenangebote/", "name": "ColocationIX"}
 {"branche": "Fachsoftware Steuer/Recht/Buchhaltung/Verwaltung", "feed_typ": "html", "feed_url": ["https://karriere.comarch.de/stellenangebote/"], "karriereseite": "https://karriere.comarch.de/stellenangebote/", "name": "Comarch Software und Beratung AG"}
 {"ba_arbeitgeber": ["combit"], "branche": "Unternehmenssoftware-Hersteller", "feed_typ": "personio", "feed_url": ["https://combit.jobs.personio.de/xml"], "karriereseite": "https://www.combit.net/karriere/", "name": "combit Software GmbH"}
 {"ba_arbeitgeber": ["Commerz Real"], "branche": "Asset Management, Fondsgesellschaften & Spezialfinanzierer", "karriereseite": "https://www.commerzreal.com/de/jobs/", "name": "Commerz Real AG"}
@@ -313,6 +321,7 @@
 {"ba_arbeitgeber": ["Condor"], "branche": "Touristik, Reise & Ticketing", "karriereseite": "https://www.condor.com/de/karriere", "name": "Condor Flugdienst GmbH"}
 {"ba_arbeitgeber": ["congstar"], "branche": "Telekommunikation", "karriereseite": "https://www.congstar.de/das-ist-congstar/jobs-karriere/", "name": "congstar GmbH"}
 {"ba_arbeitgeber": ["Connext Communication"], "karriereseite": "https://karriere.connext.de/entwicklung/", "name": "Connext Communication"}
+{"ba_arbeitgeber": ["conova"], "branche": "Internet-Infrastruktur & Hosting", "feed_muster": "/stellenangebot/.+", "feed_typ": "html", "feed_url": ["https://www.conova.com/karriere/offene-stellen/"], "karriereseite": "https://www.conova.com/karriere/offene-stellen/", "name": "conova communications"}
 {"feed_typ": "rexx", "feed_url": ["https://career.conrad.com/"], "karriereseite": "https://career.conrad.com/", "name": "Conrad Electronic"}
 {"ba_arbeitgeber": ["Consolinno"], "branche": "Energieversorger & Netzbetreiber", "feed_typ": "personio", "feed_url": ["https://consolinno.jobs.personio.de/xml"], "karriereseite": "https://consolinno.de/karriere/", "name": "Consolinno"}
 {"feed_typ": "personio", "feed_url": ["https://contabo.jobs.personio.de/xml"], "karriereseite": "https://contabo.jobs.personio.de/", "name": "Contabo"}
@@ -474,6 +483,7 @@
 {"ba_arbeitgeber": ["Deutsche Rentenversicherung Schwaben"], "ba_ohne": ["Klinik"], "feed_muster": "drv-schwaben-karriere\\.de/[A-Z0-9]{6,}/", "feed_typ": "html", "feed_url": ["https://www.drv-schwaben-karriere.de/"], "karriereseite": "https://www.drv-schwaben-karriere.de/", "name": "DRV Schwaben"}
 {"ba_arbeitgeber": ["Deutsche Rentenversicherung Westfalen"], "ba_ohne": ["Klinik"], "branche": "Übrige Sozialversicherung", "feed_param": {"id_muster": "stellen\\.center/([A-Z0-9]{9})/"}, "feed_typ": "html", "feed_url": ["https://drv-westfalen.stellen.center/"], "karriereseite": "https://drv-westfalen.stellen.center/it", "name": "DRV Westfalen"}
 {"ba_arbeitgeber": ["Drägerwerk"], "feed_param": {"kanal": "12"}, "feed_typ": "hrxml", "feed_url": ["https://draeger-beesite-production-gjb.app.beesite.de/search/"], "karriereseite": "https://erecruitment.draeger.com/", "name": "Dräger"}
+{"branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "html", "feed_url": ["https://www.dsi.space/professionals/"], "karriereseite": "https://www.dsi.space/career/", "name": "DSI Aerospace Technologie"}
 {"feed_muster": "joboffer/v2/", "feed_param": {"seite": "page"}, "feed_typ": "html", "feed_url": ["https://www.dsv.com/de-de/karriere/stellenangebote"], "karriereseite": "https://www.dsv.com/de-de/karriere/stellenangebote", "name": "DSV (früher DB Schenker)"}
 {"ba_arbeitgeber": ["DSW21"], "branche": "Bahn & öffentlicher Verkehr", "karriereseite": "https://www.dsw21.de/karriere", "name": "DSW21"}
 {"branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://dvvjobs.softgarden.io/de/vacancies"], "karriereseite": "https://dvvjobs.softgarden.io/de/vacancies", "name": "Duisburger Versorgungs- und Verkehrsgesellschaft mbH (DVV, Stadtwerke Duisburg)"}
@@ -612,6 +622,7 @@
 {"branche": "Behörden & Landes-/Bundes-IT", "feed_typ": "html", "feed_url": ["https://die-zukunft-steuern.nrw/stellenmarkt"], "karriereseite": "https://die-zukunft-steuern.nrw/stellenmarkt", "name": "Finanzverwaltung Nordrhein-Westfalen (IT-Karriere, Landesamt für Steuern NRW)"}
 {"branche": "Finanzmarkt- & Zahlungsinfrastruktur", "feed_typ": "personio", "feed_url": ["https://finapi-gmbh.jobs.personio.de/xml"], "karriereseite": "https://www.finapi.io/karriere/", "name": "finAPI"}
 {"ba_arbeitgeber": ["fino digital", "fino taxtech", "fino run"], "branche": "Fachsoftware Steuer/Recht/Buchhaltung/Verwaltung", "karriereseite": "https://fino.group/jobs-software-unternehmen/stellenangebote/", "name": "fino group (fino taxtech, fino digital, fino run)"}
+{"ba_arbeitgeber": ["firstcolo"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://www.firstcolo.net/karriere/", "name": "firstcolo"}
 {"feed_typ": "workday", "feed_url": ["https://fiserv.wd5.myworkdayjobs.com/EXT"], "karriereseite": "https://careers.fiserv.com/de-de/search-results?keywords=N%C3%BCrnberg", "name": "Fiserv (FDR Limited, Deutschland)"}
 {"branche": "Behörden & Landes-/Bundes-IT", "feed_typ": "html", "feed_url": ["https://www.fitko.de/ueber-uns/wen-wir-suchen"], "karriereseite": "https://www.fitko.de/ueber-uns/wen-wir-suchen", "name": "FITKO (Föderale IT-Kooperation)"}
 {"branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_muster": "/job_posting/", "feed_typ": "sitemap", "feed_url": ["https://wearefl3xx.factorial.com/sitemap.xml"], "karriereseite": "https://wearefl3xx.factorial.com/", "name": "FL3XX GmbH"}
@@ -624,6 +635,7 @@
 {"ba_arbeitgeber": ["Flughafen Hannover"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_typ": "html", "feed_url": ["https://jobs.guidecom.de/jobportal/flughafen_hannover/viewAusschreibungen.html"], "karriereseite": "https://www.hannover-airport.de/unternehmen-airport/karriere-am-hannover-airport/", "name": "Flughafen Hannover"}
 {"branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_typ": "myjobshop", "feed_url": ["https://karriere.koeln-bonn-airport.de/search"], "karriereseite": "https://karriere.koeln-bonn-airport.de/", "name": "Flughafen Köln/Bonn GmbH"}
 {"branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_typ": "dvinci", "feed_url": ["https://bewerben.munich-airport.de/jobPublication/list.json"], "karriereseite": "https://bewerben.munich-airport.de/de/jobs", "name": "Flughafen München GmbH"}
+{"ba_arbeitgeber": ["Flughafen Münster/Osnabrück", "FMO"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "name": "Flughafen Münster/Osnabrück"}
 {"ba_arbeitgeber": ["Flughafen Nürnberg"], "karriereseite": "https://www.airport-nuernberg.de/de/jobs", "name": "Flughafen Nürnberg"}
 {"ba_arbeitgeber": ["Flughafen Saarbrücken"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_typ": "html", "feed_url": ["https://www.flughafen-saarbruecken.de/unternehmen-karriere/karriere/"], "karriereseite": "https://www.flughafen-saarbruecken.de/unternehmen-karriere/karriere/", "name": "Flughafen Saarbrücken"}
 {"ba_arbeitgeber": ["Flughafen Stuttgart"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "name": "Flughafen Stuttgart"}
@@ -770,6 +782,7 @@
 {"feed_typ": "henkel", "feed_url": ["https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson"], "karriereseite": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich", "name": "Henkel (Henkel dx)"}
 {"ba_arbeitgeber": ["Henkell"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.henkell-freixenet.com/en/career/jobs.html", "name": "Henkell Freixenet"}
 {"ba_arbeitgeber": ["Hensoldt"], "feed_typ": "successfactors", "feed_url": ["https://jobs.hensoldt.net/search/?q=&locationsearch="], "karriereseite": "https://jobs.hensoldt.net/", "name": "HENSOLDT (inkl. ESG)"}
+{"ba_arbeitgeber": ["Helmholtz-Zentrum Hereon"], "branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "sfunify", "feed_url": ["https://jobs2.hereon.de/"], "karriereseite": "https://jobs2.hereon.de/", "name": "Hereon (Helmholtz-Zentrum)"}
 {"feed_typ": "rexx", "feed_url": ["https://www.hermesworld.com/de/karriere/jobs/stellenangebote.html"], "karriereseite": "https://www.hermesworld.com/de/karriere/jobs/stellenangebote.html", "name": "Hermes Germany"}
 {"ba_arbeitgeber": ["Hessenwasser"], "branche": "Wasser, Entsorgung & kommunale Unternehmen", "feed_typ": "html", "feed_url": ["https://www.hessenwasser.de/karriere"], "karriereseite": "https://www.hessenwasser.de/karriere", "name": "Hessenwasser"}
 {"ba_arbeitgeber": ["Hessische Landesbahn"], "branche": "Bahn & öffentlicher Verkehr", "feed_typ": "html", "feed_url": ["https://karriere.hlb-online.de/"], "karriereseite": "https://hlb-online.de/karriere/", "name": "Hessische Landesbahn"}
@@ -803,6 +816,7 @@
 {"ba_arbeitgeber": ["geobra Brandstätter"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.horst-brandstaetter-group.com/jobs", "name": "Horst Brandstätter Group (geobra Brandstätter / PLAYMOBIL)"}
 {"branche": "Software Wohnungswirtschaft/Immobilienverwaltung", "feed_typ": "html", "feed_url": ["https://karriere.howoge.de/jobs.html"], "karriereseite": "https://karriere.howoge.de/jobs.html", "name": "HOWOGE Wohnungsbaugesellschaft mbH"}
 {"ba_arbeitgeber": ["Hoyer"], "branche": "Logistik & Post", "feed_typ": "rexx", "feed_url": ["https://jobs.hoyer-group.com/de"], "karriereseite": "https://www.hoyer-group.com/karriere", "name": "Hoyer Group"}
+{"ba_arbeitgeber": ["Hasso-Plattner-Institut"], "branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "successfactors", "feed_url": ["https://jobs.plattnerfoundation.org/search/?q=&locationsearch="], "karriereseite": "https://jobs.plattnerfoundation.org/HPI/search", "name": "HPI Hasso-Plattner-Institut"}
 {"branche": "Touristik, Reise & Ticketing", "feed_typ": "ashby", "feed_url": ["https://jobs.ashbyhq.com/HRS"], "karriereseite": "https://jobs.ashbyhq.com/HRS", "name": "HRS GmbH (HRS Group)"}
 {"ba_arbeitgeber": ["htp"], "branche": "Telekommunikation", "karriereseite": "https://karriere.htp.net/", "name": "htp"}
 {"ba_arbeitgeber": ["Hueber Verlag"], "branche": "Bildungs- & Fachverlage mit Digitalplattformen", "karriereseite": "https://www.hueber.de/ueber-uns/karriere-bei-hueber", "name": "Hueber Verlag"}
@@ -870,6 +884,7 @@
 {"ba_arbeitgeber": ["Investitionsbank Schleswig-Holstein"], "branche": "Förder-/Zentralbanken & Finanzaufsicht", "feed_muster": "/position-\\d+", "feed_typ": "html", "feed_url": ["https://www.mein-check-in.de/ib-sh/overview"], "karriereseite": "https://www.ib-sh.de/die-ibsh/karriere/direkteinstieg/", "name": "Investitionsbank Schleswig-Holstein (IB.SH)"}
 {"feed_typ": "personio", "feed_url": ["https://ioki-gmbh.jobs.personio.com/xml"], "karriereseite": "https://ioki.com/karriere/", "name": "ioki (DB-Konzern)"}
 {"feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/ionos/jobs", "https://boards-api.greenhouse.io/v1/boards/ionos2/jobs"], "name": "IONOS Group SE"}
+{"ba_arbeitgeber": ["Max-Planck-Institut für Plasmaphysik"], "branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "myjobshop", "feed_url": ["https://karriere.plasmaphysics.de/search"], "karriereseite": "https://karriere.plasmaphysics.de/search", "name": "IPP Garching (Plasmaphysik)"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "workday", "feed_url": ["https://ipsen.wd103.myworkdayjobs.com/Ipsen_Careers"], "karriereseite": "https://careers.ipsen.com", "name": "Ipsen"}
 {"ba_arbeitgeber": ["Institut für Qualitätssicherung und Transparenz"], "branche": "Selbstverwaltung Gesundheitswesen", "feed_typ": "rss", "feed_url": ["https://iqtig.org/aktuelles/bewerbungen/stellenangebote/feed.rss"], "karriereseite": "https://iqtig.org/aktuelles/bewerbungen/stellenangebote/", "name": "IQTIG – Institut für Qualitätssicherung und Transparenz im Gesundheitswesen"}
 {"ba_arbeitgeber": ["Institut für Qualität und Wirtschaftlichkeit"], "branche": "Selbstverwaltung Gesundheitswesen", "karriereseite": "https://www.iqwig.de/ueber-uns/karriere/", "name": "IQWiG – Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen"}
@@ -1116,6 +1131,7 @@
 {"ba_arbeitgeber": ["M.M.Warburg"], "branche": "Banken & Versicherungen inkl. Banken-IT", "feed_typ": "html", "feed_url": ["https://www.mmwarburg.de/de/karriere/stellenangebote/"], "karriereseite": "https://www.mmwarburg.de/de/karriere/stellenangebote/", "name": "M.M.Warburg & CO"}
 {"feed_typ": "dvinci", "feed_url": ["https://jobs.machgruppe.de/jobPublication/list.json"], "karriereseite": "https://www.mach.de/jobs", "name": "MACH AG (MACH Gruppe)"}
 {"branche": "Messtechnik", "feed_typ": "html", "feed_url": ["https://recruitingapp-5398.de.umantis.com/Jobs/All"], "karriereseite": "https://www.mahr.com/de/karriere/jobportal", "name": "Mahr GmbH (Fertigungsmesstechnik)"}
+{"ba_arbeitgeber": ["maincubes"], "branche": "Internet-Infrastruktur & Hosting", "feed_typ": "personio", "feed_url": ["https://maincubes-1.jobs.personio.de/xml"], "karriereseite": "https://maincubes-1.jobs.personio.de/", "name": "maincubes"}
 {"ba_arbeitgeber": ["Maingau Energie"], "branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://karriere.maingau-energie.de/"], "karriereseite": "https://www.maingau-energie.de/", "name": "Maingau Energie"}
 {"feed_typ": "successfactors", "feed_url": ["https://mainova-karriere.de/search/?q=&locationsearch="], "karriereseite": "https://mainova-karriere.de/", "name": "Mainova"}
 {"branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://www.mainzer-stadtwerke.de/karriere"], "karriereseite": "https://www.mainzer-stadtwerke.de/karriere", "name": "Mainzer Stadtwerke AG"}
@@ -1294,6 +1310,7 @@
 {"branche": "Fachsoftware Steuer/Recht/Buchhaltung/Verwaltung", "feed_muster": "/stelle/", "feed_typ": "html", "feed_url": ["https://jobs.optimal-systems.de/stellenuebersicht"], "karriereseite": "https://jobs.optimal-systems.de/stellenuebersicht", "name": "OPTIMAL SYSTEMS (enaio)"}
 {"ba_arbeitgeber": ["Optimax Energy"], "branche": "Energieversorger & Netzbetreiber", "karriereseite": "https://www.optimax-energy.com/careers", "name": "Optimax Energy GmbH"}
 {"ba_arbeitgeber": ["OSI Food Solutions"], "branche": "Lebensmittel – Konzern-IT", "feed_typ": "rexx", "feed_url": ["https://career.osieurope.com/"], "karriereseite": "https://career.osieurope.com/", "name": "OSI Food Solutions Germany"}
+{"ba_arbeitgeber": ["OSN"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://www.osn.de/kontakt", "name": "OSN Online Service Nürnberg"}
 {"ba_arbeitgeber": ["OTH Regensburg", "Ostbayerische Technische Hochschule Regensburg"], "branche": "Hochschul- & Wissenschafts-IT", "feed_param": {"key": "1504cf943b257341cba63c58581b70fd16b0436d"}, "feed_typ": "bite", "feed_url": ["https://www.oth-regensburg.de/die-oth/jobs-und-karriere"], "karriereseite": "https://www.oth-regensburg.de/die-oth/jobs-und-karriere", "name": "OTH Regensburg"}
 {"ba_arbeitgeber": ["Otto GmbH"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.otto.de/jobs/de/jobsuche/", "name": "OTTO (Otto GmbH & Co KG)"}
 {"ba_arbeitgeber": ["Ottobock SE"], "feed_typ": "successfactors", "feed_url": ["https://jobs.ottobock.com/search/?q=&locationsearch=Deutschland"], "karriereseite": "https://jobs.ottobock.com/", "name": "Ottobock"}
@@ -1387,6 +1404,7 @@
 {"ba_arbeitgeber": ["REMONDIS"], "branche": "Wasser, Entsorgung & kommunale Unternehmen", "karriereseite": "https://www.remondis.de/karriere", "name": "REMONDIS SE & Co. KG"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "workday", "feed_url": ["https://rentschler.wd3.myworkdayjobs.com/rentschler_career"], "karriereseite": "https://www.rentschler-biopharma.com/careers", "name": "Rentschler Biopharma"}
 {"branche": "Bildungs- & Fachverlage mit Digitalplattformen", "feed_typ": "lever", "feed_url": ["https://jobs.lever.co/researchgate"], "karriereseite": "https://jobs.lever.co/researchgate", "name": "ResearchGate"}
+{"ba_arbeitgeber": ["retarus"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://www.retarus.com/", "name": "retarus"}
 {"ba_arbeitgeber": ["REWAG", "Regensburger Energie"], "branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://rewag-karriere.softgarden.io/de/vacancies"], "karriereseite": "https://rewag-karriere.softgarden.io", "name": "REWAG (Regensburger Energie- und Wasserversorgung)"}
 {"feed_typ": "successfactors", "feed_url": ["https://karriere.rewe-group.com/rewe_digital/search/?q=&locationsearch="], "karriereseite": "https://www.rewe-digital.com/de/jobs", "name": "REWE digital"}
 {"ba_arbeitgeber": ["Rezeptprüfstelle Duderstadt"], "branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_muster": "/karriere/[a-z0-9-]+", "feed_typ": "html", "feed_url": ["https://www.rpd.de/karriere/"], "karriereseite": "https://www.rpd.de/karriere/", "name": "Rezeptprüfstelle Duderstadt GmbH (RPD)"}
@@ -1433,6 +1451,7 @@
 {"ba_arbeitgeber": ["SachsenEnergie"], "branche": "Energieversorger & Netzbetreiber", "karriereseite": "https://www.sachsenenergie.de/wps/portal/energie/cms/menu_main/karriere", "name": "SachsenEnergie AG"}
 {"ba_arbeitgeber": ["Sächsische Lotto"], "feed_typ": "dvinci", "feed_url": ["https://www.glueckskarriere.de/jobPublication/list.json"], "karriereseite": "https://www.die-slg.de/jobs", "name": "Sachsenlotto (Sächsische Lotto-GmbH)"}
 {"ba_arbeitgeber": ["SAFETYTEST"], "branche": "Messtechnik", "karriereseite": "https://www.safetytest.de/", "name": "SAFETYTEST"}
+{"ba_arbeitgeber": ["Safran Electronics"], "branche": "Flugsicherung & Luftfahrt-Infrastruktur", "name": "Safran Electronics & Defense Deutschland"}
 {"ba_arbeitgeber": ["Salus BKK"], "branche": "Gesetzliche Krankenkassen & Kassen-IT", "karriereseite": "https://www.salus-bkk.de/karriere/stellenangebote", "name": "Salus BKK"}
 {"ba_arbeitgeber": ["Sana Kliniken"], "branche": "Krankenhaus-IT & Klinik-Software", "feed_param": {"link": "https://jobs.sana.de/de/sites/CX_4025/job/{id}"}, "feed_typ": "oracle", "feed_url": ["https://fa-eycl-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_4025"], "karriereseite": "https://jobs.sana.de/de/sites/CX_4025/jobs", "name": "Sana Kliniken AG"}
 {"feed_typ": "rexx", "feed_url": ["https://karriere.sanacorp.de/stellenangebote.html"], "karriereseite": "https://karriere.sanacorp.de/stellenangebote.html", "name": "Sanacorp Pharmahandel"}
@@ -1692,6 +1711,7 @@
 {"ba_arbeitgeber": ["Telefónica Germany"], "branche": "Telekommunikation", "feed_typ": "successfactors", "feed_url": ["https://jobs.telefonica.com/search/?q=&locationsearch="], "karriereseite": "https://jobs.telefonica.com/TelefonicaGermany/", "name": "Telefónica Germany (o2)"}
 {"ba_arbeitgeber": ["telent"], "branche": "Telekommunikation", "karriereseite": "https://www.telent.de/de/karriere", "name": "telent"}
 {"ba_arbeitgeber": ["Telepaxx"], "branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_muster": "/companies/telepaxx/\\d+", "feed_typ": "html", "feed_url": ["https://join.com/companies/telepaxx"], "karriereseite": "https://join.com/companies/telepaxx", "name": "Telepaxx Medical Data GmbH"}
+{"ba_arbeitgeber": ["Telespazio"], "branche": "Großforschung, Wetter und Raumfahrt", "karriereseite": "https://www.telespazio.de/en/careers", "name": "Telespazio Deutschland"}
 {"branche": "Bahn & öffentlicher Verkehr", "feed_muster": "/jobs/rail/.+(berlin|televic-rail-gmbh)", "feed_param": {"id_muster": "(rail/[^/]+)/?$"}, "feed_typ": "sitemap", "feed_url": ["https://careers.televic.com/jobs-rail-sitemap.xml"], "karriereseite": "https://careers.televic.com/jobs/rail/", "name": "Televic Rail GmbH"}
 {"ba_arbeitgeber": ["TenneT TSO"], "name": "TenneT TSO GmbH"}
 {"ba_arbeitgeber": ["Terma"], "branche": "Verteidigung, Luft- und Raumfahrtindustrie", "karriereseite": "https://www.terma.com/careers/", "name": "Terma GmbH"}
@@ -1715,6 +1735,7 @@
 {"feed_param": {"pageId": "cb8e0d3e-37b5-469b-8532-15c1308b7dc4", "projectId": "cbf976c6-7862-410d-a500-0a2735ec5202", "userId": "48a50a59-9b05-4789-993a-d1c0a2827a84"}, "feed_typ": "softgarden", "feed_url": ["https://karriere.smartservice.de/"], "name": "Thüga SmartService GmbH"}
 {"ba_arbeitgeber": ["Thüringer Aufbaubank"], "branche": "Förder-/Zentralbanken & Finanzaufsicht", "feed_muster": "/job/", "feed_typ": "html", "feed_url": ["https://aufbaubank.onlyfy.jobs/"], "karriereseite": "https://aufbaubank.onlyfy.jobs/", "name": "Thüringer Aufbaubank"}
 {"branche": "Kommunale IT-Dienstleister anderer Länder", "feed_muster": "tx_news_pi1", "feed_param": {"id_muster": "news%5D=(\\d+)"}, "feed_typ": "html", "feed_url": ["https://landesrechenzentrum.thueringen.de/karriere"], "karriereseite": "https://landesrechenzentrum.thueringen.de/karriere", "name": "Thüringer Landesrechenzentrum (TLRZ)"}
+{"ba_arbeitgeber": ["TIB"], "branche": "Großforschung, Wetter und Raumfahrt", "karriereseite": "https://www.tib.eu/de/ueber-uns/karriere/stellenangebote", "name": "TIB Hannover"}
 {"ba_arbeitgeber": ["Tibber"], "branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://jobs.tibber.com/jobs"], "karriereseite": "https://jobs.tibber.com/jobs", "name": "Tibber"}
 {"ba_arbeitgeber": ["ticket i/O"], "feed_muster": "/companies/ticketio/\\d+", "feed_typ": "html", "feed_url": ["https://join.com/companies/ticketio"], "karriereseite": "https://join.com/companies/ticketio", "name": "ticket i/O GmbH"}
 {"branche": "Touristik, Reise & Ticketing", "feed_typ": "html", "feed_url": ["https://www.ticket-regional.de/events.php?mysearchEventcategory=27"], "karriereseite": "https://www.ticket-regional.de/events.php?mysearchEventcategory=27", "name": "Ticket Regional (Ticket Regional Vertriebs GmbH)"}
@@ -1739,6 +1760,7 @@
 {"branche": "Touristik, Reise & Ticketing", "feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/trivago/jobs"], "karriereseite": "https://careers.trivago.com/", "name": "trivago N.V. (trivago Deutschland, Düsseldorf)"}
 {"ba_arbeitgeber": ["TRUMPF"], "branche": "Maschinen- und Anlagenbau", "feed_typ": "workday", "feed_url": ["https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Graduates_and_Professionals"], "karriereseite": "https://www.trumpf.com/de_DE/karriere/stellenangebote/", "name": "TRUMPF"}
 {"branche": "Flugsicherung & Luftfahrt-Infrastruktur", "feed_typ": "successfactors", "feed_url": ["https://jobs.tuigroup.com/search/?q="], "karriereseite": "https://careers.tuigroup.com/de/", "name": "TUI Group / TUIfly"}
+{"ba_arbeitgeber": ["Tutao"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://tuta.com/jobs", "name": "Tuta (Tutao)"}
 {"ba_arbeitgeber": ["Technische Werke Ludwigshafen"], "branche": "Energieversorger & Netzbetreiber", "feed_typ": "rexx", "feed_url": ["https://bewerbung.twl.de/stellenangebote.html"], "karriereseite": "https://www.twl.de/karriere", "name": "TWL Technische Werke Ludwigshafen AG"}
 {"ba_arbeitgeber": ["TX Logistik"], "branche": "Logistik & Post", "karriereseite": "https://www.txlogistik.eu/karriere", "name": "TX Logistik"}
 {"ba_arbeitgeber": ["TÜV Technische Überwachung Hessen"], "feed_param": {"suche": "Hessen"}, "feed_typ": "sfunify", "feed_url": ["https://jobs.tuvsud.com/"], "karriereseite": "https://www.tuev-hessen.de/1511/arbeiten-bei-tuev-hessen/", "name": "TÜV Hessen"}
@@ -1765,6 +1787,7 @@
 {"feed_param": {"kanal": "12"}, "feed_typ": "hrxml", "feed_url": ["https://jobapi.union-investment.de/search/"], "karriereseite": "https://jobs.union-investment.de/", "name": "Union Investment"}
 {"feed_typ": "successfactors", "feed_url": ["https://jobs.uniper.energy/search/?q=&optionsFacetsDD_country=DE"], "karriereseite": "https://jobs.uniper.energy/", "name": "Uniper"}
 {"branche": "Logistik & Post", "feed_typ": "dvinci", "feed_url": ["https://karriere.unitechnik.com/jobPublication/list.json"], "karriereseite": "https://karriere.unitechnik.com/de/jobs", "name": "Unitechnik Systems GmbH"}
+{"branche": "Internet-Infrastruktur & Hosting", "feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/uniteddomains/jobs"], "karriereseite": "https://www.united-domains.de/unternehmen/jobs/", "name": "united-domains"}
 {"ba_arbeitgeber": ["uniVersa Versicherungen"], "feed_param": {"pageId": "8dd1e746-c072-45a8-bbfd-70d38d84ff71", "projectId": "1239d0b9-b644-4ef6-886a-7617afcc4c6d", "userId": "09ac249e-03d1-4804-9289-2247cf8a975a"}, "feed_typ": "softgarden", "feed_url": ["https://karriere.universa.de/"], "name": "uniVersa Versicherungen"}
 {"ba_arbeitgeber": ["Universal-Investment"], "branche": "Finanzmarkt- & Zahlungsinfrastruktur", "karriereseite": "https://www.universal-investment.com/en/Corporate/Career/Open-Positions/", "name": "Universal Investment"}
 {"ba_arbeitgeber": ["Universität Augsburg"], "branche": "Hochschul- & Wissenschafts-IT", "karriereseite": "https://www.uni-augsburg.de/", "name": "Universität Augsburg"}
@@ -1885,6 +1908,7 @@
 {"feed_param": {"kanal": "12"}, "feed_typ": "hrxml", "feed_url": ["https://api-bewerbung.wdr.de/search/"], "karriereseite": "https://karriere.wdr.de/", "name": "WDR"}
 {"branche": "Öffentlich-rechtlicher Rundfunk", "feed_muster": "/de/karriere/stellenangebot/", "feed_typ": "html", "feed_url": ["https://wdr-mediagroup.com/de/karriere/alle-offenen-stellen"], "karriereseite": "https://wdr-mediagroup.com/de/karriere/alle-offenen-stellen", "name": "WDR mediagroup"}
 {"ba_arbeitgeber": ["WEAT Electronic Datenservice"], "branche": "Kartenzahlung, Terminals und Acquiring", "karriereseite": "https://www.weat.de/karriere/offene-stellen", "name": "WEAT Electronic Datenservice"}
+{"ba_arbeitgeber": ["webgo"], "branche": "Internet-Infrastruktur & Hosting", "feed_typ": "personio", "feed_url": ["https://webgo-gmbh.jobs.personio.de/xml"], "karriereseite": "https://webgo-gmbh.jobs.personio.de/", "name": "webgo"}
 {"ba_arbeitgeber": ["weclapp"], "branche": "Unternehmenssoftware-Hersteller", "feed_typ": "personio", "feed_url": ["https://weclapp.jobs.personio.de/xml"], "karriereseite": "https://www.weclapp.com/karriere", "name": "weclapp SE"}
 {"ba_arbeitgeber": ["Weidmüller"], "branche": "Maschinen- und Anlagenbau", "karriereseite": "https://www.weidmueller.de/de/jobboard/stellenangebote.html", "name": "Weidmüller Gruppe"}
 {"ba_arbeitgeber": ["WEKA MEDIA", "WEKA Media"], "branche": "Bildungs- & Fachverlage mit Digitalplattformen", "karriereseite": "https://jobs.weka.de/hcm/jobexchange/showJobOfferList.do", "name": "WEKA MEDIA GmbH & Co. KG"}
@@ -1899,6 +1923,7 @@
 {"feed_muster": "/karriere/job/(?!initiativ)", "feed_typ": "html", "feed_url": ["https://www.westlotto.de/karriere/jobboerse/"], "karriereseite": "https://www.westlotto.de/karriere/", "name": "WestLotto"}
 {"ba_arbeitgeber": ["Westnetz"], "branche": "Energieversorger & Netzbetreiber", "name": "Westnetz"}
 {"branche": "Banken & Versicherungen inkl. Banken-IT", "feed_typ": "successfactors", "feed_url": ["https://stellenangebote.wgv.de/search/?q=&locationsearch="], "karriereseite": "https://karriere.wgv.de/", "name": "WGV Versicherungen"}
+{"branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "html", "feed_url": ["https://www.wias-berlin.de/jobs/"], "karriereseite": "https://www.wias-berlin.de/jobs/", "name": "WIAS Berlin"}
 {"ba_arbeitgeber": ["Wibu-Systems"], "feed_muster": "\\?id=", "feed_param": {"id_muster": "id=([0-9a-f]+)"}, "feed_typ": "html", "feed_url": ["https://jobs.wibu.com/de"], "karriereseite": "https://jobs.wibu.com/de", "name": "Wibu-Systems AG"}
 {"ba_arbeitgeber": ["WIDAS"], "branche": "Sicherheitsdruck, Banknoten und Chipkarten", "feed_typ": "personio", "feed_url": ["https://widas.jobs.personio.de/xml"], "karriereseite": "https://widas.jobs.personio.de/", "name": "WIDAS Concepts (cidaas)"}
 {"ba_arbeitgeber": ["Wieland Electric"], "branche": "Elektrotechnik", "karriereseite": "https://www.wieland-electric.com/de/karriere", "name": "Wieland Electric"}
@@ -1931,6 +1956,7 @@
 {"feed_typ": "successfactors", "feed_url": ["https://jobs.yunextraffic.com/search/?q=&locationsearch=Germany"], "karriereseite": "https://jobs.yunextraffic.com/", "name": "Yunex Traffic"}
 {"ba_arbeitgeber": ["Zalando SE"], "karriereseite": "https://jobs.zalando.com", "name": "Zalando SE"}
 {"ba_arbeitgeber": ["Zapf Creation"], "branche": "Konsumgüter-Konzern-IT", "feed_typ": "personio", "feed_url": ["https://zapf-creation-ag.jobs.personio.de/xml"], "karriereseite": "https://zapf-creation-ag.jobs.personio.de/", "name": "Zapf Creation (BABY born)"}
+{"ba_arbeitgeber": ["ZARM Technik"], "branche": "Großforschung, Wetter und Raumfahrt", "name": "ZARM Technik"}
 {"branche": "Öffentlich-rechtlicher Rundfunk", "feed_typ": "greenhouse", "feed_url": ["https://job-boards.greenhouse.io/zattoo"], "karriereseite": "https://zattoo.com/de/company/jobs", "name": "Zattoo"}
 {"feed_typ": "successfactors", "feed_url": ["https://jobs.zdf.de/search/?q=&locationsearch="], "karriereseite": "https://jobs.zdf.de/", "name": "ZDF"}
 {"feed_typ": "personio", "feed_url": ["https://zdf-digital.jobs.personio.de/xml"], "karriereseite": "https://zdf-digital.jobs.personio.de/", "name": "ZDF Digital Medienproduktion"}
