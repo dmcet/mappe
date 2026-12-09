@@ -1,0 +1,42 @@
+{
+ "typ": "workday",
+ "firma": "Debeka",
+ "feed": {
+  "company": "Debeka",
+  "url": "https://debeka.wd3.myworkdayjobs.com/Karriere",
+  "type": "workday"
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://debeka.wd3.myworkdayjobs.com/wday/cxs/debeka/Karriere/jobs",
+   "body": "{\"appliedFacets\": {}, \"limit\": 1, \"offset\": 0, \"searchText\": \"\"}",
+   "antwort": "{\"total\": 834, \"jobPostings\": [{\"title\": \"Softwareentwickler COBOL (w/m/d)\", \"externalPath\": \"/job/Koblenz/Softwareentwickler-COBOL---Provision--w-m-d-_JR11149\", \"postedOn\": \"Posted 3 Days Ago\", \"bulletFields\": [\"Koblenz\", \"JR11149\"]}], \"facets\": [{\"facetParameter\": \"Arbeitsbereiche\", \"descriptor\": \"Arbeitsbereiche\", \"values\": [{\"descriptor\": \"Ausbildung\", \"id\": \"b5af99a3e3c5100c0d9d43dc2e730000\", \"count\": 495}, {\"descriptor\": \"Vertrieb\", \"id\": \"b5af99a3e3c5100c0d9d45accd930000\", \"count\": 262}, {\"descriptor\": \"IT\", \"id\": \"b5af99a3e3c5100c0d9d4c54f8e30000\", \"count\": 31}]}, {\"facetParameter\": \"Art_der_Stelle\", \"descriptor\": \"Art der Stelle\", \"values\": [{\"descriptor\": \"Befristet Angestellt (Fixed Term)\", \"id\": \"b5af99a3e3c5100c1fd7d5a4cbff0000\", \"count\": 272}, {\"descriptor\": \"Dual Studierende\", \"id\": \"b5af99a3e3c5100c1fd7d509fecb0003\", \"count\": 255}, {\"descriptor\": \"Auszubildende/r\", \"id\": \"b5af99a3e3c5100c1fd7d509fecb0001\", \"count\": 240}]}, {\"facetParameter\": \"timeType\", \"descriptor\": \"Time Type\", \"values\": [{\"descriptor\": \"Full time\", \"id\": \"b5af99a3e3c5100bfc6873ac5f5e0003\", \"count\": 826}, {\"descriptor\": \"Part time\", \"id\": \"b5af99a3e3c5100bfc6873ac5f5e0002\", \"count\": 8}]}], \"userAuthenticated\": false}"
+  },
+  {
+   "url": "https://debeka.wd3.myworkdayjobs.com/wday/cxs/debeka/Karriere/jobs",
+   "body": "{\"appliedFacets\": {}, \"limit\": 20, \"offset\": 0, \"searchText\": \"\"}",
+   "antwort": "{\"total\": 834, \"jobPostings\": [{\"title\": \"Softwareentwickler COBOL (w/m/d)\", \"externalPath\": \"/job/Koblenz/Softwareentwickler-COBOL---Provision--w-m-d-_JR11149\", \"postedOn\": \"Posted 3 Days Ago\", \"bulletFields\": [\"Koblenz\", \"JR11149\"]}, {\"title\": \"Web Analyst (w/m/d)\", \"externalPath\": \"/job/Koblenz/Webanalyst--w-m-d-_JR12923\", \"postedOn\": \"Posted 3 Days Ago\", \"bulletFields\": [\"Koblenz\", \"JR12923\"]}, {\"title\": \"Software Architect (w/m/d)\", \"externalPath\": \"/job/Koblenz/Software-Architect--w-m-d-_JR12141-1\", \"postedOn\": \"Posted 3 Days Ago\", \"bulletFields\": [\"Koblenz\", \"JR12141\"]}], \"facets\": [{\"facetParameter\": \"Arbeitsbereiche\", \"descriptor\": \"Arbeitsbereiche\", \"values\": [{\"descriptor\": \"Ausbildung\", \"id\": \"b5af99a3e3c5100c0d9d43dc2e730000\", \"count\": 495}, {\"descriptor\": \"Vertrieb\", \"id\": \"b5af99a3e3c5100c0d9d45accd930000\", \"count\": 262}, {\"descriptor\": \"IT\", \"id\": \"b5af99a3e3c5100c0d9d4c54f8e30000\", \"count\": 31}]}, {\"facetParameter\": \"Art_der_Stelle\", \"descriptor\": \"Art der Stelle\", \"values\": [{\"descriptor\": \"Befristet Angestellt (Fixed Term)\", \"id\": \"b5af99a3e3c5100c1fd7d5a4cbff0000\", \"count\": 272}, {\"descriptor\": \"Dual Studierende\", \"id\": \"b5af99a3e3c5100c1fd7d509fecb0003\", \"count\": 255}, {\"descriptor\": \"Auszubildende/r\", \"id\": \"b5af99a3e3c5100c1fd7d509fecb0001\", \"count\": 240}]}, {\"facetParameter\": \"timeType\", \"descriptor\": \"Time Type\", \"values\": [{\"descriptor\": \"Full time\", \"id\": \"b5af99a3e3c5100bfc6873ac5f5e0003\", \"count\": 826}, {\"descriptor\": \"Part time\", \"id\": \"b5af99a3e3c5100bfc6873ac5f5e0002\", \"count\": 8}]}], \"userAuthenticated\": false}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "JR11149",
+   "url": "https://debeka.wd3.myworkdayjobs.com/Karriere/job/Koblenz/Softwareentwickler-COBOL---Provision--w-m-d-_JR11149",
+   "title": "Softwareentwickler COBOL (w/m/d)",
+   "posted": "2026-11-27"
+  },
+  {
+   "id": "JR12923",
+   "url": "https://debeka.wd3.myworkdayjobs.com/Karriere/job/Koblenz/Webanalyst--w-m-d-_JR12923",
+   "title": "Web Analyst (w/m/d)",
+   "posted": "2026-11-27"
+  },
+  {
+   "id": "JR12141",
+   "url": "https://debeka.wd3.myworkdayjobs.com/Karriere/job/Koblenz/Software-Architect--w-m-d-_JR12141-1",
+   "title": "Software Architect (w/m/d)",
+   "posted": "2026-11-27"
+  }
+ ]
+}

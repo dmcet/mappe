@@ -11,6 +11,11 @@ semantic ranking (scheduled searches are not built).
   kept every source: each one led to an application or ranked in the top 20 (see §2).
 - The search works for any career (2026-12-09): neutral title detection, gender forms,
   tech-only sources, occupations in the title fit; see §"Queries" and the ranking table.
+- Public-sector portals were added (2026-12-09): service.bund.de, Interamt and Lower Saxony,
+  on by default. Their readers are generated code in `search/feeds/leser` (German,
+  synchronous, standard library only), maintained outside this repository together with a
+  list of employers' career-page feeds (`search/feeds/quellen.jsonl`, not used yet).
+  `search/sources/portals.py` runs them in a thread and maps their rows to `JobHit`.
 - Titles are chips (the CV's titles, on by default, plus the user's own); places and remote
   come from the requirements form, so there is one place to enter cities. Each city has its
   own radius (`"Nürnberg (30 km), Fürth (10 km)"` in the `location` requirement; without one,
@@ -57,6 +62,9 @@ All sources were checked on 2026-11-03 unless marked *unverified*.
 | **Remote OK** | `GET remoteok.com/api` (needs a User-Agent) | None, filter locally | Title, company, tags, description, location, salary | Mostly US/worldwide, so it's mostly noise here. Must link back and name Remote OK. Disabled by default. Some text is double-encoded UTF-8; repaired in parsing. |
 | **Himalayas** (checked 2026-11-13) | `GET himalayas.app/jobs/api/search?q=&country=DE&sort=recent`, no key | Server side (keyword, country); 20 per request, first 5 titles, one request at a time (bursts get HTTP 429) | Title, company, HTML description, countries it is open to, salary when given, categories | Remote only. Terms: don't pass the jobs on to other job sites; local personal use is fine. Link to the original. |
 | **Hacker News "Who is hiring?"** (checked 2026-11-13) | Algolia HN API: `GET hn.algolia.com/api/v1/search_by_date?tags=story,author_whoishiring`, then `GET .../items/<id>` (whole thread in one request), no key | None: one thread a month (~250 posts), cached, ranked locally | Free text. First line by convention `Company \| Role \| Place \| REMOTE/ONSITE \| Salary`, parsed with regexes; posts not in that format are skipped | Keeps posts in a German city, or remote without a non-German restriction. About 50 per month. Links to the HN comment. |
+| **service.bund.de** (checked 2026-12-09) | `GET service.bund.de/stellenangebote?tx_solr[q]=…`, HTML result list, no key | Server side: keyword, place with coordinates (`place-suggest.json`) and a fixed radius (5/10/20/50/100 km); 15 per page, first 3 titles × 2 cities, 2 pages each | Title, employer, place, contract type; no date and no text | Federal, state and municipal jobs. `searches_places`; the listing is fetched when applying |
+| **Interamt** (checked 2026-12-09) | `GET interamt.de/koop/app/trefferliste?suchtext=…` with a session cookie, further rows through the page's own "load more" request | Server side (keyword); 10 per load, first 3 titles, up to 4 more loads | Title, authority, postal code and place, place of work (on site / hybrid / mobile), pay grade, date | Largest public-sector board. Pay grades become tags |
+| **Lower Saxony job board** (checked 2026-12-09) | `GET webservice.jobboerse.niedersachsen.de/data/SearchStellen?typ=1` plus the career site's GraphQL list for the ad addresses | None: all jobs of the state administration in one request, cached like Arbeitnow | Title, office, place, whole ad text | One state only; `full_text` |
 
 Every result shows its source and links to the original listing, which covers the attribution
 terms above.

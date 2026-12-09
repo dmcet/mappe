@@ -1,0 +1,45 @@
+{
+ "typ": "softgarden",
+ "firma": "uniVersa Versicherungen",
+ "feed": {
+  "company": "uniVersa Versicherungen",
+  "url": "https://karriere.universa.de/",
+  "type": "softgarden",
+  "param": {
+   "userId": "09ac249e-03d1-4804-9289-2247cf8a975a",
+   "projectId": "1239d0b9-b644-4ef6-886a-7617afcc4c6d",
+   "pageId": "8dd1e746-c072-45a8-bbfd-70d38d84ff71"
+  }
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://pcw-api.softgarden.de/widgets/job-list/job-ads",
+   "body": "{\"userId\": \"09ac249e-03d1-4804-9289-2247cf8a975a\", \"projectId\": \"1239d0b9-b644-4ef6-886a-7617afcc4c6d\", \"pageId\": \"8dd1e746-c072-45a8-bbfd-70d38d84ff71\", \"locale\": \"de\", \"listState\": {\"search\": \"\", \"disableSearchInDescription\": false, \"location\": {\"osmLocation\": \"\", \"range\": 25, \"coords\": []}, \"filters\": {\"careerLevel\": [], \"category\": [], \"location\": [], \"company\": [], \"partnership\": [], \"region\": [], \"country\": [], \"workTime\": [], \"remoteStatus\": [], \"workExperience\": [], \"employmentType\": []}}, \"isActiveCustomJobPages\": true, \"isUseLayoutsOfSubsidiaries\": false, \"filterStatus\": {}, \"numberOfJobsOnPage\": 500, \"pageNumber\": \"1\", \"isForCurrentLocale\": false, \"isGetFilters\": false}",
+   "antwort": "{\"jobs\": [{\"jobPostingId\": 68359352, \"originalJobPostingId\": null, \"imageSrc\": \"https://pcw-cdn.softgarden.de/uploads/universa/job-ad-image-manager/widget/job-list/79b906ae-c79f-402f-9ddf-f47e776723ac/image_5n3to38mqmmdxu5?timestamp=1781975808674\", \"layoutId\": \"19613721-f466-4431-af55-184e4532582e\", \"title\": \"Vertriebsorientierter Mitarbeiter im Innendienst (m/w/d)\", \"coords\": {\"lat\": \"47.9990077\", \"lng\": \"7.8421043\"}, \"link\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"date\": 1795874660243, \"workTime\": \"Vollzeit\", \"careerLevel\": \"Berufseinsteiger\", \"partnership\": null, \"geoLocationName\": \"Freiburg im Breisgau, Deutschland\", \"region\": null, \"location\": \"Freiburg im Breisgau\", \"categories\": [\"Stammorganisation\"], \"category\": \"Stammorganisation\", \"linkTitle\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"linkCareerLevel\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"linkCategory\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"linkLocation\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"linkCompany\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"linkDate\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"linkTag\": \"./jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/\", \"src\": \"//karriere.universa.de/jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/?locale=de&sa=false\", \"id\": 68359352, \"encodedTitle\": \"Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-\", \"isNew\": true}, {\"jobPostingId\": 68931331, \"originalJobPostingId\": null, \"imageSrc\": \"https://pcw-cdn.softgarden.de/uploads/universa/job-category-manager/widget/job-list/5b1787d1-91a0-4c7a-ac2f-77484d485827/image_a1k21bmm04xef4e?timestamp=1724309574933\", \"layoutId\": \"19613721-f466-4431-af55-184e4532582e\", \"title\": \"Quereinsteiger willkommen! Sachbearbeiter (m/w/d) Krankenversicherung Leistung mit strukturierter Einarbeitung\", \"coords\": {\"lat\": \"49.4521018\", \"lng\": \"11.0766654\"}, \"link\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"date\": 1795527747323, \"workTime\": \"Vollzeit\", \"careerLevel\": \"Berufseinsteiger\", \"partnership\": null, \"geoLocationName\": \"Nürnberg, Deutschland\", \"region\": null, \"location\": \"Nürnberg\", \"categories\": [\"Versicherungen\"], \"category\": \"Versicherungen\", \"linkTitle\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"linkCareerLevel\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"linkCategory\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"linkLocation\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"linkCompany\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"linkDate\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"linkTag\": \"./jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/\", \"src\": \"//karriere.universa.de/jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/?locale=de&sa=false\", \"id\": 68931331, \"encodedTitle\": \"Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung\", \"isNew\": true}, {\"jobPostingId\": 33133347, \"originalJobPostingId\": null, \"imageSrc\": \"https://pcw-cdn.softgarden.de/uploads/universa/job-category-manager/widget/job-list/55ea3841-3d9e-43a0-a0e3-d7a2ab19898f/image_49cdq31bdm8r3gu0q?timestamp=1743064279822\", \"layoutId\": \"b2d07433-6ae1-492c-af88-55fa63c9b4ce\", \"title\": \"Praktika, Abschlussarbeiten - initiativ\", \"coords\": {\"lat\": \"49.4521018\", \"lng\": \"11.0766654\"}, \"link\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"date\": 1795356661092, \"workTime\": \"Vollzeit\", \"careerLevel\": \"Auszubildende\", \"partnership\": null, \"geoLocationName\": \"Nürnberg, Deutschland\", \"region\": null, \"location\": \"Nürnberg\", \"categories\": [\"Ausbildung, duales Studium\"], \"category\": \"Ausbildung, duales Studium\", \"linkTitle\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"linkCareerLevel\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"linkCategory\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"linkLocation\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"linkCompany\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"linkDate\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"linkTag\": \"./jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/\", \"src\": \"//karriere.universa.de/jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/?locale=de&sa=false\", \"id\": 33133347, \"encodedTitle\": \"Praktika,-Abschlussarbeiten---initiativ\", \"isNew\": true}], \"jobsLength\": 19, \"filters\": null, \"domainData\": {\"isCustom\": true, \"releaseRootDomain\": \"karriere.universa.de\", \"genericRootProjectDomain\": \"karriere.universa.de\"}, \"pagination\": {\"dataSource\": [1]}}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "68359352",
+   "url": "https://karriere.universa.de/jobs/68359352/Vertriebsorientierter-Mitarbeiter-im-Innendienst-m-w-d-/",
+   "title": "Vertriebsorientierter Mitarbeiter im Innendienst (m/w/d)",
+   "location": "Freiburg im Breisgau, Deutschland",
+   "posted": "2026-11-28"
+  },
+  {
+   "id": "68931331",
+   "url": "https://karriere.universa.de/jobs/68931331/Quereinsteiger-willkommen-Sachbearbeiter-m-w-d-Krankenversicherung-Leistung-mit-strukturierter-Einarbeitung/",
+   "title": "Quereinsteiger willkommen! Sachbearbeiter (m/w/d) Krankenversicherung Leistung mit strukturierter Einarbeitung",
+   "location": "Nürnberg, Deutschland",
+   "posted": "2026-11-24"
+  },
+  {
+   "id": "33133347",
+   "url": "https://karriere.universa.de/jobs/33133347/Praktika,-Abschlussarbeiten---initiativ/",
+   "title": "Praktika, Abschlussarbeiten - initiativ",
+   "location": "Nürnberg, Deutschland",
+   "posted": "2026-11-22"
+  }
+ ]
+}

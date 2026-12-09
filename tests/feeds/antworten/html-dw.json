@@ -1,0 +1,99 @@
+{
+ "typ": "html",
+ "firma": "Deutsche Welle",
+ "feed": {
+  "company": "Deutsche Welle",
+  "url": "https://jobs.dw.com/Jobs/All",
+  "type": "html",
+  "muster": "/Vacancies/\\d+/Description",
+  "param": {
+   "seite": "tc1152481",
+   "seite_praefix": "p"
+  }
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://jobs.dw.com/Jobs/All",
+   "body": null,
+   "antwort": "<html><body><a href=\"#maincontent\" tabindex=\"35254\">Zum Hauptinhalt springen</a>\n<a href=\"#actionbar\">Springe zur Suche\t\t\t\t</a>\n<a id=\"ToogleAB\" href=\"#\" tabindex=\"35255\"><i class=\"icon iab_hide Toogle_img\" title=\"Show-Hide Actionbar\" aria-hidden=\"true\"></i><span class=\"visually-hidden\">Show-Hide Actionbar</span>\t\t\t</a>\n<a class=\"actionbar_cell_advancedsearch\" href=\"?Extended=Search\" id=\"actionbaradvancedsearchlink_1152368\" tabindex=\"35265\">Erweiterte Suche</a>\n<a href=\"#\" id=\"setStateLinkOpen' + controlID + '\" class=\"exteded-search-arrow\" role=\"link\" ' + jsTabindex + '><i class=\"icon ifolding_open\"></i></a>\n<a href=\"#\" id=\"setStateLinkClose' + controlID + '\" class=\"exteded-search-arrow\" role=\"link\" ' + jsTabindex + '><i class=\"icon ifolding_close\"></i></a>\n<a  href=\"/Vacancies/2829/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"(Senior) Mobile Developer (w/m/d)\" id=\"link_1152488_1\" >(Senior) Mobile Developer (w/m/d)</a>\n<a href=\"/Vacancies/2829/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_1\" tabindex=\"35267\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2842/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Mitarbeiter (w/m/d) Projektcontrolling - EU-Projekte - Elternzeitvertretung\" id=\"link_1152488_2\" >Mitarbeiter (w/m/d) Projektcontrolling - EU-Projekte - Elternzeitvertretung</a>\n<a href=\"/Vacancies/2842/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_2\" tabindex=\"35268\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2838/Description/2\" class=\"HSTableLinkSubTitle\" aria-label=\"Project Coordinator (f/m/d) E-ISI Project \" id=\"link_1152488_3\" >Project Coordinator (f/m/d) E-ISI Project </a>\n<a href=\"/Vacancies/2838/Application/CheckLogin/2\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_3\" tabindex=\"35269\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2790/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Senior Administrator Media Asset Management (MAM) & Middleware (w/m/d)\" id=\"link_1152488_4\" >Senior Administrator Media Asset Management (MAM) & Middleware (w/m/d)</a>\n<a href=\"/Vacancies/2790/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_4\" tabindex=\"35270\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2823/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Mediengestalter Bild und Ton\" id=\"link_1152488_5\" >Auszubildende (w/m/d) Mediengestalter Bild und Ton</a>\n<a href=\"/Vacancies/2823/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_5\" tabindex=\"35271\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2824/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Fachinformatiker - Fachrichtung Systemintegration\" id=\"link_1152488_6\" >Auszubildende (w/m/d) Fachinformatiker - Fachrichtung Systemintegration</a>\n<a href=\"/Vacancies/2824/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_6\" tabindex=\"35272\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2831/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) / Fachangestellte für Medien- und Informationsdienste - Fachrichtung: Information und Dokumentation\" id=\"link_1152488_7\" >Auszubildende (w/m/d) / Fachangestellte für Medien- und Informationsdienste - Fachrichtung: Information und Dokumentation</a>\n<a href=\"/Vacancies/2831/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_7\" tabindex=\"35273\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2832/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Köche\" id=\"link_1152488_8\" >Auszubildende (w/m/d) Köche</a>\n<a href=\"/Vacancies/2832/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_8\" tabindex=\"35274\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2822/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Kaufleute für Büromanagement\" id=\"link_1152488_9\" >Auszubildende (w/m/d) Kaufleute für Büromanagement</a>\n<a href=\"/Vacancies/2822/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_9\" tabindex=\"35275\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2825/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Ausbildung in der Fachinformatik – Fachrichtung Systemintegration - Berlin 2027\" id=\"link_1152488_10\" >Ausbildung in der Fachinformatik – Fachrichtung Systemintegration - Berlin 2027</a>\n<a href=\"/Vacancies/2825/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_10\" tabindex=\"35276\">Jetzt bewerben</a>\n<a href=\"#top\"></a></body></html>"
+  },
+  {
+   "url": "https://jobs.dw.com/Jobs/All?tc1152481=p2",
+   "body": null,
+   "antwort": "<html><body><a href=\"#maincontent\" tabindex=\"40792\">Zum Hauptinhalt springen</a>\n<a href=\"#actionbar\">Springe zur Suche\t\t\t\t</a>\n<a id=\"ToogleAB\" href=\"#\" tabindex=\"40793\"><i class=\"icon iab_hide Toogle_img\" title=\"Show-Hide Actionbar\" aria-hidden=\"true\"></i><span class=\"visually-hidden\">Show-Hide Actionbar</span>\t\t\t</a>\n<a class=\"actionbar_cell_advancedsearch\" href=\"?Extended=Search\" id=\"actionbaradvancedsearchlink_1152368\" tabindex=\"40803\">Erweiterte Suche</a>\n<a href=\"#\" id=\"setStateLinkOpen' + controlID + '\" class=\"exteded-search-arrow\" role=\"link\" ' + jsTabindex + '><i class=\"icon ifolding_open\"></i></a>\n<a href=\"#\" id=\"setStateLinkClose' + controlID + '\" class=\"exteded-search-arrow\" role=\"link\" ' + jsTabindex + '><i class=\"icon ifolding_close\"></i></a>\n<a  href=\"/Vacancies/2826/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Ausbildung für Mediengestaltung Bild und Ton - Berlin 2027\" id=\"link_1152488_1\" >Ausbildung für Mediengestaltung Bild und Ton - Berlin 2027</a>\n<a href=\"/Vacancies/2826/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_1\" tabindex=\"40805\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2601/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Referendar (w/m/d) Legal\" id=\"link_1152488_2\" >Referendar (w/m/d) Legal</a>\n<a href=\"/Vacancies/2601/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_2\" tabindex=\"40806\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/1591/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Schulpraktikum (w/m/d)\" id=\"link_1152488_3\" >Schulpraktikum (w/m/d)</a>\n<a href=\"/Vacancies/1591/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_3\" tabindex=\"40807\">Jetzt bewerben</a>\n<a href=\"#top\"></a></body></html>"
+  },
+  {
+   "url": "https://jobs.dw.com/Jobs/All?tc1152481=p3",
+   "body": null,
+   "antwort": "<html><body><a href=\"#maincontent\" tabindex=\"38669\">Zum Hauptinhalt springen</a>\n<a href=\"#actionbar\">Springe zur Suche\t\t\t\t</a>\n<a id=\"ToogleAB\" href=\"#\" tabindex=\"38670\"><i class=\"icon iab_hide Toogle_img\" title=\"Show-Hide Actionbar\" aria-hidden=\"true\"></i><span class=\"visually-hidden\">Show-Hide Actionbar</span>\t\t\t</a>\n<a class=\"actionbar_cell_advancedsearch\" href=\"?Extended=Search\" id=\"actionbaradvancedsearchlink_1152368\" tabindex=\"38680\">Erweiterte Suche</a>\n<a href=\"#\" id=\"setStateLinkOpen' + controlID + '\" class=\"exteded-search-arrow\" role=\"link\" ' + jsTabindex + '><i class=\"icon ifolding_open\"></i></a>\n<a href=\"#\" id=\"setStateLinkClose' + controlID + '\" class=\"exteded-search-arrow\" role=\"link\" ' + jsTabindex + '><i class=\"icon ifolding_close\"></i></a>\n<a  href=\"/Vacancies/2829/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"(Senior) Mobile Developer (w/m/d)\" id=\"link_1152488_1\" >(Senior) Mobile Developer (w/m/d)</a>\n<a href=\"/Vacancies/2829/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_1\" tabindex=\"38682\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2842/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Mitarbeiter (w/m/d) Projektcontrolling - EU-Projekte - Elternzeitvertretung\" id=\"link_1152488_2\" >Mitarbeiter (w/m/d) Projektcontrolling - EU-Projekte - Elternzeitvertretung</a>\n<a href=\"/Vacancies/2842/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_2\" tabindex=\"38683\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2838/Description/2\" class=\"HSTableLinkSubTitle\" aria-label=\"Project Coordinator (f/m/d) E-ISI Project \" id=\"link_1152488_3\" >Project Coordinator (f/m/d) E-ISI Project </a>\n<a href=\"/Vacancies/2838/Application/CheckLogin/2\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_3\" tabindex=\"38684\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2790/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Senior Administrator Media Asset Management (MAM) & Middleware (w/m/d)\" id=\"link_1152488_4\" >Senior Administrator Media Asset Management (MAM) & Middleware (w/m/d)</a>\n<a href=\"/Vacancies/2790/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_4\" tabindex=\"38685\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2823/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Mediengestalter Bild und Ton\" id=\"link_1152488_5\" >Auszubildende (w/m/d) Mediengestalter Bild und Ton</a>\n<a href=\"/Vacancies/2823/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_5\" tabindex=\"38686\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2824/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Fachinformatiker - Fachrichtung Systemintegration\" id=\"link_1152488_6\" >Auszubildende (w/m/d) Fachinformatiker - Fachrichtung Systemintegration</a>\n<a href=\"/Vacancies/2824/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_6\" tabindex=\"38687\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2831/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) / Fachangestellte für Medien- und Informationsdienste - Fachrichtung: Information und Dokumentation\" id=\"link_1152488_7\" >Auszubildende (w/m/d) / Fachangestellte für Medien- und Informationsdienste - Fachrichtung: Information und Dokumentation</a>\n<a href=\"/Vacancies/2831/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_7\" tabindex=\"38688\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2832/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Köche\" id=\"link_1152488_8\" >Auszubildende (w/m/d) Köche</a>\n<a href=\"/Vacancies/2832/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_8\" tabindex=\"38689\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2822/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Auszubildende (w/m/d) Kaufleute für Büromanagement\" id=\"link_1152488_9\" >Auszubildende (w/m/d) Kaufleute für Büromanagement</a>\n<a href=\"/Vacancies/2822/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_9\" tabindex=\"38690\">Jetzt bewerben</a>\n<a  href=\"/Vacancies/2825/Description/1\" class=\"HSTableLinkSubTitle\" aria-label=\"Ausbildung in der Fachinformatik – Fachrichtung Systemintegration - Berlin 2027\" id=\"link_1152488_10\" >Ausbildung in der Fachinformatik – Fachrichtung Systemintegration - Berlin 2027</a>\n<a href=\"/Vacancies/2825/Application/CheckLogin/1\" class=\"HSTableLink\" aria-label=\"Jetzt bewerben\" id=\"link_1152500_10\" tabindex=\"38691\">Jetzt bewerben</a>\n<a href=\"#top\"></a></body></html>"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "https://jobs.dw.com/Vacancies/2829/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2829/Description/1",
+   "title": "(Senior) Mobile Developer (w/m/d)"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2842/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2842/Description/1",
+   "title": "Mitarbeiter (w/m/d) Projektcontrolling - EU-Projekte - Elternzeitvertretung"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2838/Description/2",
+   "url": "https://jobs.dw.com/Vacancies/2838/Description/2",
+   "title": "Project Coordinator (f/m/d) E-ISI Project"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2790/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2790/Description/1",
+   "title": "Senior Administrator Media Asset Management (MAM) & Middleware (w/m/d)"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2823/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2823/Description/1",
+   "title": "Auszubildende (w/m/d) Mediengestalter Bild und Ton"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2824/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2824/Description/1",
+   "title": "Auszubildende (w/m/d) Fachinformatiker - Fachrichtung Systemintegration"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2831/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2831/Description/1",
+   "title": "Auszubildende (w/m/d) / Fachangestellte für Medien- und Informationsdienste - Fachrichtung: Information und Dokumentation"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2832/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2832/Description/1",
+   "title": "Auszubildende (w/m/d) Köche"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2822/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2822/Description/1",
+   "title": "Auszubildende (w/m/d) Kaufleute für Büromanagement"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2825/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2825/Description/1",
+   "title": "Ausbildung in der Fachinformatik – Fachrichtung Systemintegration - Berlin 2027"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2826/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2826/Description/1",
+   "title": "Ausbildung für Mediengestaltung Bild und Ton - Berlin 2027"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/2601/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/2601/Description/1",
+   "title": "Referendar (w/m/d) Legal"
+  },
+  {
+   "id": "https://jobs.dw.com/Vacancies/1591/Description/1",
+   "url": "https://jobs.dw.com/Vacancies/1591/Description/1",
+   "title": "Schulpraktikum (w/m/d)"
+  }
+ ]
+}

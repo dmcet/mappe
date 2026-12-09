@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
-from mappe.search.sources import arbeitnow, ba, hn, remote
+from mappe.search.sources import arbeitnow, ba, hn, portals, remote
 from mappe.search.sources.base import Source
 
 SOURCES: dict[str, Source] = {
     s.key: s
     for s in (
         ba.SOURCE,
+        *portals.PORTALS,
         arbeitnow.SOURCE,
         remote.REMOTIVE_SOURCE,
         remote.JOBICY_SOURCE,

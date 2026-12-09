@@ -1,0 +1,1498 @@
+{
+ "typ": "sitemap",
+ "firma": "BWI GmbH",
+ "feed": {
+  "company": "BWI GmbH",
+  "url": "https://www.bwi.de/sitemap.xml",
+  "type": "sitemap",
+  "muster": "/karriere/stellenangebote/job/",
+  "param": {
+   "sitemap": "sitemap=jobs"
+  }
+ },
+ "aufgenommen": "2026-12-01",
+ "abrufe": [
+  {
+   "url": "https://www.bwi.de/sitemap.xml",
+   "body": null,
+   "antwort": "<ns0:sitemapindex xmlns:ns0=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n    \n        <ns0:sitemap>\n            <ns0:loc>https://www.bwi.de/sitemap.xml?sitemap=pages&amp;cHash=f46232855c8b5dd84683c0937be65a08</ns0:loc>\n            <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n        </ns0:sitemap>\n    \n        <ns0:sitemap>\n            <ns0:loc>https://www.bwi.de/sitemap.xml?sitemap=news&amp;cHash=5e4d3bbad62b4a550b38baa4935344c8</ns0:loc>\n            <ns0:lastmod>2026-11-27T11:02:24+01:00</ns0:lastmod>\n        </ns0:sitemap>\n    \n        <ns0:sitemap>\n            <ns0:loc>https://www.bwi.de/sitemap.xml?sitemap=events&amp;cHash=fc58072199f7029ce814605a857250b1</ns0:loc>\n            <ns0:lastmod>2026-10-16T09:28:18+02:00</ns0:lastmod>\n        </ns0:sitemap>\n    \n        <ns0:sitemap>\n            <ns0:loc>https://www.bwi.de/sitemap.xml?sitemap=jobs&amp;cHash=b878967fa3430731cba39235d8a78046</ns0:loc>\n            <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n        </ns0:sitemap>\n    \n</ns0:sitemapindex>"
+  },
+  {
+   "url": "https://www.bwi.de/sitemap.xml?sitemap=jobs&cHash=b878967fa3430731cba39235d8a78046",
+   "body": null,
+   "antwort": "<ns0:urlset xmlns:ns0=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd\">\n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-print-m-w-d-70971</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-projektmanager-m-w-d-71899</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-solution-manager-medical-devices-integration-m-w-d-71902</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/associate-project-director-it-infrastruktur-m-w-d-71905</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-remote-support-technician-auspragung-service-expert-im-portfoliosegment-cloud-platform-m-w-d-71031</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-expert-technische-qualifizierungsmassnahmen-m-w-d-71348</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-enterprise-architect-m-w-d-69752</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/sap-developer-m-w-d-71508</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-german-mission-network-m-w-d-71560</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-m-w-d-71516</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/associate-system-engineer-unified-communication-devices-m-w-d-71180</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-plattformbetrieb-automation-m-w-d-71603</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-m-w-d-71580</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-service-manager-sharepoint-applications-m-w-d-71624</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-python-developer-microservices-data-pipelines-m-w-d-71628</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/junior-it-projektleiter-m-w-d-71652</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-projektmanager-m-w-d-app4-71648</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/servicemanager-software-asset-management-m-w-d-70686</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-itsm-teamlead-m-w-d-71644</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/associate-lead-methodencoach-lean-m-w-d-69476</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-remote-support-technician-auspragung-service-expert-im-portfoliosegment-network-71663</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/anwenderbetreuer-und-it-liebhaber-im-user-help-desk-m-w-d-71759</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/netzwerkadministrator-campus-lan-wlan-m-w-d-71675</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/transition-manager-applikations-integrator-fur-standard-anwendungen-w-m-d-71683</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-erp-ressourcenmanagement-m-w-d-71763</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/junior-security-expert-m-w-d-71772</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/associate-consultant-veranderungsmanagement-m-w-d-71768</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-application-lifecycle-management-m-w-d-71784</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-service-architekt-bundesmessenger-m-w-d-70815</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-inhouse-consultant-strategischer-sap-logistik-berater-m-w-d-71799</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-innovation-manager-mit-schwerpunkt-spark-cell-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71807</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-expert-business-integration-m-w-d-71803</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/principal-expert-business-integration-m-w-d-71791</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-vdi-m-w-d-71731</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-architekt-ki-services-w-m-d-71264</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-system-engineer-teamleitung-m-w-d-69990</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-sharepoint-applications-m-w-d-71856</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/associate-it-expert-m-w-d-71711</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/product-owner-m-w-d-71840</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-system-engineer-teamleitung-app-production-control-m-w-d-71872</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/pega-system-architect-m-w-d-71844</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/business-architect-healthcare-m-w-d-62844</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/devsecops-architect-cloud-m-w-d-66157</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-platform-engineer-devops-kubernetes-m-w-d-60344</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/executive-it-architect-geschaftsfeld-analytics-kunstlicher-intelligenz-m-w-d-63461</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-solution-architect-mobile-verlegefahige-rechenzentren-m-w-d-63438</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-infrastructure-platform-engineer-m-w-d-64059</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/infrastructure-platform-engineer-m-w-d-64076</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devsecops-engineer-m-w-d-64591</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devsecops-engineer-schwerpunkt-etl-m-w-d-64698</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-solution-architect-cloud-infrastructure-m-w-d-64723</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-materialdatenmanagement-sap-s-4-hana-m-w-d-64975</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-plattformbetrieb-automation-m-w-d-67229</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-expert-military-it-serverbasierte-fuhrungsinformationssysteme-m-w-d-65175</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-architect-modularchitektur-hardware-out-of-band-m-w-d-65459</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-ai-engineer-w-m-d-65511</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-system-engineer-military-it-m-w-d-66245</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-it-projektunterstutzung-endgerate-m-w-d-66409</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-belgien-mons-m-w-d-66661</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-66770</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-ai-scientist-model-training-architecture-m-w-d-67142</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/enterprise-architect-im-bereich-cio-m-w-d-67138</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/product-owner-lagefuhrungssysteme-m-w-d-67221</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/business-architect-lagefuhrungssysteme-m-w-d-67225</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/systems-engineer-system-management-platform-m-w-d-67294</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-data-architecture-consultant-m-w-d-67750</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-business-applications-m-w-d-67843</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-sam-consultant-m-w-d-67908</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-mobile-device-management-m-w-d-70694</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-cluster-architect-portfolioalignment-federated-mission-networking-cloud-nato-m-w-d-68044</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-geoinformationssysteme-m-w-d-68192</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devsecops-engineer-m-w-d-68176</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/teamlead-healthcare-military-it-m-w-d-68188</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-unified-communication-backoffice-m-w-d-68212</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-betrieb-sharepoint-plattform-m-w-d-68232</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/application-engineer-etl-dwh-m-w-d-68316</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-system-management-m-w-d-68379</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/product-owner-data-fusion-platform-m-w-d-68343</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-solution-architect-lagefuhrungssystem-m-w-d-68335</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-itsm-prozessberatung-m-w-d-68272</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-demand-capacity-management-military-it-m-w-d-68447</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-servicetechniker-systemelektroniker-m-w-d-68535</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-techniker-it-systemelektroniker-m-w-d-69668</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-architect-gdc-a-architektur-m-w-d-68603</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/cyber-security-architect-m-w-d-68660</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-data-analytics-platform-m-w-d-68712</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-solution-architect-healthcare-m-w-d-68756</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/release-manager-m-w-d-68856</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-team-leader-technical-operations-m-w-d-68880</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/security-architect-schwerpunkt-zero-trust-m-w-d-68876</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-experte-im-bereich-itil-sacm-cloud-technologien-m-w-d-68992</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-dmz-m-w-d-69020</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-mainframe-system-engineer-db2-m-w-d-69068</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/software-solution-architekt-m-w-d-69156</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/logistik-experte-m-w-d-69180</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-devsecops-m-w-d-69424</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-devsecops-engineer-full-managed-private-cloud-stack-m-w-d-69196</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-m-w-d-69192</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-inhouse-consultant-sap-mm-qm-m-w-d-69240</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/secops-engineer-full-managed-cloud-stack-m-w-d-68527</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-application-architect-etl-datawarehouse-m-w-d-69272</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-engineering-data-foundation-m-w-d-69276</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-sicherheitsgateways-m-w-d-69312</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-cyber-security-architect-privileged-identity-management-pim-m-w-d-69296</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-cyber-security-architect-identity-and-access-management-iam-m-w-d-69304</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-experte-itil-sacm-mobility-m-w-d-69368</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-business-manager-m-w-d-69364</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-architect-geoinfo-metoc-m-w-d-69436</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-data-architect-data-fusion-platform-m-w-d-69492</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-cloud-integration-architect-data-fusion-platform-m-w-d-69543</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-sap-produktionsplanung-und-materialbewirtschaftung-m-w-d-69567</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-system-engineer-skripter-m-w-d-69575</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-security-analyst-digitale-forensik-im-security-operations-center-soc-m-w-d-69624</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-business-applications-ki-m-w-d-69628</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-architekt-remote-access-services-m-w-d-69632</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-cloud-infrastructure-m-w-d-69652</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-system-administrator-im-schichtdienst-24-7-m-w-d-69644</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-cyber-security-manager-privileged-access-management-m-w-d-69660</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-enterprise-architect-m-w-d-69744</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-enterprise-architect-m-w-d-69748</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-expert-wirkverbund-erp-m-w-d-68792</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-sap-basis-m-w-d-69804</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-customer-solution-manager-cir-see-m-w-d-69811</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/cloud-secops-engineer-storage-m-w-d-69831</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-wan-m-w-d-69852</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-interne-kommunikation-cloud-m-w-d-69875</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-cluster-lead-business-support-m-w-d-69954</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-security-expert-pki-m-w-d-69974</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-ca-plattform-m-w-d-69970</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-java-developer-m-w-d-69966</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-70031</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-erp-und-cloud-losungen-m-w-d-70051</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/head-of-device-security-services-m-w-d-70074</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-fur-verschlusselungsthemen-im-client-umfeld-m-w-d-70082</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-architect-ci-cd-m-w-d-70090</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-netzwerk-dmz-m-w-d-70106</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-netzwerk-dmz-m-w-d-70230</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-test-automation-engineer-bundesmessenger-m-w-d-70250</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-experte-sap-integration-schnittstellen-m-w-d-70262</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/ausbildung-zum-fachinformatiker-systemintegration-m-w-d-70242</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/ausbildung-zum-it-systemelektroniker-m-w-d-70246</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/ausbildung-zum-fachinformatiker-fur-systemintegration-international-mission-training-m-w-d-70975</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-litauen-m-w-d-70326</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-frankreich-m-w-d-70334</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/platform-engineer-w-m-d-70330</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-wirtschaftsinformatik-m-w-d-70234</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-it-management-m-w-d-70238</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-it-management-m-w-d-70743</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-expert-business-integration-ietd-sinn-m-w-d-70359</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-belgien-brussel-m-w-d-70386</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-service-techniker-litauen-m-w-d-70402</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/military-it-expert-fahrzeuggebundene-kommunikationssysteme-m-w-d-70406</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-architekt-losungsdesign-it-infrastruktur-m-w-d-70438</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-solution-architekt-infrastruktur-m-w-d-70450</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-ci-cd-platform-engineer-architect-m-w-d-70418</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/domain-architect-information-system-architecture-m-w-d-70446</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-angewandte-kunstliche-intelligenz-m-w-d-70442</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-cyber-security-m-w-d-70430</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-cyber-security-m-w-d-70763</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-expert-it-infrastrukturarchitektur-m-w-d-70458</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-coordinator-logistik-m-w-d-70466</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-informatik-m-w-d-70474</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-artificial-intelligence-m-w-d-70478</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-devops-cloud-computing-m-w-d-70482</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-cyber-security-management-m-w-d-70490</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-business-consulting-digital-management-m-w-d-70494</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-ki-business-analytics-m-w-d-70498</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-business-consulting-digital-management-m-w-d-70755</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-cyber-security-management-m-w-d-70751</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-informatik-m-w-d-70739</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-ki-business-analytics-m-w-d-70759</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-artificial-intelligence-m-w-d-70747</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-ai-engineer-agentic-software-development-w-m-d-70514</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-chipkarte-smartcard-secure-element-m-w-d-69736</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-sap-technical-consultant-s-4-hana-integration-m-w-d-70591</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/principal-consultant-architecture-modelling-m-w-d-70606</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-architecture-modelling-m-w-d-70563</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/military-it-expert-verlegefahige-rechenzentren-m-w-d-70614</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-expert-einsatznahe-it-schwerpunkt-fuhrungsinformationssysteme-m-w-d-70674</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/sap-expert-mm-fi-m-w-d-70658</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/anwenderbetreuer-und-it-liebhaber-im-user-help-desk-m-w-d-71896</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-m-w-d-68732</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-servicetechniker-systemelektroniker-m-w-d-70771</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-infrastructure-development-automation-m-w-d-69252</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-architect-architektur-fur-einsatznahe-it-services-m-w-d-70927</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-engineer-emerging-accelerators-m-w-d-70939</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-solution-consultant-hr-tools-bundeswehr-m-w-d-70943</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/sap-basis-administrator-system-engineer-m-w-d-70947</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-expert-einsatznahe-it-schwerpunkt-nutzerservices-im-bereich-fuhrungsinformationssysteme-m-w-d-70955</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/software-quality-engineer-m-w-d-70992</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-planung-wan-m-w-d-71012</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-fur-verschlusselungsthemen-linux-m-w-d-70996</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-schwerpunkt-ki-im-cert-m-w-d-71019</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-customer-enablement-learning-development-m-w-d-71023</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/engineer-api-management-m-w-d-71048</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-sharepoint-m-w-d-71076</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-solution-architekt-infrastruktur-applikationsmigration-m-w-d-71084</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/praktikant-cognitive-science-decision-intelligence-m-w-d-71060</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-wirtschaftsinformatik-m-w-d-71068</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-devops-cloud-computing-m-w-d-71072</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-tester-pki-services-m-w-d-71159</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-expert-bereitstellung-ecosystem-bundesmessenger-m-w-d-71155</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-itsm-digitalisierung-m-w-d-71123</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-itsm-digitalisierung-m-w-d-71147</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-71139</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-low-code-no-code-digitalisierung-m-w-d-71127</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-projektmanager-rechenzentrumsprojekte-m-w-d-71192</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-architect-software-management-m-w-d-71168</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-unified-communication-m-w-d-71164</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-solution-architekt-application-migration-m-w-d-71211</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-service-technician-fertigung-verlegefahiger-rechenzentren-m-w-d-71207</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-csi-expert-service-portfolio-m-w-d-71284</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-wan-m-w-d-71260</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-devsecops-engineer-m-w-d-71268</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/cloud-engineer-m-w-d-71228</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-m-w-d-71232</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-db2-mainframe-m-w-d-71236</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-pega-m-w-d-71288</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/technischer-objektverwalter-facility-manager-m-w-d-71304</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/junior-management-referent-defence-innovation-center-m-w-d-71316</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/hr-senior-supporter-m-w-d-71324</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-systems-engineer-it-lagebild-m-w-d-71336</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-technologiebewertung-und-erprobung-m-w-d-71340</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-travelmanagement-administration-m-w-d-71520</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-legal-counsel-mit-schwerpunkt-it-vertragsrecht-m-w-d-71376</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-food-beverage-m-w-d-71388</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-office-management-support-expert-m-w-d-71308</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/cyber-security-architect-malware-security-client-server-m-w-d-70535</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/netzwerkadministrator-1st-2nd-level-support-im-schichtdienst-24-7-m-w-d-71423</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-solution-architekt-delivery-presales-m-w-d-71427</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-engineer-realtime-video-bundesmessenger-m-w-d-71439</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-system-engineer-produktionsnahe-testumgebung-ptu-m-w-d-71415</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-expert-produktionsnahe-testumgebung-ptu-m-w-d-71419</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-workplace-m-w-d-71496</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-apex-sql-m-w-d-71480</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/software-test-engineer-w-m-d-71611</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/product-owner-bundesmessenger-apps-m-w-d-71448</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-projektportfoliomanagement-m-w-d-71452</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-training-re-fx-ps-pm-m-w-d-71468</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-training-logistik-m-w-d-71464</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-training-master-data-management-m-w-d-71476</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-sap-training-pp-scm-m-w-d-71484</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-sap-training-pm-eam-m-w-d-71488</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/netzwerkadministrator-1st-2nd-level-support-m-w-d-71184</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/sap-authorizations-support-consultant-sap-bw-m-w-d-71524</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/agile-coach-mit-it-security-schwerpunkt-m-w-d-71548</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-m-w-d-71544</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/mitarbeiter-referent-corporate-security-m-w-d-71528</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/public-sourcing-manager-m-w-d-71540</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-ux-ui-designer-m-w-d-71384</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-architekt-delivery-enabling-m-w-d-71572</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/associate-security-expert-im-cert-m-w-d-71564</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-ldl-operations-land-m-w-d-71568</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/cloud-api-lead-architect-m-w-d-71723</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/service-coordinator-supervisor-m-w-d-71615</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-eventmanagement-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71595</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-visual-design-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71599</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-tech-transition-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71587</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-m-w-d-71632</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-itsm-m-w-d-71636</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-teamleader-technical-operations-m-w-d-71659</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-zeitwirtschaft-bundeswehr-m-w-d-71667</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-cyber-security-architect-identity-and-access-management-iam-m-w-d-71703</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-cyber-security-architect-privileged-identity-management-pim-m-w-d-71695</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/procurement-business-partner-m-w-d-71751</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-begeisterte-anwenderbetreuer-im-fruhdienst-im-user-help-desk-m-w-d-71707</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/expert-pm-methods-m-w-d-71719</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-fur-analytics-ki-m-w-d-71747</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/cloud-api-senior-architect-m-w-d-71735</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-projektleiter-it-infrastruktur-m-w-d-71743</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/java-fullstack-softwareentwickler-m-w-d-71687</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-bi-m-w-d-71755</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-customer-solution-management-operations-m-w-d-71671</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-document-content-management-systeme-m-w-d-71203</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/lead-it-expert-data-science-devops-m-w-d-71776</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/systems-engineer-m-w-d-71691</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-planung-unified-communication-m-w-d-71827</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-inhouse-consultant-strategischer-sap-logistik-berater-m-w-d-71795</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/mlops-devsecops-fur-aufklarungs-und-wirkverbund-m-w-d-71815</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-solution-architect-m-w-d-71811</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-social-media-und-community-management-m-w-d-71823</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-collaboration-alarmierungsservice-m-w-d-71819</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-security-expert-netzwerksicherheit-m-w-d-68916</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/system-engineer-fileservice-m-w-d-71868</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-rust-developer-bundesmessenger-m-w-d-71832</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-techniker-verlegefahige-rechenzentren-netzwerk-m-w-d-71880</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/elektrotechniker-dguv-prufungen-m-w-d-71876</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-social-media-management-und-marketing-operations-m-w-d-71836</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/it-architekt-vdi-m-w-d-71860</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/werkstudent-knowledge-database-collaborationtools-m-w-d-71884</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-unified-communication-m-w-d-71890</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-schwerpunkt-ansible-m-w-d-71848</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-virtualization-m-w-d-71739</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n        \n            <ns0:url>\n                <ns0:loc>https://www.bwi.de/karriere/stellenangebote/job/berater-in-gefechtsfeldservices-m-w-d-71893</ns0:loc>\n                <ns0:lastmod>2026-12-01T01:00:02+01:00</ns0:lastmod>\n                \n                \n                    <ns0:priority>0.5</ns0:priority>\n                \n            </ns0:url>\n        \n    \n</ns0:urlset>"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "70971",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-print-m-w-d-70971",
+   "title": "System engineer print (m/w/d)"
+  },
+  {
+   "id": "71899",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-projektmanager-m-w-d-71899",
+   "title": "It projektmanager (m/w/d)"
+  },
+  {
+   "id": "71902",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-solution-manager-medical-devices-integration-m-w-d-71902",
+   "title": "Senior solution manager medical devices integration (m/w/d)"
+  },
+  {
+   "id": "71905",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/associate-project-director-it-infrastruktur-m-w-d-71905",
+   "title": "Associate project director it infrastruktur (m/w/d)"
+  },
+  {
+   "id": "71031",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-remote-support-technician-auspragung-service-expert-im-portfoliosegment-cloud-platform-m-w-d-71031",
+   "title": "Senior remote support technician auspragung service expert im portfoliosegment cloud platform (m/w/d)"
+  },
+  {
+   "id": "71348",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-technische-qualifizierungsmassnahmen-m-w-d-71348",
+   "title": "Lead expert technische qualifizierungsmassnahmen (m/w/d)"
+  },
+  {
+   "id": "69752",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-enterprise-architect-m-w-d-69752",
+   "title": "Lead it enterprise architect (m/w/d)"
+  },
+  {
+   "id": "71508",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/sap-developer-m-w-d-71508",
+   "title": "Sap developer (m/w/d)"
+  },
+  {
+   "id": "71560",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-german-mission-network-m-w-d-71560",
+   "title": "Senior expert business integration german mission network (m/w/d)"
+  },
+  {
+   "id": "71516",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-m-w-d-71516",
+   "title": "Devsecops engineer (m/w/d)"
+  },
+  {
+   "id": "71180",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/associate-system-engineer-unified-communication-devices-m-w-d-71180",
+   "title": "Associate system engineer unified communication devices (m/w/d)"
+  },
+  {
+   "id": "71603",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-plattformbetrieb-automation-m-w-d-71603",
+   "title": "System engineer plattformbetrieb automation (m/w/d)"
+  },
+  {
+   "id": "71580",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-m-w-d-71580",
+   "title": "Senior expert business integration (m/w/d)"
+  },
+  {
+   "id": "71624",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-service-manager-sharepoint-applications-m-w-d-71624",
+   "title": "It service manager sharepoint applications (m/w/d)"
+  },
+  {
+   "id": "71628",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-python-developer-microservices-data-pipelines-m-w-d-71628",
+   "title": "Senior python developer microservices data pipelines (m/w/d)"
+  },
+  {
+   "id": "71652",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/junior-it-projektleiter-m-w-d-71652",
+   "title": "Junior it projektleiter (m/w/d)"
+  },
+  {
+   "id": "71648",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-projektmanager-m-w-d-app4-71648",
+   "title": "It projektmanager m w d app4"
+  },
+  {
+   "id": "70686",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/servicemanager-software-asset-management-m-w-d-70686",
+   "title": "Servicemanager software asset management (m/w/d)"
+  },
+  {
+   "id": "71644",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-itsm-teamlead-m-w-d-71644",
+   "title": "Senior it architect itsm teamlead (m/w/d)"
+  },
+  {
+   "id": "69476",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/associate-lead-methodencoach-lean-m-w-d-69476",
+   "title": "Associate lead methodencoach lean (m/w/d)"
+  },
+  {
+   "id": "71663",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-remote-support-technician-auspragung-service-expert-im-portfoliosegment-network-71663",
+   "title": "Senior remote support technician auspragung service expert im portfoliosegment network"
+  },
+  {
+   "id": "71759",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/anwenderbetreuer-und-it-liebhaber-im-user-help-desk-m-w-d-71759",
+   "title": "Anwenderbetreuer und it liebhaber im user help desk (m/w/d)"
+  },
+  {
+   "id": "71675",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/netzwerkadministrator-campus-lan-wlan-m-w-d-71675",
+   "title": "Netzwerkadministrator campus lan wlan (m/w/d)"
+  },
+  {
+   "id": "71683",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/transition-manager-applikations-integrator-fur-standard-anwendungen-w-m-d-71683",
+   "title": "Transition manager applikations integrator fur standard anwendungen (m/w/d)"
+  },
+  {
+   "id": "71763",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-erp-ressourcenmanagement-m-w-d-71763",
+   "title": "Senior expert erp ressourcenmanagement (m/w/d)"
+  },
+  {
+   "id": "71772",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/junior-security-expert-m-w-d-71772",
+   "title": "Junior security expert (m/w/d)"
+  },
+  {
+   "id": "71768",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/associate-consultant-veranderungsmanagement-m-w-d-71768",
+   "title": "Associate consultant veranderungsmanagement (m/w/d)"
+  },
+  {
+   "id": "71784",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-application-lifecycle-management-m-w-d-71784",
+   "title": "Senior it service manager application lifecycle management (m/w/d)"
+  },
+  {
+   "id": "70815",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-service-architekt-bundesmessenger-m-w-d-70815",
+   "title": "Senior devops engineer service architekt bundesmessenger (m/w/d)"
+  },
+  {
+   "id": "71799",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-inhouse-consultant-strategischer-sap-logistik-berater-m-w-d-71799",
+   "title": "Lead inhouse consultant strategischer sap logistik berater (m/w/d)"
+  },
+  {
+   "id": "71807",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-innovation-manager-mit-schwerpunkt-spark-cell-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71807",
+   "title": "Senior innovation manager mit schwerpunkt spark cell im cyber innovation hub der bundeswehr (m/w/d)"
+  },
+  {
+   "id": "71803",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-business-integration-m-w-d-71803",
+   "title": "Lead expert business integration (m/w/d)"
+  },
+  {
+   "id": "71791",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/principal-expert-business-integration-m-w-d-71791",
+   "title": "Principal expert business integration (m/w/d)"
+  },
+  {
+   "id": "71731",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-vdi-m-w-d-71731",
+   "title": "Senior system engineer vdi (m/w/d)"
+  },
+  {
+   "id": "71264",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-architekt-ki-services-w-m-d-71264",
+   "title": "Lead it architekt ki services (m/w/d)"
+  },
+  {
+   "id": "69990",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-system-engineer-teamleitung-m-w-d-69990",
+   "title": "Lead system engineer teamleitung (m/w/d)"
+  },
+  {
+   "id": "71856",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-sharepoint-applications-m-w-d-71856",
+   "title": "Senior it service manager sharepoint applications (m/w/d)"
+  },
+  {
+   "id": "71711",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/associate-it-expert-m-w-d-71711",
+   "title": "Associate it expert (m/w/d)"
+  },
+  {
+   "id": "71840",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/product-owner-m-w-d-71840",
+   "title": "Product owner (m/w/d)"
+  },
+  {
+   "id": "71872",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-system-engineer-teamleitung-app-production-control-m-w-d-71872",
+   "title": "Lead system engineer teamleitung app production control (m/w/d)"
+  },
+  {
+   "id": "71844",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/pega-system-architect-m-w-d-71844",
+   "title": "Pega system architect (m/w/d)"
+  },
+  {
+   "id": "62844",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/business-architect-healthcare-m-w-d-62844",
+   "title": "Business architect healthcare (m/w/d)"
+  },
+  {
+   "id": "66157",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/devsecops-architect-cloud-m-w-d-66157",
+   "title": "Devsecops architect cloud (m/w/d)"
+  },
+  {
+   "id": "60344",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-platform-engineer-devops-kubernetes-m-w-d-60344",
+   "title": "Senior platform engineer devops kubernetes (m/w/d)"
+  },
+  {
+   "id": "63461",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/executive-it-architect-geschaftsfeld-analytics-kunstlicher-intelligenz-m-w-d-63461",
+   "title": "Executive it architect geschaftsfeld analytics kunstlicher intelligenz (m/w/d)"
+  },
+  {
+   "id": "63438",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-solution-architect-mobile-verlegefahige-rechenzentren-m-w-d-63438",
+   "title": "Senior it solution architect mobile verlegefahige rechenzentren (m/w/d)"
+  },
+  {
+   "id": "64059",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-infrastructure-platform-engineer-m-w-d-64059",
+   "title": "Senior infrastructure platform engineer (m/w/d)"
+  },
+  {
+   "id": "64076",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/infrastructure-platform-engineer-m-w-d-64076",
+   "title": "Infrastructure platform engineer (m/w/d)"
+  },
+  {
+   "id": "64591",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devsecops-engineer-m-w-d-64591",
+   "title": "Senior devsecops engineer (m/w/d)"
+  },
+  {
+   "id": "64698",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devsecops-engineer-schwerpunkt-etl-m-w-d-64698",
+   "title": "Senior devsecops engineer schwerpunkt etl (m/w/d)"
+  },
+  {
+   "id": "64723",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-solution-architect-cloud-infrastructure-m-w-d-64723",
+   "title": "Lead solution architect cloud infrastructure (m/w/d)"
+  },
+  {
+   "id": "64975",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-materialdatenmanagement-sap-s-4-hana-m-w-d-64975",
+   "title": "Senior expert materialdatenmanagement sap s 4 hana (m/w/d)"
+  },
+  {
+   "id": "67229",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-plattformbetrieb-automation-m-w-d-67229",
+   "title": "System engineer plattformbetrieb automation (m/w/d)"
+  },
+  {
+   "id": "65175",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-expert-military-it-serverbasierte-fuhrungsinformationssysteme-m-w-d-65175",
+   "title": "It expert military it serverbasierte fuhrungsinformationssysteme (m/w/d)"
+  },
+  {
+   "id": "65459",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-architect-modularchitektur-hardware-out-of-band-m-w-d-65459",
+   "title": "Lead it architect modularchitektur hardware out of band (m/w/d)"
+  },
+  {
+   "id": "65511",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-ai-engineer-w-m-d-65511",
+   "title": "Senior ai engineer (m/w/d)"
+  },
+  {
+   "id": "66245",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-system-engineer-military-it-m-w-d-66245",
+   "title": "Senior it system engineer military it (m/w/d)"
+  },
+  {
+   "id": "66409",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-it-projektunterstutzung-endgerate-m-w-d-66409",
+   "title": "Werkstudent it projektunterstutzung endgerate (m/w/d)"
+  },
+  {
+   "id": "66661",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-belgien-mons-m-w-d-66661",
+   "title": "Senior it service techniker belgien mons (m/w/d)"
+  },
+  {
+   "id": "66770",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-66770",
+   "title": "Senior service technician (m/w/d)"
+  },
+  {
+   "id": "67142",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-ai-scientist-model-training-architecture-m-w-d-67142",
+   "title": "Senior ai scientist model training architecture (m/w/d)"
+  },
+  {
+   "id": "67138",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/enterprise-architect-im-bereich-cio-m-w-d-67138",
+   "title": "Enterprise architect im bereich cio (m/w/d)"
+  },
+  {
+   "id": "67221",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/product-owner-lagefuhrungssysteme-m-w-d-67221",
+   "title": "Product owner lagefuhrungssysteme (m/w/d)"
+  },
+  {
+   "id": "67225",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/business-architect-lagefuhrungssysteme-m-w-d-67225",
+   "title": "Business architect lagefuhrungssysteme (m/w/d)"
+  },
+  {
+   "id": "67294",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/systems-engineer-system-management-platform-m-w-d-67294",
+   "title": "Systems engineer system management platform (m/w/d)"
+  },
+  {
+   "id": "67750",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-data-architecture-consultant-m-w-d-67750",
+   "title": "Senior data architecture consultant (m/w/d)"
+  },
+  {
+   "id": "67843",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-business-applications-m-w-d-67843",
+   "title": "Senior systems engineer business applications (m/w/d)"
+  },
+  {
+   "id": "67908",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-sam-consultant-m-w-d-67908",
+   "title": "Senior sam consultant (m/w/d)"
+  },
+  {
+   "id": "70694",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-mobile-device-management-m-w-d-70694",
+   "title": "Senior system engineer mobile device management (m/w/d)"
+  },
+  {
+   "id": "68044",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-cluster-architect-portfolioalignment-federated-mission-networking-cloud-nato-m-w-d-68044",
+   "title": "Lead cluster architect portfolioalignment federated mission networking cloud nato (m/w/d)"
+  },
+  {
+   "id": "68192",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-geoinformationssysteme-m-w-d-68192",
+   "title": "Devsecops engineer geoinformationssysteme (m/w/d)"
+  },
+  {
+   "id": "68176",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devsecops-engineer-m-w-d-68176",
+   "title": "Senior devsecops engineer (m/w/d)"
+  },
+  {
+   "id": "68188",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/teamlead-healthcare-military-it-m-w-d-68188",
+   "title": "Teamlead healthcare military it (m/w/d)"
+  },
+  {
+   "id": "68212",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-unified-communication-backoffice-m-w-d-68212",
+   "title": "Senior systems engineer unified communication backoffice (m/w/d)"
+  },
+  {
+   "id": "68232",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-betrieb-sharepoint-plattform-m-w-d-68232",
+   "title": "System engineer betrieb sharepoint plattform (m/w/d)"
+  },
+  {
+   "id": "68316",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/application-engineer-etl-dwh-m-w-d-68316",
+   "title": "Application engineer etl dwh (m/w/d)"
+  },
+  {
+   "id": "68379",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-system-management-m-w-d-68379",
+   "title": "Senior it architect system management (m/w/d)"
+  },
+  {
+   "id": "68343",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/product-owner-data-fusion-platform-m-w-d-68343",
+   "title": "Product owner data fusion platform (m/w/d)"
+  },
+  {
+   "id": "68335",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-solution-architect-lagefuhrungssystem-m-w-d-68335",
+   "title": "Senior solution architect lagefuhrungssystem (m/w/d)"
+  },
+  {
+   "id": "68272",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-itsm-prozessberatung-m-w-d-68272",
+   "title": "Senior consultant itsm prozessberatung (m/w/d)"
+  },
+  {
+   "id": "68447",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-demand-capacity-management-military-it-m-w-d-68447",
+   "title": "Senior expert business integration demand capacity management military it (m/w/d)"
+  },
+  {
+   "id": "68535",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-servicetechniker-systemelektroniker-m-w-d-68535",
+   "title": "Senior it servicetechniker systemelektroniker (m/w/d)"
+  },
+  {
+   "id": "69668",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-techniker-it-systemelektroniker-m-w-d-69668",
+   "title": "Senior service techniker it systemelektroniker (m/w/d)"
+  },
+  {
+   "id": "68603",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-architect-gdc-a-architektur-m-w-d-68603",
+   "title": "Lead it architect gdc a architektur (m/w/d)"
+  },
+  {
+   "id": "68660",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/cyber-security-architect-m-w-d-68660",
+   "title": "Cyber security architect (m/w/d)"
+  },
+  {
+   "id": "68712",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-data-analytics-platform-m-w-d-68712",
+   "title": "Senior it architect data analytics platform (m/w/d)"
+  },
+  {
+   "id": "68756",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-solution-architect-healthcare-m-w-d-68756",
+   "title": "Lead solution architect healthcare (m/w/d)"
+  },
+  {
+   "id": "68856",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/release-manager-m-w-d-68856",
+   "title": "Release manager (m/w/d)"
+  },
+  {
+   "id": "68880",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-team-leader-technical-operations-m-w-d-68880",
+   "title": "Senior team leader technical operations (m/w/d)"
+  },
+  {
+   "id": "68876",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/security-architect-schwerpunkt-zero-trust-m-w-d-68876",
+   "title": "Security architect schwerpunkt zero trust (m/w/d)"
+  },
+  {
+   "id": "68992",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-experte-im-bereich-itil-sacm-cloud-technologien-m-w-d-68992",
+   "title": "Senior it experte im bereich itil sacm cloud technologien (m/w/d)"
+  },
+  {
+   "id": "69020",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-dmz-m-w-d-69020",
+   "title": "Senior it architect dmz (m/w/d)"
+  },
+  {
+   "id": "69068",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-mainframe-system-engineer-db2-m-w-d-69068",
+   "title": "Senior mainframe system engineer db2 (m/w/d)"
+  },
+  {
+   "id": "69156",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/software-solution-architekt-m-w-d-69156",
+   "title": "Software solution architekt (m/w/d)"
+  },
+  {
+   "id": "69180",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/logistik-experte-m-w-d-69180",
+   "title": "Logistik experte (m/w/d)"
+  },
+  {
+   "id": "69424",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-devsecops-m-w-d-69424",
+   "title": "Senior devops engineer devsecops (m/w/d)"
+  },
+  {
+   "id": "69196",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-devsecops-engineer-full-managed-private-cloud-stack-m-w-d-69196",
+   "title": "Lead devsecops engineer full managed private cloud stack (m/w/d)"
+  },
+  {
+   "id": "69192",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-m-w-d-69192",
+   "title": "Devsecops engineer (m/w/d)"
+  },
+  {
+   "id": "69240",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-inhouse-consultant-sap-mm-qm-m-w-d-69240",
+   "title": "Senior inhouse consultant sap mm qm (m/w/d)"
+  },
+  {
+   "id": "68527",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/secops-engineer-full-managed-cloud-stack-m-w-d-68527",
+   "title": "Secops engineer full managed cloud stack (m/w/d)"
+  },
+  {
+   "id": "69272",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-application-architect-etl-datawarehouse-m-w-d-69272",
+   "title": "Senior application architect etl datawarehouse (m/w/d)"
+  },
+  {
+   "id": "69276",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-engineering-data-foundation-m-w-d-69276",
+   "title": "Senior service manager engineering data foundation (m/w/d)"
+  },
+  {
+   "id": "69312",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-sicherheitsgateways-m-w-d-69312",
+   "title": "Senior service manager sicherheitsgateways (m/w/d)"
+  },
+  {
+   "id": "69296",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-cyber-security-architect-privileged-identity-management-pim-m-w-d-69296",
+   "title": "Lead cyber security architect privileged identity management pim (m/w/d)"
+  },
+  {
+   "id": "69304",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-cyber-security-architect-identity-and-access-management-iam-m-w-d-69304",
+   "title": "Senior cyber security architect identity and access management iam (m/w/d)"
+  },
+  {
+   "id": "69368",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-experte-itil-sacm-mobility-m-w-d-69368",
+   "title": "It experte itil sacm mobility (m/w/d)"
+  },
+  {
+   "id": "69364",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-business-manager-m-w-d-69364",
+   "title": "Lead business manager (m/w/d)"
+  },
+  {
+   "id": "69436",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-architect-geoinfo-metoc-m-w-d-69436",
+   "title": "Senior architect geoinfo metoc (m/w/d)"
+  },
+  {
+   "id": "69492",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-data-architect-data-fusion-platform-m-w-d-69492",
+   "title": "Senior data architect data fusion platform (m/w/d)"
+  },
+  {
+   "id": "69543",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-cloud-integration-architect-data-fusion-platform-m-w-d-69543",
+   "title": "Lead cloud integration architect data fusion platform (m/w/d)"
+  },
+  {
+   "id": "69567",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-sap-produktionsplanung-und-materialbewirtschaftung-m-w-d-69567",
+   "title": "Senior expert sap produktionsplanung und materialbewirtschaftung (m/w/d)"
+  },
+  {
+   "id": "69575",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-system-engineer-skripter-m-w-d-69575",
+   "title": "Senior it system engineer skripter (m/w/d)"
+  },
+  {
+   "id": "69624",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-security-analyst-digitale-forensik-im-security-operations-center-soc-m-w-d-69624",
+   "title": "Senior security analyst digitale forensik im security operations center soc (m/w/d)"
+  },
+  {
+   "id": "69628",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-business-applications-ki-m-w-d-69628",
+   "title": "Senior systems engineer business applications ki (m/w/d)"
+  },
+  {
+   "id": "69632",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-remote-access-services-m-w-d-69632",
+   "title": "It architekt remote access services (m/w/d)"
+  },
+  {
+   "id": "69652",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-cloud-infrastructure-m-w-d-69652",
+   "title": "Consultant cloud infrastructure (m/w/d)"
+  },
+  {
+   "id": "69644",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-system-administrator-im-schichtdienst-24-7-m-w-d-69644",
+   "title": "It system administrator im schichtdienst 24 7 (m/w/d)"
+  },
+  {
+   "id": "69660",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-cyber-security-manager-privileged-access-management-m-w-d-69660",
+   "title": "Senior cyber security manager privileged access management (m/w/d)"
+  },
+  {
+   "id": "69744",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-enterprise-architect-m-w-d-69744",
+   "title": "It enterprise architect (m/w/d)"
+  },
+  {
+   "id": "69748",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-enterprise-architect-m-w-d-69748",
+   "title": "Senior it enterprise architect (m/w/d)"
+  },
+  {
+   "id": "68792",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-wirkverbund-erp-m-w-d-68792",
+   "title": "Lead expert wirkverbund erp (m/w/d)"
+  },
+  {
+   "id": "69804",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-sap-basis-m-w-d-69804",
+   "title": "Senior expert sap basis (m/w/d)"
+  },
+  {
+   "id": "69811",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-customer-solution-manager-cir-see-m-w-d-69811",
+   "title": "Senior customer solution manager cir see (m/w/d)"
+  },
+  {
+   "id": "69831",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/cloud-secops-engineer-storage-m-w-d-69831",
+   "title": "Cloud secops engineer storage (m/w/d)"
+  },
+  {
+   "id": "69852",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-wan-m-w-d-69852",
+   "title": "Senior service manager wan (m/w/d)"
+  },
+  {
+   "id": "69875",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-interne-kommunikation-cloud-m-w-d-69875",
+   "title": "Werkstudent interne kommunikation cloud (m/w/d)"
+  },
+  {
+   "id": "69954",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-cluster-lead-business-support-m-w-d-69954",
+   "title": "Werkstudent cluster lead business support (m/w/d)"
+  },
+  {
+   "id": "69974",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-security-expert-pki-m-w-d-69974",
+   "title": "Senior security expert pki (m/w/d)"
+  },
+  {
+   "id": "69970",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-ca-plattform-m-w-d-69970",
+   "title": "Senior it architect ca plattform (m/w/d)"
+  },
+  {
+   "id": "69966",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-java-developer-m-w-d-69966",
+   "title": "Senior java developer (m/w/d)"
+  },
+  {
+   "id": "70031",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-70031",
+   "title": "Senior service technician (m/w/d)"
+  },
+  {
+   "id": "70051",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-erp-und-cloud-losungen-m-w-d-70051",
+   "title": "Senior it architekt erp und cloud losungen (m/w/d)"
+  },
+  {
+   "id": "70074",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/head-of-device-security-services-m-w-d-70074",
+   "title": "Head of device security services (m/w/d)"
+  },
+  {
+   "id": "70082",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-fur-verschlusselungsthemen-im-client-umfeld-m-w-d-70082",
+   "title": "System engineer fur verschlusselungsthemen im client umfeld (m/w/d)"
+  },
+  {
+   "id": "70090",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-architect-ci-cd-m-w-d-70090",
+   "title": "Senior architect ci cd (m/w/d)"
+  },
+  {
+   "id": "70106",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-netzwerk-dmz-m-w-d-70106",
+   "title": "Senior system engineer netzwerk dmz (m/w/d)"
+  },
+  {
+   "id": "70230",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-manager-netzwerk-dmz-m-w-d-70230",
+   "title": "Senior service manager netzwerk dmz (m/w/d)"
+  },
+  {
+   "id": "70250",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-test-automation-engineer-bundesmessenger-m-w-d-70250",
+   "title": "Senior test automation engineer bundesmessenger (m/w/d)"
+  },
+  {
+   "id": "70262",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-experte-sap-integration-schnittstellen-m-w-d-70262",
+   "title": "Senior experte sap integration schnittstellen (m/w/d)"
+  },
+  {
+   "id": "70242",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/ausbildung-zum-fachinformatiker-systemintegration-m-w-d-70242",
+   "title": "Ausbildung zum fachinformatiker systemintegration (m/w/d)"
+  },
+  {
+   "id": "70246",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/ausbildung-zum-it-systemelektroniker-m-w-d-70246",
+   "title": "Ausbildung zum it systemelektroniker (m/w/d)"
+  },
+  {
+   "id": "70975",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/ausbildung-zum-fachinformatiker-fur-systemintegration-international-mission-training-m-w-d-70975",
+   "title": "Ausbildung zum fachinformatiker fur systemintegration international mission training (m/w/d)"
+  },
+  {
+   "id": "70326",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-litauen-m-w-d-70326",
+   "title": "Senior it service techniker litauen (m/w/d)"
+  },
+  {
+   "id": "70334",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-frankreich-m-w-d-70334",
+   "title": "Senior it service techniker frankreich (m/w/d)"
+  },
+  {
+   "id": "70330",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/platform-engineer-w-m-d-70330",
+   "title": "Platform engineer (m/w/d)"
+  },
+  {
+   "id": "70234",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-wirtschaftsinformatik-m-w-d-70234",
+   "title": "Bachelorbwi duales studium wirtschaftsinformatik (m/w/d)"
+  },
+  {
+   "id": "70238",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-it-management-m-w-d-70238",
+   "title": "Masterbwi duales studium it management (m/w/d)"
+  },
+  {
+   "id": "70743",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-it-management-m-w-d-70743",
+   "title": "Masterbwi duales studium it management (m/w/d)"
+  },
+  {
+   "id": "70359",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-expert-business-integration-ietd-sinn-m-w-d-70359",
+   "title": "It expert business integration ietd sinn (m/w/d)"
+  },
+  {
+   "id": "70386",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-techniker-belgien-brussel-m-w-d-70386",
+   "title": "Senior it service techniker belgien brussel (m/w/d)"
+  },
+  {
+   "id": "70402",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-service-techniker-litauen-m-w-d-70402",
+   "title": "Lead it service techniker litauen (m/w/d)"
+  },
+  {
+   "id": "70406",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/military-it-expert-fahrzeuggebundene-kommunikationssysteme-m-w-d-70406",
+   "title": "Military it expert fahrzeuggebundene kommunikationssysteme (m/w/d)"
+  },
+  {
+   "id": "70438",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-losungsdesign-it-infrastruktur-m-w-d-70438",
+   "title": "It architekt losungsdesign it infrastruktur (m/w/d)"
+  },
+  {
+   "id": "70450",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-solution-architekt-infrastruktur-m-w-d-70450",
+   "title": "Lead solution architekt infrastruktur (m/w/d)"
+  },
+  {
+   "id": "70418",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-ci-cd-platform-engineer-architect-m-w-d-70418",
+   "title": "Senior ci cd platform engineer architect (m/w/d)"
+  },
+  {
+   "id": "70446",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/domain-architect-information-system-architecture-m-w-d-70446",
+   "title": "Domain architect information system architecture (m/w/d)"
+  },
+  {
+   "id": "70442",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-angewandte-kunstliche-intelligenz-m-w-d-70442",
+   "title": "Bachelorbwi duales studium angewandte kunstliche intelligenz (m/w/d)"
+  },
+  {
+   "id": "70430",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-cyber-security-m-w-d-70430",
+   "title": "Bachelorbwi duales studium cyber security (m/w/d)"
+  },
+  {
+   "id": "70763",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-cyber-security-m-w-d-70763",
+   "title": "Bachelorbwi duales studium cyber security (m/w/d)"
+  },
+  {
+   "id": "70458",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-expert-it-infrastrukturarchitektur-m-w-d-70458",
+   "title": "Senior it expert it infrastrukturarchitektur (m/w/d)"
+  },
+  {
+   "id": "70466",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-coordinator-logistik-m-w-d-70466",
+   "title": "Senior service coordinator logistik (m/w/d)"
+  },
+  {
+   "id": "70474",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-informatik-m-w-d-70474",
+   "title": "Masterbwi duales studium msc informatik (m/w/d)"
+  },
+  {
+   "id": "70478",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-artificial-intelligence-m-w-d-70478",
+   "title": "Masterbwi duales studium msc artificial intelligence (m/w/d)"
+  },
+  {
+   "id": "70482",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-devops-cloud-computing-m-w-d-70482",
+   "title": "Masterbwi duales studium devops cloud computing (m/w/d)"
+  },
+  {
+   "id": "70490",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-cyber-security-management-m-w-d-70490",
+   "title": "Masterbwi duales studium msc cyber security management (m/w/d)"
+  },
+  {
+   "id": "70494",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-business-consulting-digital-management-m-w-d-70494",
+   "title": "Masterbwi duales studium msc business consulting digital management (m/w/d)"
+  },
+  {
+   "id": "70498",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-ki-business-analytics-m-w-d-70498",
+   "title": "Masterbwi duales studium msc ki business analytics (m/w/d)"
+  },
+  {
+   "id": "70755",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-business-consulting-digital-management-m-w-d-70755",
+   "title": "Masterbwi duales studium msc business consulting digital management (m/w/d)"
+  },
+  {
+   "id": "70751",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-cyber-security-management-m-w-d-70751",
+   "title": "Masterbwi duales studium msc cyber security management (m/w/d)"
+  },
+  {
+   "id": "70739",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-informatik-m-w-d-70739",
+   "title": "Masterbwi duales studium msc informatik (m/w/d)"
+  },
+  {
+   "id": "70759",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-ki-business-analytics-m-w-d-70759",
+   "title": "Masterbwi duales studium msc ki business analytics (m/w/d)"
+  },
+  {
+   "id": "70747",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-msc-artificial-intelligence-m-w-d-70747",
+   "title": "Masterbwi duales studium msc artificial intelligence (m/w/d)"
+  },
+  {
+   "id": "70514",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-ai-engineer-agentic-software-development-w-m-d-70514",
+   "title": "Lead ai engineer agentic software development (m/w/d)"
+  },
+  {
+   "id": "69736",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-chipkarte-smartcard-secure-element-m-w-d-69736",
+   "title": "Senior it architect chipkarte smartcard secure element (m/w/d)"
+  },
+  {
+   "id": "70591",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-sap-technical-consultant-s-4-hana-integration-m-w-d-70591",
+   "title": "Senior sap technical consultant s 4 hana integration (m/w/d)"
+  },
+  {
+   "id": "70606",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/principal-consultant-architecture-modelling-m-w-d-70606",
+   "title": "Principal consultant architecture modelling (m/w/d)"
+  },
+  {
+   "id": "70563",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-architecture-modelling-m-w-d-70563",
+   "title": "Consultant architecture modelling (m/w/d)"
+  },
+  {
+   "id": "70614",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/military-it-expert-verlegefahige-rechenzentren-m-w-d-70614",
+   "title": "Military it expert verlegefahige rechenzentren (m/w/d)"
+  },
+  {
+   "id": "70674",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-expert-einsatznahe-it-schwerpunkt-fuhrungsinformationssysteme-m-w-d-70674",
+   "title": "Lead it expert einsatznahe it schwerpunkt fuhrungsinformationssysteme (m/w/d)"
+  },
+  {
+   "id": "70658",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/sap-expert-mm-fi-m-w-d-70658",
+   "title": "Sap expert mm fi (m/w/d)"
+  },
+  {
+   "id": "71896",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/anwenderbetreuer-und-it-liebhaber-im-user-help-desk-m-w-d-71896",
+   "title": "Anwenderbetreuer und it liebhaber im user help desk (m/w/d)"
+  },
+  {
+   "id": "68732",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-m-w-d-68732",
+   "title": "Senior devops engineer (m/w/d)"
+  },
+  {
+   "id": "70771",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-servicetechniker-systemelektroniker-m-w-d-70771",
+   "title": "Senior it servicetechniker systemelektroniker (m/w/d)"
+  },
+  {
+   "id": "69252",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-infrastructure-development-automation-m-w-d-69252",
+   "title": "Senior system engineer infrastructure development automation (m/w/d)"
+  },
+  {
+   "id": "70927",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-architect-architektur-fur-einsatznahe-it-services-m-w-d-70927",
+   "title": "Lead it architect architektur fur einsatznahe it services (m/w/d)"
+  },
+  {
+   "id": "70939",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-engineer-emerging-accelerators-m-w-d-70939",
+   "title": "Senior engineer emerging accelerators (m/w/d)"
+  },
+  {
+   "id": "70943",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-solution-consultant-hr-tools-bundeswehr-m-w-d-70943",
+   "title": "It solution consultant hr tools bundeswehr (m/w/d)"
+  },
+  {
+   "id": "70947",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/sap-basis-administrator-system-engineer-m-w-d-70947",
+   "title": "Sap basis administrator system engineer (m/w/d)"
+  },
+  {
+   "id": "70955",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-expert-einsatznahe-it-schwerpunkt-nutzerservices-im-bereich-fuhrungsinformationssysteme-m-w-d-70955",
+   "title": "Senior it expert einsatznahe it schwerpunkt nutzerservices im bereich fuhrungsinformationssysteme (m/w/d)"
+  },
+  {
+   "id": "70992",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/software-quality-engineer-m-w-d-70992",
+   "title": "Software quality engineer (m/w/d)"
+  },
+  {
+   "id": "71012",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-planung-wan-m-w-d-71012",
+   "title": "System engineer planung wan (m/w/d)"
+  },
+  {
+   "id": "70996",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-fur-verschlusselungsthemen-linux-m-w-d-70996",
+   "title": "System engineer fur verschlusselungsthemen linux (m/w/d)"
+  },
+  {
+   "id": "71019",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-devops-engineer-schwerpunkt-ki-im-cert-m-w-d-71019",
+   "title": "Senior devops engineer schwerpunkt ki im cert (m/w/d)"
+  },
+  {
+   "id": "71023",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-customer-enablement-learning-development-m-w-d-71023",
+   "title": "Werkstudent customer enablement learning development (m/w/d)"
+  },
+  {
+   "id": "71048",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/engineer-api-management-m-w-d-71048",
+   "title": "Engineer api management (m/w/d)"
+  },
+  {
+   "id": "71076",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-sharepoint-m-w-d-71076",
+   "title": "Senior it architekt sharepoint (m/w/d)"
+  },
+  {
+   "id": "71084",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-solution-architekt-infrastruktur-applikationsmigration-m-w-d-71084",
+   "title": "Lead it solution architekt infrastruktur applikationsmigration (m/w/d)"
+  },
+  {
+   "id": "71060",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/praktikant-cognitive-science-decision-intelligence-m-w-d-71060",
+   "title": "Praktikant cognitive science decision intelligence (m/w/d)"
+  },
+  {
+   "id": "71068",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/bachelorbwi-duales-studium-wirtschaftsinformatik-m-w-d-71068",
+   "title": "Bachelorbwi duales studium wirtschaftsinformatik (m/w/d)"
+  },
+  {
+   "id": "71072",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/masterbwi-duales-studium-devops-cloud-computing-m-w-d-71072",
+   "title": "Masterbwi duales studium devops cloud computing (m/w/d)"
+  },
+  {
+   "id": "71159",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-tester-pki-services-m-w-d-71159",
+   "title": "Senior tester pki services (m/w/d)"
+  },
+  {
+   "id": "71155",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-bereitstellung-ecosystem-bundesmessenger-m-w-d-71155",
+   "title": "Lead expert bereitstellung ecosystem bundesmessenger (m/w/d)"
+  },
+  {
+   "id": "71123",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-itsm-digitalisierung-m-w-d-71123",
+   "title": "Consultant itsm digitalisierung (m/w/d)"
+  },
+  {
+   "id": "71147",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-itsm-digitalisierung-m-w-d-71147",
+   "title": "Senior consultant itsm digitalisierung (m/w/d)"
+  },
+  {
+   "id": "71139",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-71139",
+   "title": "Senior service technician (m/w/d)"
+  },
+  {
+   "id": "71127",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-low-code-no-code-digitalisierung-m-w-d-71127",
+   "title": "Consultant low code no code digitalisierung (m/w/d)"
+  },
+  {
+   "id": "71192",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-projektmanager-rechenzentrumsprojekte-m-w-d-71192",
+   "title": "Senior it projektmanager rechenzentrumsprojekte (m/w/d)"
+  },
+  {
+   "id": "71168",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-architect-software-management-m-w-d-71168",
+   "title": "It architect software management (m/w/d)"
+  },
+  {
+   "id": "71164",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-unified-communication-m-w-d-71164",
+   "title": "Senior it architect unified communication (m/w/d)"
+  },
+  {
+   "id": "71211",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-solution-architekt-application-migration-m-w-d-71211",
+   "title": "Senior solution architekt application migration (m/w/d)"
+  },
+  {
+   "id": "71207",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-service-technician-fertigung-verlegefahiger-rechenzentren-m-w-d-71207",
+   "title": "Lead service technician fertigung verlegefahiger rechenzentren (m/w/d)"
+  },
+  {
+   "id": "71284",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-csi-expert-service-portfolio-m-w-d-71284",
+   "title": "Senior csi expert service portfolio (m/w/d)"
+  },
+  {
+   "id": "71260",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-wan-m-w-d-71260",
+   "title": "Senior it architect wan (m/w/d)"
+  },
+  {
+   "id": "71268",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-devsecops-engineer-m-w-d-71268",
+   "title": "Lead devsecops engineer (m/w/d)"
+  },
+  {
+   "id": "71228",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/cloud-engineer-m-w-d-71228",
+   "title": "Cloud engineer (m/w/d)"
+  },
+  {
+   "id": "71232",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-m-w-d-71232",
+   "title": "Devsecops engineer (m/w/d)"
+  },
+  {
+   "id": "71236",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-db2-mainframe-m-w-d-71236",
+   "title": "Senior system engineer db2 mainframe (m/w/d)"
+  },
+  {
+   "id": "71288",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-pega-m-w-d-71288",
+   "title": "Senior it architekt pega (m/w/d)"
+  },
+  {
+   "id": "71304",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/technischer-objektverwalter-facility-manager-m-w-d-71304",
+   "title": "Technischer objektverwalter facility manager (m/w/d)"
+  },
+  {
+   "id": "71316",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/junior-management-referent-defence-innovation-center-m-w-d-71316",
+   "title": "Junior management referent defence innovation center (m/w/d)"
+  },
+  {
+   "id": "71324",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/hr-senior-supporter-m-w-d-71324",
+   "title": "Hr senior supporter (m/w/d)"
+  },
+  {
+   "id": "71336",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-systems-engineer-it-lagebild-m-w-d-71336",
+   "title": "Lead systems engineer it lagebild (m/w/d)"
+  },
+  {
+   "id": "71340",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-technologiebewertung-und-erprobung-m-w-d-71340",
+   "title": "Senior expert technologiebewertung und erprobung (m/w/d)"
+  },
+  {
+   "id": "71520",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-travelmanagement-administration-m-w-d-71520",
+   "title": "Werkstudent travelmanagement administration (m/w/d)"
+  },
+  {
+   "id": "71376",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-legal-counsel-mit-schwerpunkt-it-vertragsrecht-m-w-d-71376",
+   "title": "Lead legal counsel mit schwerpunkt it vertragsrecht (m/w/d)"
+  },
+  {
+   "id": "71388",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-food-beverage-m-w-d-71388",
+   "title": "Werkstudent food beverage (m/w/d)"
+  },
+  {
+   "id": "71308",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-office-management-support-expert-m-w-d-71308",
+   "title": "Senior office management support expert (m/w/d)"
+  },
+  {
+   "id": "70535",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/cyber-security-architect-malware-security-client-server-m-w-d-70535",
+   "title": "Cyber security architect malware security client server (m/w/d)"
+  },
+  {
+   "id": "71423",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/netzwerkadministrator-1st-2nd-level-support-im-schichtdienst-24-7-m-w-d-71423",
+   "title": "Netzwerkadministrator 1st 2nd level support im schichtdienst 24 7 (m/w/d)"
+  },
+  {
+   "id": "71427",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-solution-architekt-delivery-presales-m-w-d-71427",
+   "title": "Lead it solution architekt delivery presales (m/w/d)"
+  },
+  {
+   "id": "71439",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-engineer-realtime-video-bundesmessenger-m-w-d-71439",
+   "title": "Lead engineer realtime video bundesmessenger (m/w/d)"
+  },
+  {
+   "id": "71415",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-system-engineer-produktionsnahe-testumgebung-ptu-m-w-d-71415",
+   "title": "It system engineer produktionsnahe testumgebung ptu (m/w/d)"
+  },
+  {
+   "id": "71419",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-expert-produktionsnahe-testumgebung-ptu-m-w-d-71419",
+   "title": "It expert produktionsnahe testumgebung ptu (m/w/d)"
+  },
+  {
+   "id": "71496",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-workplace-m-w-d-71496",
+   "title": "Senior it service manager workplace (m/w/d)"
+  },
+  {
+   "id": "71480",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-apex-sql-m-w-d-71480",
+   "title": "Senior system engineer apex sql (m/w/d)"
+  },
+  {
+   "id": "71611",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/software-test-engineer-w-m-d-71611",
+   "title": "Software test engineer (m/w/d)"
+  },
+  {
+   "id": "71448",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/product-owner-bundesmessenger-apps-m-w-d-71448",
+   "title": "Product owner bundesmessenger apps (m/w/d)"
+  },
+  {
+   "id": "71452",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-projektportfoliomanagement-m-w-d-71452",
+   "title": "Werkstudent projektportfoliomanagement (m/w/d)"
+  },
+  {
+   "id": "71468",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-training-re-fx-ps-pm-m-w-d-71468",
+   "title": "Consultant sap training re fx ps pm (m/w/d)"
+  },
+  {
+   "id": "71464",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-training-logistik-m-w-d-71464",
+   "title": "Consultant sap training logistik (m/w/d)"
+  },
+  {
+   "id": "71476",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-training-master-data-management-m-w-d-71476",
+   "title": "Consultant sap training master data management (m/w/d)"
+  },
+  {
+   "id": "71484",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-sap-training-pp-scm-m-w-d-71484",
+   "title": "Senior consultant sap training pp scm (m/w/d)"
+  },
+  {
+   "id": "71488",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-sap-training-pm-eam-m-w-d-71488",
+   "title": "Senior consultant sap training pm eam (m/w/d)"
+  },
+  {
+   "id": "71184",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/netzwerkadministrator-1st-2nd-level-support-m-w-d-71184",
+   "title": "Netzwerkadministrator 1st 2nd level support (m/w/d)"
+  },
+  {
+   "id": "71524",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/sap-authorizations-support-consultant-sap-bw-m-w-d-71524",
+   "title": "Sap authorizations support consultant sap bw (m/w/d)"
+  },
+  {
+   "id": "71548",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/agile-coach-mit-it-security-schwerpunkt-m-w-d-71548",
+   "title": "Agile coach mit it security schwerpunkt (m/w/d)"
+  },
+  {
+   "id": "71544",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-m-w-d-71544",
+   "title": "Senior systems engineer (m/w/d)"
+  },
+  {
+   "id": "71528",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/mitarbeiter-referent-corporate-security-m-w-d-71528",
+   "title": "Mitarbeiter referent corporate security (m/w/d)"
+  },
+  {
+   "id": "71540",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/public-sourcing-manager-m-w-d-71540",
+   "title": "Public sourcing manager (m/w/d)"
+  },
+  {
+   "id": "71384",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-ux-ui-designer-m-w-d-71384",
+   "title": "Senior ux ui designer (m/w/d)"
+  },
+  {
+   "id": "71572",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-delivery-enabling-m-w-d-71572",
+   "title": "It architekt delivery enabling (m/w/d)"
+  },
+  {
+   "id": "71564",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/associate-security-expert-im-cert-m-w-d-71564",
+   "title": "Associate security expert im cert (m/w/d)"
+  },
+  {
+   "id": "71568",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-business-integration-ldl-operations-land-m-w-d-71568",
+   "title": "Senior expert business integration ldl operations land (m/w/d)"
+  },
+  {
+   "id": "71723",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/cloud-api-lead-architect-m-w-d-71723",
+   "title": "Cloud api lead architect (m/w/d)"
+  },
+  {
+   "id": "71615",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/service-coordinator-supervisor-m-w-d-71615",
+   "title": "Service coordinator supervisor (m/w/d)"
+  },
+  {
+   "id": "71595",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-eventmanagement-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71595",
+   "title": "Werkstudent eventmanagement im cyber innovation hub der bundeswehr (m/w/d)"
+  },
+  {
+   "id": "71599",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-visual-design-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71599",
+   "title": "Werkstudent visual design im cyber innovation hub der bundeswehr (m/w/d)"
+  },
+  {
+   "id": "71587",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-tech-transition-im-cyber-innovation-hub-der-bundeswehr-m-w-d-71587",
+   "title": "Werkstudent tech transition im cyber innovation hub der bundeswehr (m/w/d)"
+  },
+  {
+   "id": "71632",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-systems-engineer-m-w-d-71632",
+   "title": "Senior systems engineer (m/w/d)"
+  },
+  {
+   "id": "71636",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-itsm-m-w-d-71636",
+   "title": "Senior it architect itsm (m/w/d)"
+  },
+  {
+   "id": "71659",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-teamleader-technical-operations-m-w-d-71659",
+   "title": "Senior teamleader technical operations (m/w/d)"
+  },
+  {
+   "id": "71667",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-zeitwirtschaft-bundeswehr-m-w-d-71667",
+   "title": "Senior consultant zeitwirtschaft bundeswehr (m/w/d)"
+  },
+  {
+   "id": "71703",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-cyber-security-architect-identity-and-access-management-iam-m-w-d-71703",
+   "title": "Lead cyber security architect identity and access management iam (m/w/d)"
+  },
+  {
+   "id": "71695",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-cyber-security-architect-privileged-identity-management-pim-m-w-d-71695",
+   "title": "Senior cyber security architect privileged identity management pim (m/w/d)"
+  },
+  {
+   "id": "71751",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/procurement-business-partner-m-w-d-71751",
+   "title": "Procurement business partner (m/w/d)"
+  },
+  {
+   "id": "71707",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-begeisterte-anwenderbetreuer-im-fruhdienst-im-user-help-desk-m-w-d-71707",
+   "title": "It begeisterte anwenderbetreuer im fruhdienst im user help desk (m/w/d)"
+  },
+  {
+   "id": "71719",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/expert-pm-methods-m-w-d-71719",
+   "title": "Expert pm methods (m/w/d)"
+  },
+  {
+   "id": "71747",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/devsecops-engineer-fur-analytics-ki-m-w-d-71747",
+   "title": "Devsecops engineer fur analytics ki (m/w/d)"
+  },
+  {
+   "id": "71735",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/cloud-api-senior-architect-m-w-d-71735",
+   "title": "Cloud api senior architect (m/w/d)"
+  },
+  {
+   "id": "71743",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-projektleiter-it-infrastruktur-m-w-d-71743",
+   "title": "Senior projektleiter it infrastruktur (m/w/d)"
+  },
+  {
+   "id": "71687",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/java-fullstack-softwareentwickler-m-w-d-71687",
+   "title": "Java fullstack softwareentwickler (m/w/d)"
+  },
+  {
+   "id": "71755",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/consultant-sap-bi-m-w-d-71755",
+   "title": "Consultant sap bi (m/w/d)"
+  },
+  {
+   "id": "71671",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-customer-solution-management-operations-m-w-d-71671",
+   "title": "Werkstudent customer solution management operations (m/w/d)"
+  },
+  {
+   "id": "71203",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-document-content-management-systeme-m-w-d-71203",
+   "title": "Senior it service manager document content management systeme (m/w/d)"
+  },
+  {
+   "id": "71776",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-it-expert-data-science-devops-m-w-d-71776",
+   "title": "Lead it expert data science devops (m/w/d)"
+  },
+  {
+   "id": "71691",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/systems-engineer-m-w-d-71691",
+   "title": "Systems engineer (m/w/d)"
+  },
+  {
+   "id": "71827",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-planung-unified-communication-m-w-d-71827",
+   "title": "Senior system engineer planung unified communication (m/w/d)"
+  },
+  {
+   "id": "71795",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-inhouse-consultant-strategischer-sap-logistik-berater-m-w-d-71795",
+   "title": "Senior inhouse consultant strategischer sap logistik berater (m/w/d)"
+  },
+  {
+   "id": "71815",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/mlops-devsecops-fur-aufklarungs-und-wirkverbund-m-w-d-71815",
+   "title": "Mlops devsecops fur aufklarungs und wirkverbund (m/w/d)"
+  },
+  {
+   "id": "71811",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-solution-architect-m-w-d-71811",
+   "title": "Senior solution architect (m/w/d)"
+  },
+  {
+   "id": "71823",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-social-media-und-community-management-m-w-d-71823",
+   "title": "Werkstudent social media und community management (m/w/d)"
+  },
+  {
+   "id": "71819",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-collaboration-alarmierungsservice-m-w-d-71819",
+   "title": "Werkstudent collaboration alarmierungsservice (m/w/d)"
+  },
+  {
+   "id": "68916",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-security-expert-netzwerksicherheit-m-w-d-68916",
+   "title": "It security expert netzwerksicherheit (m/w/d)"
+  },
+  {
+   "id": "71868",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-fileservice-m-w-d-71868",
+   "title": "System engineer fileservice (m/w/d)"
+  },
+  {
+   "id": "71832",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-rust-developer-bundesmessenger-m-w-d-71832",
+   "title": "Senior rust developer bundesmessenger (m/w/d)"
+  },
+  {
+   "id": "71880",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-techniker-verlegefahige-rechenzentren-netzwerk-m-w-d-71880",
+   "title": "It techniker verlegefahige rechenzentren netzwerk (m/w/d)"
+  },
+  {
+   "id": "71876",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/elektrotechniker-dguv-prufungen-m-w-d-71876",
+   "title": "Elektrotechniker dguv prufungen (m/w/d)"
+  },
+  {
+   "id": "71836",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-social-media-management-und-marketing-operations-m-w-d-71836",
+   "title": "Werkstudent social media management und marketing operations (m/w/d)"
+  },
+  {
+   "id": "71860",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-vdi-m-w-d-71860",
+   "title": "It architekt vdi (m/w/d)"
+  },
+  {
+   "id": "71884",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/werkstudent-knowledge-database-collaborationtools-m-w-d-71884",
+   "title": "Werkstudent knowledge database collaborationtools (m/w/d)"
+  },
+  {
+   "id": "71890",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-unified-communication-m-w-d-71890",
+   "title": "Senior it service manager unified communication (m/w/d)"
+  },
+  {
+   "id": "71848",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-schwerpunkt-ansible-m-w-d-71848",
+   "title": "Senior system engineer schwerpunkt ansible (m/w/d)"
+  },
+  {
+   "id": "71739",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-virtualization-m-w-d-71739",
+   "title": "Senior system engineer virtualization (m/w/d)"
+  },
+  {
+   "id": "71893",
+   "url": "https://www.bwi.de/karriere/stellenangebote/job/berater-in-gefechtsfeldservices-m-w-d-71893",
+   "title": "Berater in gefechtsfeldservices (m/w/d)"
+  }
+ ]
+}

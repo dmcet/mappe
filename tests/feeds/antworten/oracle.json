@@ -1,0 +1,46 @@
+{
+ "typ": "oracle",
+ "firma": "HUK-COBURG",
+ "feed": {
+  "company": "HUK-COBURG",
+  "url": "https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1",
+  "type": "oracle",
+  "param": {
+   "link": "https://jobs.huk.de/de/sites/CX_1/job/{id}"
+  }
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;limit=200,offset=0,siteNumber=CX_1",
+   "body": null,
+   "antwort": "{\"items\": [{\"SearchId\": 1, \"Keyword\": null, \"CorrectedKeyword\": null, \"UseExactKeywordFlag\": false, \"SuggestedKeyword\": null, \"ExecuteSpellCheckFlag\": true, \"Location\": null, \"LocationId\": null, \"Radius\": 0, \"RadiusUnit\": \"MI\", \"SelectedTitlesFacet\": null, \"SelectedCategoriesFacet\": null, \"SelectedPostingDatesFacet\": null, \"SelectedLocationsFacet\": null, \"LastSelectedFacet\": null, \"Facets\": \"TITLES;LOCATIONS;LOCATION_LEVEL1;LOCATION_LEVEL2;LOCATION_LEVEL3;CATEGORIES;POSTING_DATES;WORK_LOCATIONS;FLEX_FIELDS;ORGANIZATIONS;WORKPLACE_TYPES\", \"Offset\": 0, \"Limit\": 200, \"SortBy\": \"RELEVANCY\", \"TotalJobsCount\": 163, \"Latitude\": null, \"Longitude\": null, \"SiteNumber\": \"CX_1\", \"JobFamilyId\": null, \"PostingStartDate\": null, \"PostingEndDate\": null, \"SelectedWorkLocationsFacet\": null, \"RequisitionId\": null, \"CandidateNumber\": null, \"WorkLocationZipCode\": null, \"WorkLocationCountryCode\": null, \"SelectedFlexFieldsFacets\": null, \"OrganizationId\": null, \"SelectedOrganizationsFacet\": null, \"UserTargetFacetName\": null, \"UserTargetFacetInputTerm\": null, \"HotJobFlag\": null, \"WorkplaceType\": null, \"SelectedWorkplaceTypesFacet\": null, \"BotQRShortCode\": null, \"requisitionList\": [{\"Id\": \"10924\", \"Title\": \"Mitarbeiter Installationsmanagement (w/m/d)\", \"PostedDate\": \"2026-11-26\", \"PostingEndDate\": null, \"Language\": \"D\", \"PrimaryLocationCountry\": \"DE\", \"GeographyId\": 300000005003021, \"HotJobFlag\": false, \"WorkplaceTypeCode\": null, \"JobFamily\": null, \"JobFunction\": null, \"WorkerType\": null, \"ContractType\": null, \"ManagerLevel\": null, \"JobSchedule\": null, \"JobShift\": null, \"JobType\": null, \"StudyLevel\": null, \"DomesticTravelRequired\": null, \"InternationalTravelRequired\": null, \"WorkDurationYears\": null, \"WorkDurationMonths\": null, \"WorkHours\": null, \"WorkDays\": null, \"LegalEmployer\": null, \"BusinessUnit\": null, \"Department\": null, \"Organization\": null, \"BusinessUnitId\": 300000005408226, \"LegalEmployerId\": 300000005408141, \"OrganizationId\": 300000006984632, \"MediaThumbURL\": null, \"ShortDescriptionStr\": \"\", \"PrimaryLocation\": \"Coburg, Bayern, Deutschland\", \"Distance\": 9, \"TrendingFlag\": false, \"BeFirstToApplyFlag\": false, \"Relevancy\": 9, \"WorkplaceType\": \"\", \"ExternalQualificationsStr\": null, \"ExternalResponsibilitiesStr\": null}, {\"Id\": \"10941\", \"Title\": \"Senior DaaS-Solutions Engineer (w/m/d)\", \"PostedDate\": \"2026-11-24\", \"PostingEndDate\": null, \"Language\": \"D\", \"PrimaryLocationCountry\": \"DE\", \"GeographyId\": 300000005003021, \"HotJobFlag\": false, \"WorkplaceTypeCode\": null, \"JobFamily\": null, \"JobFunction\": null, \"WorkerType\": null, \"ContractType\": null, \"ManagerLevel\": null, \"JobSchedule\": null, \"JobShift\": null, \"JobType\": null, \"StudyLevel\": null, \"DomesticTravelRequired\": null, \"InternationalTravelRequired\": null, \"WorkDurationYears\": null, \"WorkDurationMonths\": null, \"WorkHours\": null, \"WorkDays\": null, \"LegalEmployer\": null, \"BusinessUnit\": null, \"Department\": null, \"Organization\": null, \"BusinessUnitId\": 300000005408226, \"LegalEmployerId\": 300000005408141, \"OrganizationId\": 300000006985513, \"MediaThumbURL\": null, \"ShortDescriptionStr\": \"\", \"PrimaryLocation\": \"Coburg, Bayern, Deutschland\", \"Distance\": 7, \"TrendingFlag\": false, \"BeFirstToApplyFlag\": false, \"Relevancy\": 7, \"WorkplaceType\": \"\", \"ExternalQualificationsStr\": null, \"ExternalResponsibilitiesStr\": null}, {\"Id\": \"10944\", \"Title\": \"Versicherungs- und Finanzexperte im angestellten Außendienst im Raum Ravensburg – Friedrichshafen – Überlingen (w/m/d)\", \"PostedDate\": \"2026-11-23\", \"PostingEndDate\": null, \"Language\": \"D\", \"PrimaryLocationCountry\": \"DE\", \"GeographyId\": 300000005003011, \"HotJobFlag\": false, \"WorkplaceTypeCode\": null, \"JobFamily\": null, \"JobFunction\": null, \"WorkerType\": null, \"ContractType\": null, \"ManagerLevel\": null, \"JobSchedule\": null, \"JobShift\": null, \"JobType\": null, \"StudyLevel\": null, \"DomesticTravelRequired\": null, \"InternationalTravelRequired\": null, \"WorkDurationYears\": null, \"WorkDurationMonths\": null, \"WorkHours\": null, \"WorkDays\": null, \"LegalEmployer\": null, \"BusinessUnit\": null, \"Department\": null, \"Organization\": null, \"BusinessUnitId\": 300000005408226, \"LegalEmployerId\": 300000005408141, \"OrganizationId\": 300000006985384, \"MediaThumbURL\": null, \"ShortDescriptionStr\": \"\", \"PrimaryLocation\": \"Stuttgart, Baden-Württemberg, Deutschland\", \"Distance\": 7, \"TrendingFlag\": false, \"BeFirstToApplyFlag\": false, \"Relevancy\": 7, \"WorkplaceType\": \"\", \"ExternalQualificationsStr\": null, \"ExternalResponsibilitiesStr\": null}], \"categoriesFacet\": [{\"Id\": 300000005050691, \"Name\": \"Nicht leitende Angestellte\", \"TotalCount\": 160}, {\"Id\": 300000005050695, \"Name\": \"Praktikanten\", \"TotalCount\": 3}], \"locationsFacet\": [{\"Id\": 300000000462544, \"Name\": \"Germany\", \"TotalCount\": 163}, {\"Id\": 300000005003017, \"Name\": \"Bayern, Germany\", \"TotalCount\": 104}, {\"Id\": 300000005003021, \"Name\": \"Coburg, Bayern, Germany\", \"TotalCount\": 96}], \"postingDatesFacet\": [{\"Id\": 7, \"Name\": \"Weniger als 7 Tage\", \"TotalCount\": 4}, {\"Id\": 30, \"Name\": \"Weniger als 30 Tage\", \"TotalCount\": 22}, {\"Id\": 31, \"Name\": \"Mehr als 30 Tage\", \"TotalCount\": 141}], \"titlesFacet\": [], \"workLocationsFacet\": [{\"Id\": 300000005782826, \"Name\": \"Coburg (HUK)\", \"TotalCount\": 88}, {\"Id\": 300000005844001, \"Name\": \"AS Mannheim\", \"TotalCount\": 4}, {\"Id\": 300000005782891, \"Name\": \"AS Stuttgart\", \"TotalCount\": 3}], \"flexFieldsFacet\": [{\"Name\": \"AttributeChar9\", \"Label\": \"Karrierelevel\"}, {\"Name\": \"AttributeChar10\", \"Label\": \"Jobwelten\"}, {\"Name\": \"AttributeChar18\", \"Label\": \"Stellenabschluss\"}], \"organizationsFacet\": [{\"Id\": 300000005408141, \"Name\": \"HUK-Gesamtkonzern\", \"TotalCount\": 22}, {\"Id\": 300000006965748, \"Name\": \"PC9S GRUPPE KVF DEZENTRAL SCHADEN\", \"TotalCount\": 8}, {\"Id\": 300000006985050, \"Name\": \"SC SCHADEN K UND H/U/S ZENTRAL\", \"TotalCount\": 3}], \"workplaceTypesFacet\": [{\"Id\": \"ORA_ON_SITE\", \"Name\": \"Vor Ort\", \"TotalCount\": 163}]}], \"count\": 1, \"hasMore\": false, \"limit\": 200, \"offset\": 0, \"links\": [{\"rel\": \"self\", \"href\": \"https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions\", \"name\": \"recruitingCEJobRequisitions\", \"kind\": \"collection\"}, {\"rel\": \"action\", \"href\": \"https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionsLocationCoordinates\", \"name\": \"getRequisitionsLocationCoordinates\", \"kind\": \"other\"}, {\"rel\": \"action\", \"href\": \"https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionDetailsForMap\", \"name\": \"getRequisitionDetailsForMap\", \"kind\": \"other\"}]}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "10924",
+   "url": "https://jobs.huk.de/de/sites/CX_1/job/10924",
+   "title": "Mitarbeiter Installationsmanagement (w/m/d)",
+   "location": "Coburg, Bayern, Deutschland",
+   "posted": "2026-11-26",
+   "ad_url": "https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2210924%22,siteNumber=CX_1"
+  },
+  {
+   "id": "10941",
+   "url": "https://jobs.huk.de/de/sites/CX_1/job/10941",
+   "title": "Senior DaaS-Solutions Engineer (w/m/d)",
+   "location": "Coburg, Bayern, Deutschland",
+   "posted": "2026-11-24",
+   "ad_url": "https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2210941%22,siteNumber=CX_1"
+  },
+  {
+   "id": "10944",
+   "url": "https://jobs.huk.de/de/sites/CX_1/job/10944",
+   "title": "Versicherungs- und Finanzexperte im angestellten Außendienst im Raum Ravensburg – Friedrichshafen – Überlingen (w/m/d)",
+   "location": "Stuttgart, Baden-Württemberg, Deutschland",
+   "posted": "2026-11-23",
+   "ad_url": "https://fa-eyjr-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2210944%22,siteNumber=CX_1"
+  }
+ ]
+}

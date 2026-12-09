@@ -1,0 +1,918 @@
+{
+ "typ": "html",
+ "firma": "CHECK24",
+ "feed": {
+  "company": "CHECK24",
+  "url": "https://jobs.check24.de/de/jobs/",
+  "type": "html",
+  "muster": "jobs\\.check24\\.de/de/jobs/[^/?]+/[^/?]+",
+  "param": {
+   "seite": "page"
+  }
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://jobs.check24.de/de/jobs/",
+   "body": null,
+   "antwort": "<html><body><a href=\"/de/jobs/\" class=\"capitalize\">\nJobs\n</a>\n<a href=\"/de/jobs/\" rel=\"alternate\"\nhreflang=\"de\">\nde\n</a>\n<a href=\"/de/jobs/\" class=\"flex items-center\">\n<span class=\"ch24-find-job-bar__label\">\nJobs finden\n</span>\n</a>\n<a href=\"/de/jobs/kundenberatung-service/ref122j-quereinsteiger-als-kundenserviceberater-mwd-kredite-digital\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Quereinsteiger als Kundenserviceberater (m/w/d) Kredite Digital</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref201b-junior-software-entwickler-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Software Entwickler (m/w/d)</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14372-senior-fullstack-developer-mwd-ki-fokus\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Senior Fullstack Developer (m/w/d) KI-Fokus</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14388-junior-insurance-operations-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Insurance Operations Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref643o-junior-account-manager-mwd-mobel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Account Manager (m/w/d) Möbel</h3></a>\n<a href=\"/de/jobs/inhouse-consulting/ref111m-praktikant-mwd-management-consulting-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikant (m/w/d) Management Consulting Reise</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref237f-junior-softwareentwickler-mwd-ai-forge\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Softwareentwickler (m/w/d) AI Forge</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14379-senior-produktmanager-mwd-e-commerce-ki-prozessautomatisierung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Senior Produktmanager (m/w/d) E-Commerce, KI &amp; Prozessautomatisierung</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref552q-junior-qa-engineersoftware-tester-mwd-produktqualitat-testautomatisierung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) QA Engineer/Software-Tester (m/w/d) – Produktqualität &amp; Testautomatisierung</h3></a>\n<a href=\"/de/jobs/interner-it-support-it-operations/ref332z-fullstack-softwareentwickler-mwd-hr-automation\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Fullstack Softwareentwickler (m/w/d) HR-Automation </h3></a>\n<a href=\"/de/jobs/office-management/ref626w-junior-office-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Office Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref714w-junior-produktmanager-mwd-digital-ferienwohnungen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) Digital Ferienwohnungen</h3></a>\n<a href=\"/de/jobs/marketing-kommunikation/ref713x-praktikant-mwd-media-management-ki-automatisierung-media\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikant (m/w/d) Media-Management &amp; KI-Automatisierung / Media</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref95l-trainee-mwd-digitales-produktmanagement-hotel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Trainee (m/w/d) digitales Produktmanagement - Hotel</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14214-kundenberater-mwd-kundenbetreuung-service-sachversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) Kundenbetreuung &amp; Service, Sachversicherung</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref619y-junior-go-entwickler-mwd-mietwagen-international\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Go Entwickler (m/w/d) Mietwagen International</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref628w-analyst-mwd-cfo-office\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Analyst (m/w/d) CFO Office</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref158e-junior-softwareentwickler-mwd-cto-taskforce-team\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Softwareentwickler (m/w/d) CTO Taskforce Team</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref715c-senior-produktmanager-all-genders\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Senior) Produktmanager (all genders)</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref115v-full-stack-entwickler-mwd-fokus-frontend-explorer\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Full-Stack Entwickler (m/w/d) – Fokus Frontend Explorer</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref553u-senior-ticketing-ndc-specialist-mwd-flug-in-leipzig\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Senior) Ticketing &amp; NDC Specialist (m/w/d) Flug in Leipzig</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref709z-senior-devops-engineer-mwd-mobilfunk\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Senior) DevOps Engineer (m/w/d) Mobilfunk</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref666d-junior-software-developer-mwd-go-golang-mietwagen-international\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref207p-steuerfachangestellter-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Steuerfachangestellter (m/w/d)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref511z-sachbearbeiter-mwd-kredite-dortmund\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Sachbearbeiter (m/w/d) Kredite Dortmund</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref473nzfi-junior-qualitatsmanager-mwd-servicequalitat-operations\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Qualitätsmanager (m/w/d) Servicequalität &amp; Operations</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref531s-junior-produktmanager-mwd-technical-product-manager-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) – Technical Product Manager Reise</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref674g-junior-produktmanager-mwd-internationale-customer-journey-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) Internationale Customer Journey Mietwagen</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14215-versicherungskaufmann-mwd-kundenberatung-sachversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Versicherungskaufmann (m/w/d) Kundenberatung, Sachversicherung</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14336-junior-tarif-produktmanager-mwd-kfz-versicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Tarif- &amp; Produktmanager (m/w/d) Kfz-Versicherung</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14389-junior-software-engineer-mwd-fullstack\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Software Engineer (m/w/d) Fullstack</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14298-versicherungsspezialist-mwd-fur-pkv\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Versicherungsspezialist (m/w/d) für PKV</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref576g-market-manager-mwd-hotel-partnerships-hotel-connect\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Market Manager (m/w/d) Hotel Partnerships – Hotel Connect</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref445m-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref336y-junior-kundenberater-mwd-umweltbonus-e-mobilitat\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Kundenberater (m/w/d) Umweltbonus / E-Mobilität</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref369w-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce</h3></a>\n<a href=\"/de/jobs/interner-it-support-it-operations/ref332z-fachinformatiker-mwd-softwareentwicklung-hr-automation\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Fachinformatiker (m/w/d) Softwareentwicklung – HR Automation</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref82s-reiseberater-sachbearbeiter-mwd-kundenservice-aurumcars\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Reiseberater / Sachbearbeiter (m/w/d) Kundenservice AurumCars</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref672f-junior-produktmanager-mwd-international-operations-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) International Operations Mietwagen</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14320-junior-fullstack-developer-mwd-ki-fokus\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Fullstack Developer (m/w/d) KI-Fokus</h3></a>\n<a href=\"/de/jobs/data-science/ref623u-junior-data-scientist-mwd-generative-ai-mietwagen-international\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Data Scientist (m/w/d) – Generative AI Mietwagen International</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref601p-junior-sales-manager-chinese-speaking-mwd-shopping\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Sales Manager Chinese Speaking (m/w/d) - Shopping</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14333-senior-fullstack-software-engineer-mwd-greenfield-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Senior Fullstack Software Engineer (m/w/d) Greenfield, InsurTech</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref305i-mitarbeiter-mwd-kundenservice-energie-in-vollzeit\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Mitarbeiter (m/w/d) Kundenservice Energie - in Vollzeit</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14337-versicherungsspezialist-mwd-vertrieb-krankenversicherung-pkv\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Versicherungsspezialist (m/w/d) Vertrieb Krankenversicherung (PKV)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14366-teamleiter-mwd-kundenberatung-krankenversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Teamleiter (m/w/d) Kundenberatung Krankenversicherung</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref650h-junior-logistics-operations-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Logistics Operations Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref699e-junior-product-manager-mwd-neues-produkt\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Product Manager (m/w/d) – neues Produkt</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref627f-associate-mwd-cfo-office\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Associate (m/w/d) CFO Office</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref370c-vertriebsmitarbeiter-mwd-digitaler-kreditvertrieb\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Vertriebsmitarbeiter (m/w/d) – Digitaler Kreditvertrieb</h3></a></body></html>"
+  },
+  {
+   "url": "https://jobs.check24.de/de/jobs/?page=2",
+   "body": null,
+   "antwort": "<html><body><a href=\"/de/jobs/\" class=\"capitalize\">\nJobs\n</a>\n<a href=\"/de/jobs/\" rel=\"alternate\"\nhreflang=\"de\">\nde\n</a>\n<a href=\"/de/jobs/\" class=\"flex items-center\">\n<span class=\"ch24-find-job-bar__label\">\nJobs finden\n</span>\n</a>\n<a href=\"/de/jobs/inhouse-consulting/ref107g-senior-ai-consultant-mwd-group-inhouse-consulting\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Senior AI Consultant (m/w/d) – Group Inhouse Consulting</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref683j-junior-full-stack-entwickler-mwd-ferienwohnungen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Full Stack Entwickler (m/w/d) Ferienwohnungen</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref671d-junior-digital-produktmanager-mwd-international-expansion-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Digital Produktmanager (m/w/d) International Expansion Mietwagen</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14288-junior-produktmanager-mwd-fur-ki-ux-automatisierung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Produktmanager (m/w/d) für KI, UX &amp; Automatisierung</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref277o-teamlead-mwd-customer-service-kredite-in-dortmund\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Teamlead (m/w/d) Customer Service Kredite in Dortmund</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref344l-mitarbeiter-mwd-kundenservice-aurumtours\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Mitarbeiter (m/w/d) Kundenservice AurumTours</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref346v-kundenserviceberater-mwd-kredite-inbound-fur-berufserfahrene\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenserviceberater (m/w/d) Kredite – Inbound für Berufserfahrene </h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref636e-kundenberater-mwd-im-e-commerce-mobel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) im E-Commerce Möbel</h3></a>\n<a href=\"/de/jobs/finanzwesen/14381-teamleiter-mwd-controlling-mit-bi-fokus-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Teamleiter (m/w/d) Controlling mit BI-Fokus, InsurTech</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref81a-junior-produktmanager-mwd-ai-automation-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) AI &amp; Automation Mietwagen</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14331-versicherungsspezialist-mwd-vertrieb-private-krankenversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Versicherungsspezialist (m/w/d) Vertrieb Private Krankenversicherung</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref290a-automation-engineer-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Automation Engineer (m/w/d)</h3></a>\n<a href=\"/de/jobs/inhouse-consulting/ref573z-praktikant-mwd-management-consulting-im-strategy-office\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikant (m/w/d) Management Consulting im Strategy Office</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14342-ausbildung-zum-kaufmann-mwd-fur-versicherungen-und-finanzanlagen-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Ausbildung zum Kaufmann (m/w/d) für Versicherungen und Finanzanlagen 2027</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref559v-junior-full-stack-developer-mwd-individualreisen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Full Stack Developer (m/w/d) Individualreisen</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref143j-kundenberater-mwd-reklamationsmanagement-hotelvergleich\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) Reklamationsmanagement - Hotelvergleich</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref183k-technischer-produkt-manager-mwd-traineeprogramm\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Technischer Produkt Manager (m/w/d) Traineeprogramm</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref164k-junior-produktmanager-mwd-cpo-office\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) CPO Office</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref142u-mitarbeiter-quereinsteiger-mwd-digitale-kundenberatung-hotelvergleich\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Mitarbeiter / Quereinsteiger (m/w/d) digitale Kundenberatung - Hotelvergleich</h3></a>\n<a href=\"/de/jobs/inhouse-consulting/ref101g-praktikant-mwd-management-consulting\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikant (m/w/d) Management Consulting</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref528f-junior-frontend-entwickler-all-genders\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Frontend Entwickler (all genders) </h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref645k-junior-product-manager-mwd-ai-digital-innovation\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Product Manager (m/w/d) AI &amp; Digital Innovation</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref182t-associate-product-owner-mwd-traineeprogramm\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Associate Product Owner (m/w/d) Traineeprogramm</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref310a-junior-produktmanager-mwd-ki-digitale-produktentwicklung-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Produktmanager (m/w/d) KI &amp; Digitale Produktentwicklung Reise</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14321-fullstack-developer-mwd-ki-fokus-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Fullstack Developer (m/w/d) KI-Fokus, InsurTech</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref463o-junior-kundenberater-touristiker-mwd-kreuzfahrten\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Kundenberater / Touristiker (m/w/d) Kreuzfahrten</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref495x-account-manager-mwd-field-sales-hotel-connect\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Account Manager (m/w/d) Field Sales - Hotel Connect </h3></a>\n<a href=\"/de/jobs/finanzwesen/14380-controller-mwd-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Controller (m/w/d), InsurTech</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14329-sales-specialist-mwd-krankenversicherung-pkv\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Sales Specialist (m/w/d) Krankenversicherung (PKV)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref540j-vertriebsprofi-mwd-fur-kredite\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Vertriebsprofi (m/w/d) für Kredite</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref206h-junior-steuer-tax-consultant-mwd-fur-ein-neues-produkt\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Steuer / Tax Consultant (m/w/d) für ein neues Produkt</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref232m-junior-kundenberater-versicherung-oder-finanzen-all-genders\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Kundenberater Versicherung oder Finanzen (all genders)</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref665m-associate-mwd-investment-office\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Associate (m/w/d) Investment Office </h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14387-quereinsteiger-mwd-kundenberatung-schwerpunkt-tierhalterhaftpflichtversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Quereinsteiger (m/w/d) Kundenberatung – Schwerpunkt Tierhalterhaftpflichtversicherung</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14348-sales-specialist-mwd-vertrieb-private-krankenversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Sales Specialist (m/w/d) Vertrieb Private Krankenversicherung</h3></a>\n<a href=\"/de/jobs/business-intelligence/ref590g-junior-financial-data-analytics-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Financial Data &amp; Analytics Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14353-kundenbetreuer-mwd-innendienst-krankenversicherung-quereinstieg-moglich\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenbetreuer (m/w/d) Innendienst Krankenversicherung, Quereinstieg möglich</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref97j-duales-studium-informatik-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Duales Studium Informatik Reise</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14354-ausbildung-zum-kaufmann-mwd-fur-versicherungen-und-finanzanlagen-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Ausbildung zum Kaufmann (m/w/d) für Versicherungen und Finanzanlagen 2027</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref497k-account-manager-mwd-field-sales-hotel-connect\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Account Manager (m/w/d) Field Sales - Hotel Connect </h3></a>\n<a href=\"/de/jobs/marketing-kommunikation/ref664y-praktikum-social-media-neues-produkt\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikum Social Media – neues Produkt</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref190y-junior-digital-produktmanager-mwd-taxtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Digital Produktmanager (m/w/d) TaxTech</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref670y-junior-produktmanager-mwd-internationale-expansion-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) Internationale Expansion Mietwagen</h3></a>\n<a href=\"/de/jobs/interner-it-support-it-operations/ref663f-junior-digital-process-manager-mwd-hr-innovation-tech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Digital Process Manager (m/w/d) - HR Innovation &amp; Tech</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref208t-finanzwirt-diplom-finanzwirt-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Finanzwirt / Diplom-Finanzwirt (m/w/d)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14341-jumpstart-in-deine-ausbildung-zum-kaufmann-mwd-fur-versicherungen-und-finanzanlagen-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Jumpstart in Deine Ausbildung zum Kaufmann (m/w/d) für Versicherungen und Finanzanlagen 2027</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref668m-quereinstieg-als-vertriebstrainee-mwd-kredite\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Quereinstieg als Vertriebstrainee (m/w/d) Kredite</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref393w-kundenberater-mwd-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) Reise </h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref295b-junior-golang-entwickler-mwd-flug\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Golang Entwickler (m/w/d) Flug</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref611g-ausbildung-zum-kaufmann-mwd-fur-dialogmarketing-pauschalreise-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Ausbildung zum Kaufmann (m/w/d) für Dialogmarketing - Pauschalreise, 2027</h3></a></body></html>"
+  },
+  {
+   "url": "https://jobs.check24.de/de/jobs/?page=3",
+   "body": null,
+   "antwort": "<html><body><a href=\"/de/jobs/\" class=\"capitalize\">\nJobs\n</a>\n<a href=\"/de/jobs/\" rel=\"alternate\"\nhreflang=\"de\">\nde\n</a>\n<a href=\"/de/jobs/\" class=\"flex items-center\">\n<span class=\"ch24-find-job-bar__label\">\nJobs finden\n</span>\n</a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14324-senior-devops-entwickler-mwd-ansible-linux-automatisierung-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Senior) DevOps Entwickler (m/w/d) – Ansible, Linux &amp; Automatisierung InsurTech</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref698r-junior-digital-product-manager-mwd-profis\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Digital Product Manager (m/w/d) – Profis</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref602h-junior-business-development-manager-mwd-in-shanghai\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Business Development Manager (m/w/d) in Shanghai</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14370-kundenberater-mwd-krankenversicherung-gkv-quereinstieg-moglich\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) Krankenversicherung (GKV), Quereinstieg möglich</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref630w-junior-full-stack-engineer-mwd-zahlungssysteme\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Full Stack Engineer (m/w/d) Zahlungssysteme</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref578v-market-manager-mwd-hotel-partnerships-hotel-connect\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Market Manager (m/w/d) Hotel Partnerships – Hotel Connect</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref610o-ausbildung-zum-kaufmann-mwd-fur-dialogmarketing-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Ausbildung zum Kaufmann (m/w/d) für Dialogmarketing, 2027</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref228k-junior-technischer-produktmanager-all-genders\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Technischer Produktmanager (all genders)</h3></a>\n<a href=\"/de/jobs/inhouse-consulting/ref105o-junior-ai-consultant-mwd-group-inhouse-consulting\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) AI Consultant (m/w/d) – Group Inhouse Consulting</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref686j-junior-fullstack-software-entwickler-mwd-camper\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Fullstack Software Entwickler (m/w/d) Camper</h3></a>\n<a href=\"/de/jobs/inhouse-consulting/ref110c-management-consulting-mwd-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Management Consulting (m/w/d) Reise</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref589x-senior-golang-engineer-mwd-traveltech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Senior Golang Engineer (m/w/d) – TravelTech</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref572h-junior-partner-manager-account-manager-mwd-ferienwohnungen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Partner Manager / Account Manager (m/w/d) Ferienwohnungen</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref662f-ausbildung-zum-it-fachinformatiker-mwd-anwendungsentwicklung-reise-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Ausbildung zum IT Fachinformatiker (m/w/d) Anwendungsentwicklung Reise, 2027</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref547x-bankkaufmann-als-kreditberater-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Bankkaufmann als Kreditberater (m/w/d)</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref622z-junior-php-fullstack-entwickler-mwd-mietwagen-international\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International</h3></a>\n<a href=\"/de/jobs/marketing-kommunikation/ref713xpfp-praktikant-mwd-social-media-marketing-analytics-media\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikant (m/w/d) Social Media &amp; Marketing Analytics / Media</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref586c-teamleiter-mwd-backoffice-kredite-munchen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Teamleiter (m/w/d) Backoffice Kredite München</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref108t-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref615y-junior-produktmanager-mwd-ai-chatbot-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) AI Chatbot Mietwagen</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref192c-senior-digital-produktmanager-mwd-taxtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Senior) Digital Produktmanager (m/w/d) TaxTech</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14373-junior-produktmanager-mwd-ki-ux-automatisierung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Produktmanager (m/w/d) KI, UX &amp; Automatisierung</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref347d-full-stack-entwickler-mwd-fokus-backend-explorer\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Full-Stack Entwickler (m/w/d) – Fokus Backend Explorer</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref675h-junior-technischer-produktmanager-mwd-internationalisierung-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Technischer Produktmanager (m/w/d) Internationalisierung Mietwagen</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref410y-kundenberater-mwd-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) Reise</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14223-versicherungskaufmann-fachmann-mwd-vertrieb-pkv-krankenversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Versicherungskaufmann / -fachmann (m/w/d) Vertrieb PKV, Krankenversicherung</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14344-produktmanager-mwd-ki-management-prozessoptimierung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Produktmanager (m/w/d) KI-Management &amp; Prozessoptimierung</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14363-bestandskundenberater-mwd-kundenservice-private-krankenversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Bestandskundenberater (m/w/d) Kundenservice Private Krankenversicherung</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14367-junior-insurance-operations-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Insurance Operations Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref673h-junior-produktmanager-mwd-internationale-markterschlieung-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) Internationale Markterschließung Mietwagen</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref577q-mitarbeiter-mwd-schriftliche-kundenbetreuung-energie\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Mitarbeiter (m/w/d) schriftliche Kundenbetreuung / Energie</h3></a>\n<a href=\"/de/jobs/office-management/ref646h-office-manager-mwd-empfang-buromanagement-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Office Manager (m/w/d) Empfang &amp; Büromanagement - Mietwagen</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref79g-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce-hotel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce - Hotel</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref609n-junior-produktmanager-mwd-international-growth-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) International Growth Mietwagen</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref106s-junior-full-stack-entwickler-mwd-ai-digital-innovation-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Full-Stack Entwickler (m/w/d) AI &amp; Digital Innovation Reise</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref667j-junior-software-engineer-mwd-fullstack-mietwagen-international\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Junior Software Engineer (m/w/d) Fullstack Mietwagen International</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref669u-internship-product-management-all-genders\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Internship - Product Management (all genders)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref631f-teamleiter-mwd-kreditvertrieb\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Teamleiter (m/w/d) Kreditvertrieb</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref285x-junior-produktmanager-mwd-ai-reiseplaner-individualreisen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">(Junior) Produktmanager (m/w/d) AI Reiseplaner - Individualreisen</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref69n-produktmanager-mwd-ki-digitale-innovation-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Produktmanager (m/w/d) KI &amp; Digitale Innovation Reise</h3></a>\n<a href=\"/de/jobs/inhouse-consulting/ref581y-praktikum-founders-associate-mwd-neues-produkt\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikum Founder&#x27;s Associate (m/w/d) - neues Produkt</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref546y-sales-agent-mwd-kredite\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Sales Agent (m/w/d) Kredite</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref348s-full-stack-entwickler-mwd-ai-digital-innovation-explorer\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Full-Stack Entwickler (m/w/d) – AI &amp; Digital Innovation Explorer</h3></a>\n<a href=\"/de/jobs/business-intelligence/ref296y-praktikum-entrepreneur-mwd-in-residence-in-shanghai\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikum Entrepreneur (m/w/d) in Residence in Shanghai</h3></a>\n<a href=\"/de/jobs/partnermanagement/ref591r-werkstudent-mwd-technisches-produktmanagement-ai-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Technisches Produktmanagement &amp; AI Mietwagen</h3></a>\n<a href=\"/de/jobs/office-management/ref637w-office-manager-mwd-in-teilzeit\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\"> Office Manager (m/w/d) in Teilzeit </h3></a>\n<a href=\"/de/jobs/kundenberatung-service/14384-kundenberater-mwd-vorsorgeversicherung\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Kundenberater (m/w/d) Vorsorgeversicherung</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref684z-werkstudent-mwd-digitales-produktmanagement-aurumcars\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Digitales Produktmanagement AurumCars</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref345a-werkstudent-mwd-customer-care-aurumcars\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Customer Care AurumCars</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref420v-werkstudent-mwd-produktmanagement-ai-automation-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Produktmanagement AI-Automation Mietwagen</h3></a></body></html>"
+  },
+  {
+   "url": "https://jobs.check24.de/de/jobs/?page=4",
+   "body": null,
+   "antwort": "<html><body><a href=\"/de/jobs/\" class=\"capitalize\">\nJobs\n</a>\n<a href=\"/de/jobs/\" rel=\"alternate\"\nhreflang=\"de\">\nde\n</a>\n<a href=\"/de/jobs/\" class=\"flex items-center\">\n<span class=\"ch24-find-job-bar__label\">\nJobs finden\n</span>\n</a>\n<a href=\"/de/jobs/partnermanagement/ref517g-werkstudent-mwd-supply-chain-management-neues-produkt\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Supply Chain Management - neues Produkt</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref214z-praktikant-werkstudent-mwd-steuerrecht-check24-steuer\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Praktikant / Werkstudent (m/w/d) Steuerrecht – CHECK24 Steuer</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref652tgfw-syndikus-steuerberater-mwd-tax-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Syndikus Steuerberater (m/w/d) / Tax Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref695b-werkstudent-mwd-kundenservice-mobel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Kundenservice Möbel</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref100d-werkstudent-mwd-produktmanagement-uxui-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Produktmanagement UX/UI Mietwagen</h3></a>\n<a href=\"/de/jobs/finanzwesen/ref652t-senior-steuerreferent-mwd-tax-manager-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Senior Steuerreferent (m/w/d) / Tax Manager (m/w/d)</h3></a>\n<a href=\"/de/jobs/human-resources/ref692y-werkstudent-mwd-hr-personalbetreuung-mietwagen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) HR Personalbetreuung Mietwagen</h3></a>\n<a href=\"/de/jobs/office-management/ref637w633-mitarbeiter-mwd-office-management-in-teilzeit\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Mitarbeiter (m/w/d) Office Management in Teilzeit </h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14326-duales-studium-bsc-angewandte-kunstliche-intelligenz-fom-munchen-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Duales Studium (B.Sc.) Angewandte Künstliche Intelligenz - FOM München, 2027</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref324i-werkstudent-mwd-full-stack-development-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Full-Stack Development Reise</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref125e-aushilfe-werkstudent-mwd-kundenservice-kredite-inbound\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Aushilfe / Werkstudent (m/w/d) Kundenservice Kredite (Inbound)</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref212s-werkstudent-mwd-ki-chatbot-produktmanagement-steuersoftware\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) KI &amp; Chatbot Produktmanagement – Steuersoftware</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref625m-werkstudent-mwd-digitales-produktmanagement-web-und-app-hotel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Digitales Produktmanagement Web und App - Hotel </h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref235q-werkstudent-all-genders-im-produktmanagement\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (all genders) im Produktmanagement</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref659a-werkstudent-mwd-digitales-produktmanagement-marketing-hotel\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Digitales Produktmanagement Marketing - Hotel</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref405a-werkstudent-mwd-kundenberatung-hotelvergleich\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Kundenberatung - Hotelvergleich</h3></a>\n<a href=\"/de/jobs/qa-test-engineering/ref649b-werkstudent-mwd-qualitatssicherung-ai-forge\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Qualitätssicherung / AI Forge</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/ref455e-werkstudent-softwareentwicklung-mwd\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent Softwareentwicklung (m/w/d)</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref604b-werkstudent-mwd-digitales-produktmanagement-ki-individualreisen\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Digitales Produktmanagement &amp; KI Individualreisen</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref322z-werkstudent-mwd-produktmanagement-dein-einstieg-in-die-ki-produktentwicklung-reise\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Produktmanagement – Dein Einstieg in die KI-Produktentwicklung Reise</h3></a>\n<a href=\"/de/jobs/app-web-full-stack-inkl-devops/14390-werkstudent-mwd-softwareentwicklung-ki-fokus-greenfield-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Softwareentwicklung – KI Fokus &amp; Greenfield, InsurTech</h3></a>\n<a href=\"/de/jobs/kundenberatung-service/ref651k-werkstudent-mwd-kundenservice-check24-steuer\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Kundenservice – CHECK24 Steuer</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref707j-werkstudent-mwd-produktmanagement-kreuzfahrten\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Produktmanagement Kreuzfahrten</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref210v-werkstudent-mwd-digitales-produktmanagement\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Digitales Produktmanagement</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/ref209i-werkstudent-mwd-testing-qualitatssicherung-check24-steuer\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) Testing &amp; Qualitätssicherung / CHECK24 Steuer</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14263-duales-studium-ba-management-digitalisierung-fom-munchen-2027\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Duales Studium (B.A.) Management &amp; Digitalisierung - FOM München, 2027</h3></a>\n<a href=\"/de/jobs/produkt-projektmanagement/14386-werkstudent-mwd-ai-automation-produktmanagement-analytics-insurtech\" class=\"no-effect ch24-search-single-result\">\n<div class=\"flex items-center justify-between gap-[15px]\">\n<h3 class=\"ch24-headline ch24-headline--headline-3 text-[18px] md:text-[20px]\">Werkstudent (m/w/d) AI &amp; Automation – Produktmanagement &amp; Analytics, InsurTech</h3></a></body></html>"
+  },
+  {
+   "url": "https://jobs.check24.de/de/jobs/?page=5",
+   "body": null,
+   "antwort": "<html><body><a href=\"/de/jobs/\" class=\"capitalize\">\nJobs\n</a>\n<a href=\"/de/jobs/\" rel=\"alternate\"\nhreflang=\"de\">\nde\n</a>\n<a href=\"/de/jobs/\" class=\"flex items-center\">\n<span class=\"ch24-find-job-bar__label\">\nJobs finden\n</span>\n</a></body></html>"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref122j-quereinsteiger-als-kundenserviceberater-mwd-kredite-digital",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref122j-quereinsteiger-als-kundenserviceberater-mwd-kredite-digital",
+   "title": "Quereinsteiger als Kundenserviceberater (m/w/d) Kredite Digital"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref201b-junior-software-entwickler-mwd",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref201b-junior-software-entwickler-mwd",
+   "title": "(Junior) Software Entwickler (m/w/d)"
+  },
+  {
+   "id": "14372",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14372-senior-fullstack-developer-mwd-ki-fokus",
+   "title": "Senior Fullstack Developer (m/w/d) KI-Fokus"
+  },
+  {
+   "id": "14388",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14388-junior-insurance-operations-manager-mwd",
+   "title": "Junior Insurance Operations Manager (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref643o-junior-account-manager-mwd-mobel",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref643o-junior-account-manager-mwd-mobel",
+   "title": "(Junior) Account Manager (m/w/d) Möbel"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref111m-praktikant-mwd-management-consulting-reise",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref111m-praktikant-mwd-management-consulting-reise",
+   "title": "Praktikant (m/w/d) Management Consulting Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref237f-junior-softwareentwickler-mwd-ai-forge",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref237f-junior-softwareentwickler-mwd-ai-forge",
+   "title": "(Junior) Softwareentwickler (m/w/d) AI Forge"
+  },
+  {
+   "id": "14379",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14379-senior-produktmanager-mwd-e-commerce-ki-prozessautomatisierung",
+   "title": "Senior Produktmanager (m/w/d) E-Commerce, KI & Prozessautomatisierung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref552q-junior-qa-engineersoftware-tester-mwd-produktqualitat-testautomatisierung",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref552q-junior-qa-engineersoftware-tester-mwd-produktqualitat-testautomatisierung",
+   "title": "(Junior) QA Engineer/Software-Tester (m/w/d) – Produktqualität & Testautomatisierung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/interner-it-support-it-operations/ref332z-fullstack-softwareentwickler-mwd-hr-automation",
+   "url": "https://jobs.check24.de/de/jobs/interner-it-support-it-operations/ref332z-fullstack-softwareentwickler-mwd-hr-automation",
+   "title": "Fullstack Softwareentwickler (m/w/d) HR-Automation"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/office-management/ref626w-junior-office-manager-mwd",
+   "url": "https://jobs.check24.de/de/jobs/office-management/ref626w-junior-office-manager-mwd",
+   "title": "(Junior) Office Manager (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref714w-junior-produktmanager-mwd-digital-ferienwohnungen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref714w-junior-produktmanager-mwd-digital-ferienwohnungen",
+   "title": "(Junior) Produktmanager (m/w/d) Digital Ferienwohnungen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref713x-praktikant-mwd-media-management-ki-automatisierung-media",
+   "url": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref713x-praktikant-mwd-media-management-ki-automatisierung-media",
+   "title": "Praktikant (m/w/d) Media-Management & KI-Automatisierung / Media"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref95l-trainee-mwd-digitales-produktmanagement-hotel",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref95l-trainee-mwd-digitales-produktmanagement-hotel",
+   "title": "Trainee (m/w/d) digitales Produktmanagement - Hotel"
+  },
+  {
+   "id": "14214",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14214-kundenberater-mwd-kundenbetreuung-service-sachversicherung",
+   "title": "Kundenberater (m/w/d) Kundenbetreuung & Service, Sachversicherung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref619y-junior-go-entwickler-mwd-mietwagen-international",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref619y-junior-go-entwickler-mwd-mietwagen-international",
+   "title": "(Junior) Go Entwickler (m/w/d) Mietwagen International"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref628w-analyst-mwd-cfo-office",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref628w-analyst-mwd-cfo-office",
+   "title": "Analyst (m/w/d) CFO Office"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref158e-junior-softwareentwickler-mwd-cto-taskforce-team",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref158e-junior-softwareentwickler-mwd-cto-taskforce-team",
+   "title": "(Junior) Softwareentwickler (m/w/d) CTO Taskforce Team"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref715c-senior-produktmanager-all-genders",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref715c-senior-produktmanager-all-genders",
+   "title": "(Senior) Produktmanager (all genders)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref115v-full-stack-entwickler-mwd-fokus-frontend-explorer",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref115v-full-stack-entwickler-mwd-fokus-frontend-explorer",
+   "title": "Full-Stack Entwickler (m/w/d) – Fokus Frontend Explorer"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref553u-senior-ticketing-ndc-specialist-mwd-flug-in-leipzig",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref553u-senior-ticketing-ndc-specialist-mwd-flug-in-leipzig",
+   "title": "(Senior) Ticketing & NDC Specialist (m/w/d) Flug in Leipzig"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref709z-senior-devops-engineer-mwd-mobilfunk",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref709z-senior-devops-engineer-mwd-mobilfunk",
+   "title": "(Senior) DevOps Engineer (m/w/d) Mobilfunk"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref666d-junior-software-developer-mwd-go-golang-mietwagen-international",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref666d-junior-software-developer-mwd-go-golang-mietwagen-international",
+   "title": "(Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref207p-steuerfachangestellter-mwd",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref207p-steuerfachangestellter-mwd",
+   "title": "Steuerfachangestellter (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref511z-sachbearbeiter-mwd-kredite-dortmund",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref511z-sachbearbeiter-mwd-kredite-dortmund",
+   "title": "Sachbearbeiter (m/w/d) Kredite Dortmund"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref473nzfi-junior-qualitatsmanager-mwd-servicequalitat-operations",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref473nzfi-junior-qualitatsmanager-mwd-servicequalitat-operations",
+   "title": "(Junior) Qualitätsmanager (m/w/d) Servicequalität & Operations"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref531s-junior-produktmanager-mwd-technical-product-manager-reise",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref531s-junior-produktmanager-mwd-technical-product-manager-reise",
+   "title": "(Junior) Produktmanager (m/w/d) – Technical Product Manager Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref674g-junior-produktmanager-mwd-internationale-customer-journey-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref674g-junior-produktmanager-mwd-internationale-customer-journey-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) Internationale Customer Journey Mietwagen"
+  },
+  {
+   "id": "14215",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14215-versicherungskaufmann-mwd-kundenberatung-sachversicherung",
+   "title": "Versicherungskaufmann (m/w/d) Kundenberatung, Sachversicherung"
+  },
+  {
+   "id": "14336",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14336-junior-tarif-produktmanager-mwd-kfz-versicherung",
+   "title": "Junior Tarif- & Produktmanager (m/w/d) Kfz-Versicherung"
+  },
+  {
+   "id": "14389",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14389-junior-software-engineer-mwd-fullstack",
+   "title": "Junior Software Engineer (m/w/d) Fullstack"
+  },
+  {
+   "id": "14298",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14298-versicherungsspezialist-mwd-fur-pkv",
+   "title": "Versicherungsspezialist (m/w/d) für PKV"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref576g-market-manager-mwd-hotel-partnerships-hotel-connect",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref576g-market-manager-mwd-hotel-partnerships-hotel-connect",
+   "title": "Market Manager (m/w/d) Hotel Partnerships – Hotel Connect"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref445m-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref445m-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce",
+   "title": "(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref336y-junior-kundenberater-mwd-umweltbonus-e-mobilitat",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref336y-junior-kundenberater-mwd-umweltbonus-e-mobilitat",
+   "title": "(Junior) Kundenberater (m/w/d) Umweltbonus / E-Mobilität"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref369w-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref369w-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce",
+   "title": "(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/interner-it-support-it-operations/ref332z-fachinformatiker-mwd-softwareentwicklung-hr-automation",
+   "url": "https://jobs.check24.de/de/jobs/interner-it-support-it-operations/ref332z-fachinformatiker-mwd-softwareentwicklung-hr-automation",
+   "title": "Fachinformatiker (m/w/d) Softwareentwicklung – HR Automation"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref82s-reiseberater-sachbearbeiter-mwd-kundenservice-aurumcars",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref82s-reiseberater-sachbearbeiter-mwd-kundenservice-aurumcars",
+   "title": "Reiseberater / Sachbearbeiter (m/w/d) Kundenservice AurumCars"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref672f-junior-produktmanager-mwd-international-operations-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref672f-junior-produktmanager-mwd-international-operations-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) International Operations Mietwagen"
+  },
+  {
+   "id": "14320",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14320-junior-fullstack-developer-mwd-ki-fokus",
+   "title": "Junior Fullstack Developer (m/w/d) KI-Fokus"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/data-science/ref623u-junior-data-scientist-mwd-generative-ai-mietwagen-international",
+   "url": "https://jobs.check24.de/de/jobs/data-science/ref623u-junior-data-scientist-mwd-generative-ai-mietwagen-international",
+   "title": "(Junior) Data Scientist (m/w/d) – Generative AI Mietwagen International"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref601p-junior-sales-manager-chinese-speaking-mwd-shopping",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref601p-junior-sales-manager-chinese-speaking-mwd-shopping",
+   "title": "(Junior) Sales Manager Chinese Speaking (m/w/d) - Shopping"
+  },
+  {
+   "id": "14333",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14333-senior-fullstack-software-engineer-mwd-greenfield-insurtech",
+   "title": "Senior Fullstack Software Engineer (m/w/d) Greenfield, InsurTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref305i-mitarbeiter-mwd-kundenservice-energie-in-vollzeit",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref305i-mitarbeiter-mwd-kundenservice-energie-in-vollzeit",
+   "title": "Mitarbeiter (m/w/d) Kundenservice Energie - in Vollzeit"
+  },
+  {
+   "id": "14337",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14337-versicherungsspezialist-mwd-vertrieb-krankenversicherung-pkv",
+   "title": "Versicherungsspezialist (m/w/d) Vertrieb Krankenversicherung (PKV)"
+  },
+  {
+   "id": "14366",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14366-teamleiter-mwd-kundenberatung-krankenversicherung",
+   "title": "Teamleiter (m/w/d) Kundenberatung Krankenversicherung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref650h-junior-logistics-operations-manager-mwd",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref650h-junior-logistics-operations-manager-mwd",
+   "title": "(Junior) Logistics Operations Manager (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref699e-junior-product-manager-mwd-neues-produkt",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref699e-junior-product-manager-mwd-neues-produkt",
+   "title": "(Junior) Product Manager (m/w/d) – neues Produkt"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref627f-associate-mwd-cfo-office",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref627f-associate-mwd-cfo-office",
+   "title": "Associate (m/w/d) CFO Office"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref370c-vertriebsmitarbeiter-mwd-digitaler-kreditvertrieb",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref370c-vertriebsmitarbeiter-mwd-digitaler-kreditvertrieb",
+   "title": "Vertriebsmitarbeiter (m/w/d) – Digitaler Kreditvertrieb"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref107g-senior-ai-consultant-mwd-group-inhouse-consulting",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref107g-senior-ai-consultant-mwd-group-inhouse-consulting",
+   "title": "Senior AI Consultant (m/w/d) – Group Inhouse Consulting"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref683j-junior-full-stack-entwickler-mwd-ferienwohnungen",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref683j-junior-full-stack-entwickler-mwd-ferienwohnungen",
+   "title": "(Junior) Full Stack Entwickler (m/w/d) Ferienwohnungen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref671d-junior-digital-produktmanager-mwd-international-expansion-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref671d-junior-digital-produktmanager-mwd-international-expansion-mietwagen",
+   "title": "(Junior) Digital Produktmanager (m/w/d) International Expansion Mietwagen"
+  },
+  {
+   "id": "14288",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14288-junior-produktmanager-mwd-fur-ki-ux-automatisierung",
+   "title": "Junior Produktmanager (m/w/d) für KI, UX & Automatisierung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref277o-teamlead-mwd-customer-service-kredite-in-dortmund",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref277o-teamlead-mwd-customer-service-kredite-in-dortmund",
+   "title": "Teamlead (m/w/d) Customer Service Kredite in Dortmund"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref344l-mitarbeiter-mwd-kundenservice-aurumtours",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref344l-mitarbeiter-mwd-kundenservice-aurumtours",
+   "title": "Mitarbeiter (m/w/d) Kundenservice AurumTours"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref346v-kundenserviceberater-mwd-kredite-inbound-fur-berufserfahrene",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref346v-kundenserviceberater-mwd-kredite-inbound-fur-berufserfahrene",
+   "title": "Kundenserviceberater (m/w/d) Kredite – Inbound für Berufserfahrene"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref636e-kundenberater-mwd-im-e-commerce-mobel",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref636e-kundenberater-mwd-im-e-commerce-mobel",
+   "title": "Kundenberater (m/w/d) im E-Commerce Möbel"
+  },
+  {
+   "id": "14381",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/14381-teamleiter-mwd-controlling-mit-bi-fokus-insurtech",
+   "title": "Teamleiter (m/w/d) Controlling mit BI-Fokus, InsurTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref81a-junior-produktmanager-mwd-ai-automation-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref81a-junior-produktmanager-mwd-ai-automation-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) AI & Automation Mietwagen"
+  },
+  {
+   "id": "14331",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14331-versicherungsspezialist-mwd-vertrieb-private-krankenversicherung",
+   "title": "Versicherungsspezialist (m/w/d) Vertrieb Private Krankenversicherung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref290a-automation-engineer-mwd",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref290a-automation-engineer-mwd",
+   "title": "Automation Engineer (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref573z-praktikant-mwd-management-consulting-im-strategy-office",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref573z-praktikant-mwd-management-consulting-im-strategy-office",
+   "title": "Praktikant (m/w/d) Management Consulting im Strategy Office"
+  },
+  {
+   "id": "14342",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14342-ausbildung-zum-kaufmann-mwd-fur-versicherungen-und-finanzanlagen-2027",
+   "title": "Ausbildung zum Kaufmann (m/w/d) für Versicherungen und Finanzanlagen 2027"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref559v-junior-full-stack-developer-mwd-individualreisen",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref559v-junior-full-stack-developer-mwd-individualreisen",
+   "title": "(Junior) Full Stack Developer (m/w/d) Individualreisen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref143j-kundenberater-mwd-reklamationsmanagement-hotelvergleich",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref143j-kundenberater-mwd-reklamationsmanagement-hotelvergleich",
+   "title": "Kundenberater (m/w/d) Reklamationsmanagement - Hotelvergleich"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref183k-technischer-produkt-manager-mwd-traineeprogramm",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref183k-technischer-produkt-manager-mwd-traineeprogramm",
+   "title": "Technischer Produkt Manager (m/w/d) Traineeprogramm"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref164k-junior-produktmanager-mwd-cpo-office",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref164k-junior-produktmanager-mwd-cpo-office",
+   "title": "(Junior) Produktmanager (m/w/d) CPO Office"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref142u-mitarbeiter-quereinsteiger-mwd-digitale-kundenberatung-hotelvergleich",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref142u-mitarbeiter-quereinsteiger-mwd-digitale-kundenberatung-hotelvergleich",
+   "title": "Mitarbeiter / Quereinsteiger (m/w/d) digitale Kundenberatung - Hotelvergleich"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref101g-praktikant-mwd-management-consulting",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref101g-praktikant-mwd-management-consulting",
+   "title": "Praktikant (m/w/d) Management Consulting"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref528f-junior-frontend-entwickler-all-genders",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref528f-junior-frontend-entwickler-all-genders",
+   "title": "(Junior) Frontend Entwickler (all genders)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref645k-junior-product-manager-mwd-ai-digital-innovation",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref645k-junior-product-manager-mwd-ai-digital-innovation",
+   "title": "(Junior) Product Manager (m/w/d) AI & Digital Innovation"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref182t-associate-product-owner-mwd-traineeprogramm",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref182t-associate-product-owner-mwd-traineeprogramm",
+   "title": "Associate Product Owner (m/w/d) Traineeprogramm"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref310a-junior-produktmanager-mwd-ki-digitale-produktentwicklung-reise",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref310a-junior-produktmanager-mwd-ki-digitale-produktentwicklung-reise",
+   "title": "Junior Produktmanager (m/w/d) KI & Digitale Produktentwicklung Reise"
+  },
+  {
+   "id": "14321",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14321-fullstack-developer-mwd-ki-fokus-insurtech",
+   "title": "Fullstack Developer (m/w/d) KI-Fokus, InsurTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref463o-junior-kundenberater-touristiker-mwd-kreuzfahrten",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref463o-junior-kundenberater-touristiker-mwd-kreuzfahrten",
+   "title": "(Junior) Kundenberater / Touristiker (m/w/d) Kreuzfahrten"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref495x-account-manager-mwd-field-sales-hotel-connect",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref495x-account-manager-mwd-field-sales-hotel-connect",
+   "title": "Account Manager (m/w/d) Field Sales - Hotel Connect"
+  },
+  {
+   "id": "14380",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/14380-controller-mwd-insurtech",
+   "title": "Controller (m/w/d), InsurTech"
+  },
+  {
+   "id": "14329",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14329-sales-specialist-mwd-krankenversicherung-pkv",
+   "title": "Sales Specialist (m/w/d) Krankenversicherung (PKV)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref540j-vertriebsprofi-mwd-fur-kredite",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref540j-vertriebsprofi-mwd-fur-kredite",
+   "title": "Vertriebsprofi (m/w/d) für Kredite"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref206h-junior-steuer-tax-consultant-mwd-fur-ein-neues-produkt",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref206h-junior-steuer-tax-consultant-mwd-fur-ein-neues-produkt",
+   "title": "(Junior) Steuer / Tax Consultant (m/w/d) für ein neues Produkt"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref232m-junior-kundenberater-versicherung-oder-finanzen-all-genders",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref232m-junior-kundenberater-versicherung-oder-finanzen-all-genders",
+   "title": "(Junior) Kundenberater Versicherung oder Finanzen (all genders)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref665m-associate-mwd-investment-office",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref665m-associate-mwd-investment-office",
+   "title": "Associate (m/w/d) Investment Office"
+  },
+  {
+   "id": "14387",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14387-quereinsteiger-mwd-kundenberatung-schwerpunkt-tierhalterhaftpflichtversicherung",
+   "title": "Quereinsteiger (m/w/d) Kundenberatung – Schwerpunkt Tierhalterhaftpflichtversicherung"
+  },
+  {
+   "id": "14348",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14348-sales-specialist-mwd-vertrieb-private-krankenversicherung",
+   "title": "Sales Specialist (m/w/d) Vertrieb Private Krankenversicherung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/business-intelligence/ref590g-junior-financial-data-analytics-manager-mwd",
+   "url": "https://jobs.check24.de/de/jobs/business-intelligence/ref590g-junior-financial-data-analytics-manager-mwd",
+   "title": "(Junior) Financial Data & Analytics Manager (m/w/d)"
+  },
+  {
+   "id": "14353",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14353-kundenbetreuer-mwd-innendienst-krankenversicherung-quereinstieg-moglich",
+   "title": "Kundenbetreuer (m/w/d) Innendienst Krankenversicherung, Quereinstieg möglich"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref97j-duales-studium-informatik-reise",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref97j-duales-studium-informatik-reise",
+   "title": "Duales Studium Informatik Reise"
+  },
+  {
+   "id": "14354",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14354-ausbildung-zum-kaufmann-mwd-fur-versicherungen-und-finanzanlagen-2027",
+   "title": "Ausbildung zum Kaufmann (m/w/d) für Versicherungen und Finanzanlagen 2027"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref497k-account-manager-mwd-field-sales-hotel-connect",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref497k-account-manager-mwd-field-sales-hotel-connect",
+   "title": "Account Manager (m/w/d) Field Sales - Hotel Connect"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref664y-praktikum-social-media-neues-produkt",
+   "url": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref664y-praktikum-social-media-neues-produkt",
+   "title": "Praktikum Social Media – neues Produkt"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref190y-junior-digital-produktmanager-mwd-taxtech",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref190y-junior-digital-produktmanager-mwd-taxtech",
+   "title": "(Junior) Digital Produktmanager (m/w/d) TaxTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref670y-junior-produktmanager-mwd-internationale-expansion-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref670y-junior-produktmanager-mwd-internationale-expansion-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) Internationale Expansion Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/interner-it-support-it-operations/ref663f-junior-digital-process-manager-mwd-hr-innovation-tech",
+   "url": "https://jobs.check24.de/de/jobs/interner-it-support-it-operations/ref663f-junior-digital-process-manager-mwd-hr-innovation-tech",
+   "title": "(Junior) Digital Process Manager (m/w/d) - HR Innovation & Tech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref208t-finanzwirt-diplom-finanzwirt-mwd",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref208t-finanzwirt-diplom-finanzwirt-mwd",
+   "title": "Finanzwirt / Diplom-Finanzwirt (m/w/d)"
+  },
+  {
+   "id": "14341",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14341-jumpstart-in-deine-ausbildung-zum-kaufmann-mwd-fur-versicherungen-und-finanzanlagen-2027",
+   "title": "Jumpstart in Deine Ausbildung zum Kaufmann (m/w/d) für Versicherungen und Finanzanlagen 2027"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref668m-quereinstieg-als-vertriebstrainee-mwd-kredite",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref668m-quereinstieg-als-vertriebstrainee-mwd-kredite",
+   "title": "Quereinstieg als Vertriebstrainee (m/w/d) Kredite"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref393w-kundenberater-mwd-reise",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref393w-kundenberater-mwd-reise",
+   "title": "Kundenberater (m/w/d) Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref295b-junior-golang-entwickler-mwd-flug",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref295b-junior-golang-entwickler-mwd-flug",
+   "title": "(Junior) Golang Entwickler (m/w/d) Flug"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref611g-ausbildung-zum-kaufmann-mwd-fur-dialogmarketing-pauschalreise-2027",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref611g-ausbildung-zum-kaufmann-mwd-fur-dialogmarketing-pauschalreise-2027",
+   "title": "Ausbildung zum Kaufmann (m/w/d) für Dialogmarketing - Pauschalreise, 2027"
+  },
+  {
+   "id": "14324",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14324-senior-devops-entwickler-mwd-ansible-linux-automatisierung-insurtech",
+   "title": "(Senior) DevOps Entwickler (m/w/d) – Ansible, Linux & Automatisierung InsurTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref698r-junior-digital-product-manager-mwd-profis",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref698r-junior-digital-product-manager-mwd-profis",
+   "title": "Junior Digital Product Manager (m/w/d) – Profis"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref602h-junior-business-development-manager-mwd-in-shanghai",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref602h-junior-business-development-manager-mwd-in-shanghai",
+   "title": "Junior Business Development Manager (m/w/d) in Shanghai"
+  },
+  {
+   "id": "14370",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14370-kundenberater-mwd-krankenversicherung-gkv-quereinstieg-moglich",
+   "title": "Kundenberater (m/w/d) Krankenversicherung (GKV), Quereinstieg möglich"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref630w-junior-full-stack-engineer-mwd-zahlungssysteme",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref630w-junior-full-stack-engineer-mwd-zahlungssysteme",
+   "title": "(Junior) Full Stack Engineer (m/w/d) Zahlungssysteme"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref578v-market-manager-mwd-hotel-partnerships-hotel-connect",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref578v-market-manager-mwd-hotel-partnerships-hotel-connect",
+   "title": "Market Manager (m/w/d) Hotel Partnerships – Hotel Connect"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref610o-ausbildung-zum-kaufmann-mwd-fur-dialogmarketing-2027",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref610o-ausbildung-zum-kaufmann-mwd-fur-dialogmarketing-2027",
+   "title": "Ausbildung zum Kaufmann (m/w/d) für Dialogmarketing, 2027"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref228k-junior-technischer-produktmanager-all-genders",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref228k-junior-technischer-produktmanager-all-genders",
+   "title": "(Junior) Technischer Produktmanager (all genders)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref105o-junior-ai-consultant-mwd-group-inhouse-consulting",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref105o-junior-ai-consultant-mwd-group-inhouse-consulting",
+   "title": "(Junior) AI Consultant (m/w/d) – Group Inhouse Consulting"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref686j-junior-fullstack-software-entwickler-mwd-camper",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref686j-junior-fullstack-software-entwickler-mwd-camper",
+   "title": "(Junior) Fullstack Software Entwickler (m/w/d) Camper"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref110c-management-consulting-mwd-reise",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref110c-management-consulting-mwd-reise",
+   "title": "Management Consulting (m/w/d) Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref589x-senior-golang-engineer-mwd-traveltech",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref589x-senior-golang-engineer-mwd-traveltech",
+   "title": "Senior Golang Engineer (m/w/d) – TravelTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref572h-junior-partner-manager-account-manager-mwd-ferienwohnungen",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref572h-junior-partner-manager-account-manager-mwd-ferienwohnungen",
+   "title": "(Junior) Partner Manager / Account Manager (m/w/d) Ferienwohnungen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref662f-ausbildung-zum-it-fachinformatiker-mwd-anwendungsentwicklung-reise-2027",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref662f-ausbildung-zum-it-fachinformatiker-mwd-anwendungsentwicklung-reise-2027",
+   "title": "Ausbildung zum IT Fachinformatiker (m/w/d) Anwendungsentwicklung Reise, 2027"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref547x-bankkaufmann-als-kreditberater-mwd",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref547x-bankkaufmann-als-kreditberater-mwd",
+   "title": "Bankkaufmann als Kreditberater (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref622z-junior-php-fullstack-entwickler-mwd-mietwagen-international",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref622z-junior-php-fullstack-entwickler-mwd-mietwagen-international",
+   "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref713xpfp-praktikant-mwd-social-media-marketing-analytics-media",
+   "url": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref713xpfp-praktikant-mwd-social-media-marketing-analytics-media",
+   "title": "Praktikant (m/w/d) Social Media & Marketing Analytics / Media"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref586c-teamleiter-mwd-backoffice-kredite-munchen",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref586c-teamleiter-mwd-backoffice-kredite-munchen",
+   "title": "Teamleiter (m/w/d) Backoffice Kredite München"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref108t-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref108t-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce",
+   "title": "(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref615y-junior-produktmanager-mwd-ai-chatbot-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref615y-junior-produktmanager-mwd-ai-chatbot-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) AI Chatbot Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref192c-senior-digital-produktmanager-mwd-taxtech",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref192c-senior-digital-produktmanager-mwd-taxtech",
+   "title": "(Senior) Digital Produktmanager (m/w/d) TaxTech"
+  },
+  {
+   "id": "14373",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14373-junior-produktmanager-mwd-ki-ux-automatisierung",
+   "title": "Junior Produktmanager (m/w/d) KI, UX & Automatisierung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref347d-full-stack-entwickler-mwd-fokus-backend-explorer",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref347d-full-stack-entwickler-mwd-fokus-backend-explorer",
+   "title": "Full-Stack Entwickler (m/w/d) – Fokus Backend Explorer"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref675h-junior-technischer-produktmanager-mwd-internationalisierung-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref675h-junior-technischer-produktmanager-mwd-internationalisierung-mietwagen",
+   "title": "(Junior) Technischer Produktmanager (m/w/d) Internationalisierung Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref410y-kundenberater-mwd-reise",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref410y-kundenberater-mwd-reise",
+   "title": "Kundenberater (m/w/d) Reise"
+  },
+  {
+   "id": "14223",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14223-versicherungskaufmann-fachmann-mwd-vertrieb-pkv-krankenversicherung",
+   "title": "Versicherungskaufmann / -fachmann (m/w/d) Vertrieb PKV, Krankenversicherung"
+  },
+  {
+   "id": "14344",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14344-produktmanager-mwd-ki-management-prozessoptimierung",
+   "title": "Produktmanager (m/w/d) KI-Management & Prozessoptimierung"
+  },
+  {
+   "id": "14363",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14363-bestandskundenberater-mwd-kundenservice-private-krankenversicherung",
+   "title": "Bestandskundenberater (m/w/d) Kundenservice Private Krankenversicherung"
+  },
+  {
+   "id": "14367",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14367-junior-insurance-operations-manager-mwd",
+   "title": "Junior Insurance Operations Manager (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref673h-junior-produktmanager-mwd-internationale-markterschlieung-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref673h-junior-produktmanager-mwd-internationale-markterschlieung-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) Internationale Markterschließung Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref577q-mitarbeiter-mwd-schriftliche-kundenbetreuung-energie",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref577q-mitarbeiter-mwd-schriftliche-kundenbetreuung-energie",
+   "title": "Mitarbeiter (m/w/d) schriftliche Kundenbetreuung / Energie"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/office-management/ref646h-office-manager-mwd-empfang-buromanagement-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/office-management/ref646h-office-manager-mwd-empfang-buromanagement-mietwagen",
+   "title": "Office Manager (m/w/d) Empfang & Büromanagement - Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref79g-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce-hotel",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref79g-junior-softwareentwickler-mwd-in-der-reise-cto-taskforce-hotel",
+   "title": "(Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce - Hotel"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref609n-junior-produktmanager-mwd-international-growth-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref609n-junior-produktmanager-mwd-international-growth-mietwagen",
+   "title": "(Junior) Produktmanager (m/w/d) International Growth Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref106s-junior-full-stack-entwickler-mwd-ai-digital-innovation-reise",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref106s-junior-full-stack-entwickler-mwd-ai-digital-innovation-reise",
+   "title": "(Junior) Full-Stack Entwickler (m/w/d) AI & Digital Innovation Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref667j-junior-software-engineer-mwd-fullstack-mietwagen-international",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref667j-junior-software-engineer-mwd-fullstack-mietwagen-international",
+   "title": "Junior Software Engineer (m/w/d) Fullstack Mietwagen International"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref669u-internship-product-management-all-genders",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref669u-internship-product-management-all-genders",
+   "title": "Internship - Product Management (all genders)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref631f-teamleiter-mwd-kreditvertrieb",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref631f-teamleiter-mwd-kreditvertrieb",
+   "title": "Teamleiter (m/w/d) Kreditvertrieb"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref285x-junior-produktmanager-mwd-ai-reiseplaner-individualreisen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref285x-junior-produktmanager-mwd-ai-reiseplaner-individualreisen",
+   "title": "(Junior) Produktmanager (m/w/d) AI Reiseplaner - Individualreisen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref69n-produktmanager-mwd-ki-digitale-innovation-reise",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref69n-produktmanager-mwd-ki-digitale-innovation-reise",
+   "title": "Produktmanager (m/w/d) KI & Digitale Innovation Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref581y-praktikum-founders-associate-mwd-neues-produkt",
+   "url": "https://jobs.check24.de/de/jobs/inhouse-consulting/ref581y-praktikum-founders-associate-mwd-neues-produkt",
+   "title": "Praktikum Founder's Associate (m/w/d) - neues Produkt"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref546y-sales-agent-mwd-kredite",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref546y-sales-agent-mwd-kredite",
+   "title": "Sales Agent (m/w/d) Kredite"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref348s-full-stack-entwickler-mwd-ai-digital-innovation-explorer",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref348s-full-stack-entwickler-mwd-ai-digital-innovation-explorer",
+   "title": "Full-Stack Entwickler (m/w/d) – AI & Digital Innovation Explorer"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/business-intelligence/ref296y-praktikum-entrepreneur-mwd-in-residence-in-shanghai",
+   "url": "https://jobs.check24.de/de/jobs/business-intelligence/ref296y-praktikum-entrepreneur-mwd-in-residence-in-shanghai",
+   "title": "Praktikum Entrepreneur (m/w/d) in Residence in Shanghai"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref591r-werkstudent-mwd-technisches-produktmanagement-ai-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref591r-werkstudent-mwd-technisches-produktmanagement-ai-mietwagen",
+   "title": "Werkstudent (m/w/d) Technisches Produktmanagement & AI Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/office-management/ref637w-office-manager-mwd-in-teilzeit",
+   "url": "https://jobs.check24.de/de/jobs/office-management/ref637w-office-manager-mwd-in-teilzeit",
+   "title": "Office Manager (m/w/d) in Teilzeit"
+  },
+  {
+   "id": "14384",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/14384-kundenberater-mwd-vorsorgeversicherung",
+   "title": "Kundenberater (m/w/d) Vorsorgeversicherung"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref684z-werkstudent-mwd-digitales-produktmanagement-aurumcars",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref684z-werkstudent-mwd-digitales-produktmanagement-aurumcars",
+   "title": "Werkstudent (m/w/d) Digitales Produktmanagement AurumCars"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref345a-werkstudent-mwd-customer-care-aurumcars",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref345a-werkstudent-mwd-customer-care-aurumcars",
+   "title": "Werkstudent (m/w/d) Customer Care AurumCars"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref420v-werkstudent-mwd-produktmanagement-ai-automation-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref420v-werkstudent-mwd-produktmanagement-ai-automation-mietwagen",
+   "title": "Werkstudent (m/w/d) Produktmanagement AI-Automation Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/partnermanagement/ref517g-werkstudent-mwd-supply-chain-management-neues-produkt",
+   "url": "https://jobs.check24.de/de/jobs/partnermanagement/ref517g-werkstudent-mwd-supply-chain-management-neues-produkt",
+   "title": "Werkstudent (m/w/d) Supply Chain Management - neues Produkt"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref214z-praktikant-werkstudent-mwd-steuerrecht-check24-steuer",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref214z-praktikant-werkstudent-mwd-steuerrecht-check24-steuer",
+   "title": "Praktikant / Werkstudent (m/w/d) Steuerrecht – CHECK24 Steuer"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref652tgfw-syndikus-steuerberater-mwd-tax-manager-mwd",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref652tgfw-syndikus-steuerberater-mwd-tax-manager-mwd",
+   "title": "Syndikus Steuerberater (m/w/d) / Tax Manager (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref695b-werkstudent-mwd-kundenservice-mobel",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref695b-werkstudent-mwd-kundenservice-mobel",
+   "title": "Werkstudent (m/w/d) Kundenservice Möbel"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref100d-werkstudent-mwd-produktmanagement-uxui-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref100d-werkstudent-mwd-produktmanagement-uxui-mietwagen",
+   "title": "Werkstudent (m/w/d) Produktmanagement UX/UI Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/finanzwesen/ref652t-senior-steuerreferent-mwd-tax-manager-mwd",
+   "url": "https://jobs.check24.de/de/jobs/finanzwesen/ref652t-senior-steuerreferent-mwd-tax-manager-mwd",
+   "title": "Senior Steuerreferent (m/w/d) / Tax Manager (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/human-resources/ref692y-werkstudent-mwd-hr-personalbetreuung-mietwagen",
+   "url": "https://jobs.check24.de/de/jobs/human-resources/ref692y-werkstudent-mwd-hr-personalbetreuung-mietwagen",
+   "title": "Werkstudent (m/w/d) HR Personalbetreuung Mietwagen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/office-management/ref637w633-mitarbeiter-mwd-office-management-in-teilzeit",
+   "url": "https://jobs.check24.de/de/jobs/office-management/ref637w633-mitarbeiter-mwd-office-management-in-teilzeit",
+   "title": "Mitarbeiter (m/w/d) Office Management in Teilzeit"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref324i-werkstudent-mwd-full-stack-development-reise",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref324i-werkstudent-mwd-full-stack-development-reise",
+   "title": "Werkstudent (m/w/d) Full-Stack Development Reise"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref125e-aushilfe-werkstudent-mwd-kundenservice-kredite-inbound",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref125e-aushilfe-werkstudent-mwd-kundenservice-kredite-inbound",
+   "title": "Aushilfe / Werkstudent (m/w/d) Kundenservice Kredite (Inbound)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref212s-werkstudent-mwd-ki-chatbot-produktmanagement-steuersoftware",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref212s-werkstudent-mwd-ki-chatbot-produktmanagement-steuersoftware",
+   "title": "Werkstudent (m/w/d) KI & Chatbot Produktmanagement – Steuersoftware"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref625m-werkstudent-mwd-digitales-produktmanagement-web-und-app-hotel",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref625m-werkstudent-mwd-digitales-produktmanagement-web-und-app-hotel",
+   "title": "Werkstudent (m/w/d) Digitales Produktmanagement Web und App - Hotel"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref235q-werkstudent-all-genders-im-produktmanagement",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref235q-werkstudent-all-genders-im-produktmanagement",
+   "title": "Werkstudent (all genders) im Produktmanagement"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref659a-werkstudent-mwd-digitales-produktmanagement-marketing-hotel",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref659a-werkstudent-mwd-digitales-produktmanagement-marketing-hotel",
+   "title": "Werkstudent (m/w/d) Digitales Produktmanagement Marketing - Hotel"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref405a-werkstudent-mwd-kundenberatung-hotelvergleich",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref405a-werkstudent-mwd-kundenberatung-hotelvergleich",
+   "title": "Werkstudent (m/w/d) Kundenberatung - Hotelvergleich"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/qa-test-engineering/ref649b-werkstudent-mwd-qualitatssicherung-ai-forge",
+   "url": "https://jobs.check24.de/de/jobs/qa-test-engineering/ref649b-werkstudent-mwd-qualitatssicherung-ai-forge",
+   "title": "Werkstudent (m/w/d) Qualitätssicherung / AI Forge"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref455e-werkstudent-softwareentwicklung-mwd",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/ref455e-werkstudent-softwareentwicklung-mwd",
+   "title": "Werkstudent Softwareentwicklung (m/w/d)"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref604b-werkstudent-mwd-digitales-produktmanagement-ki-individualreisen",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref604b-werkstudent-mwd-digitales-produktmanagement-ki-individualreisen",
+   "title": "Werkstudent (m/w/d) Digitales Produktmanagement & KI Individualreisen"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref322z-werkstudent-mwd-produktmanagement-dein-einstieg-in-die-ki-produktentwicklung-reise",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref322z-werkstudent-mwd-produktmanagement-dein-einstieg-in-die-ki-produktentwicklung-reise",
+   "title": "Werkstudent (m/w/d) Produktmanagement – Dein Einstieg in die KI-Produktentwicklung Reise"
+  },
+  {
+   "id": "14390",
+   "url": "https://jobs.check24.de/de/jobs/app-web-full-stack-inkl-devops/14390-werkstudent-mwd-softwareentwicklung-ki-fokus-greenfield-insurtech",
+   "title": "Werkstudent (m/w/d) Softwareentwicklung – KI Fokus & Greenfield, InsurTech"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref651k-werkstudent-mwd-kundenservice-check24-steuer",
+   "url": "https://jobs.check24.de/de/jobs/kundenberatung-service/ref651k-werkstudent-mwd-kundenservice-check24-steuer",
+   "title": "Werkstudent (m/w/d) Kundenservice – CHECK24 Steuer"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref707j-werkstudent-mwd-produktmanagement-kreuzfahrten",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref707j-werkstudent-mwd-produktmanagement-kreuzfahrten",
+   "title": "Werkstudent (m/w/d) Produktmanagement Kreuzfahrten"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref210v-werkstudent-mwd-digitales-produktmanagement",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref210v-werkstudent-mwd-digitales-produktmanagement",
+   "title": "Werkstudent (m/w/d) Digitales Produktmanagement"
+  },
+  {
+   "id": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref209i-werkstudent-mwd-testing-qualitatssicherung-check24-steuer",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/ref209i-werkstudent-mwd-testing-qualitatssicherung-check24-steuer",
+   "title": "Werkstudent (m/w/d) Testing & Qualitätssicherung / CHECK24 Steuer"
+  },
+  {
+   "id": "14386",
+   "url": "https://jobs.check24.de/de/jobs/produkt-projektmanagement/14386-werkstudent-mwd-ai-automation-produktmanagement-analytics-insurtech",
+   "title": "Werkstudent (m/w/d) AI & Automation – Produktmanagement & Analytics, InsurTech"
+  }
+ ]
+}

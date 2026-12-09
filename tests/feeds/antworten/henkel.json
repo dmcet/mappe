@@ -1,0 +1,152 @@
+{
+ "typ": "henkel",
+ "firma": "Henkel (Henkel dx)",
+ "feed": {
+  "company": "Henkel (Henkel dx)",
+  "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson",
+  "type": "henkel"
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson?startIndex=0&loadCount=20",
+   "body": null,
+   "antwort": "{\"resultsTotal\": 105, \"resultsRemaining\": 85, \"results\": [{\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2281744-2281744\", \"location\": \"Germany, Düsseldorf, CEO Office\", \"id\": \"2281744\", \"title\": \"Junior / Manager Executive Assistance CEO (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2281688-2281688\", \"location\": \"Germany, Düsseldorf, Law & Chief Compliance Office\", \"id\": \"2281688\", \"title\": \"Corporate Senior Legal Counsel (d/f/m) - limited\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2281590-2281590\", \"location\": \"Germany, Heidelberg, Adhesive Technologies\", \"id\": \"2281590\", \"title\": \"Chemikant/Maschinenbediener (d/m/w) - Heidelberg\"}]}"
+  },
+  {
+   "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson?startIndex=20&loadCount=20",
+   "body": null,
+   "antwort": "{\"resultsTotal\": 105, \"resultsRemaining\": 65, \"results\": [{\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2275320-2275320\", \"location\": \"Germany, Düsseldorf, Adhesive Technologies\", \"id\": \"2275320\", \"title\": \"Customer Service Experience Specialist (d/m/w) - befristet\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2275194-2275194\", \"location\": \"Germany, Heidelberg, Human Resources\", \"id\": \"2275194\", \"title\": \"Ausbildung - Kaufmann für Groß- und Außenhandelsmanagement 2027 (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2275180-2275180\", \"location\": \"Germany, Düsseldorf, Henkel Consumer Brands\", \"id\": \"2275180\", \"title\": \"Internship Advocacy Management\"}]}"
+  },
+  {
+   "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson?startIndex=40&loadCount=20",
+   "body": null,
+   "antwort": "{\"resultsTotal\": 105, \"resultsRemaining\": 45, \"results\": [{\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2259786-2259786\", \"location\": \"Germany, Düsseldorf, Henkel Consumer Brands\", \"id\": \"2259786\", \"title\": \"Internship Innovation & Communication Fabric Care EU\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2259506-2259506\", \"location\": \"Germany, Düsseldorf, Controlling and Development\", \"id\": \"2259506\", \"title\": \"Manager Financial Planning & Analysis (d/f/m)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2258976-2258976\", \"location\": \"Germany, Düsseldorf, Henkel Consumer Brands\", \"id\": \"2258976\", \"title\": \"Site quality leader (d/m/w)\"}]}"
+  },
+  {
+   "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson?startIndex=60&loadCount=20",
+   "body": null,
+   "antwort": "{\"resultsTotal\": 105, \"resultsRemaining\": 25, \"results\": [{\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2237676-2237676\", \"location\": \"Germany, Düsseldorf, Human Resources\", \"id\": \"2237676\", \"title\": \"Ausbildung - Fachlagerist 2027 (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2237672-2237672\", \"location\": \"Germany, Düsseldorf, Human Resources\", \"id\": \"2237672\", \"title\": \"Ausbildung - Maschinen- und Anlagenführer 2027 (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2237666-2237666\", \"location\": \"Germany, Hannover, Human Resources\", \"id\": \"2237666\", \"title\": \"Ausbildung - Maschinen- und Anlagenführer 2027 (d/m/w)\"}]}"
+  },
+  {
+   "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson?startIndex=80&loadCount=20",
+   "body": null,
+   "antwort": "{\"resultsTotal\": 105, \"resultsRemaining\": 5, \"results\": [{\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2231894-2231894\", \"location\": \"Germany, Düsseldorf, Human Resources\", \"id\": \"2231894\", \"title\": \"Duales Studium - Bachelor of Science Chemistry and Biotechnology 2027 (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2231892-2231892\", \"location\": \"Germany, Heidelberg, Human Resources\", \"id\": \"2231892\", \"title\": \"Ausbildung - Produktionsfachkraft Chemie 2027 (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2231898-2231898\", \"location\": \"Germany, Düsseldorf, Human Resources\", \"id\": \"2231898\", \"title\": \"Ausbildung - Elektroniker für Automatisierungstechnik 2027 (d/m/w)\"}]}"
+  },
+  {
+   "url": "https://www.henkel.de/ajax/collection/de/2165240-2165240/queryresults/asJson?startIndex=100&loadCount=20",
+   "body": null,
+   "antwort": "{\"resultsTotal\": 105, \"resultsRemaining\": 0, \"results\": [{\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2158290-2158290\", \"location\": \"Germany, Düsseldorf, DX\", \"id\": \"2158290\", \"title\": \"Global Cybersecurity Awareness Trainer (d/m/w)\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2131380-2131380\", \"location\": \"Germany, Düsseldorf, Henkel Consumer Brands\", \"id\": \"2131380\", \"title\": \"Praktikum Nationales Marketing Henkel Consumer Brands\"}, {\"link\": \"/karriere/finde-deinen-job-und-bewirb-dich/2130810-2130810\", \"location\": \"Germany, Düsseldorf, Infrastructure Services\", \"id\": \"2130810\", \"title\": \"Senior Manager Occupational Health Governance (d/m/w)\"}]}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "2281744",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2281744-2281744",
+   "title": "Junior / Manager Executive Assistance CEO (d/m/w)",
+   "location": "Germany, Düsseldorf, CEO Office"
+  },
+  {
+   "id": "2281688",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2281688-2281688",
+   "title": "Corporate Senior Legal Counsel (d/f/m) - limited",
+   "location": "Germany, Düsseldorf, Law & Chief Compliance Office"
+  },
+  {
+   "id": "2281590",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2281590-2281590",
+   "title": "Chemikant/Maschinenbediener (d/m/w) - Heidelberg",
+   "location": "Germany, Heidelberg, Adhesive Technologies"
+  },
+  {
+   "id": "2275320",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2275320-2275320",
+   "title": "Customer Service Experience Specialist (d/m/w) - befristet",
+   "location": "Germany, Düsseldorf, Adhesive Technologies"
+  },
+  {
+   "id": "2275194",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2275194-2275194",
+   "title": "Ausbildung - Kaufmann für Groß- und Außenhandelsmanagement 2027 (d/m/w)",
+   "location": "Germany, Heidelberg, Human Resources"
+  },
+  {
+   "id": "2275180",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2275180-2275180",
+   "title": "Internship Advocacy Management",
+   "location": "Germany, Düsseldorf, Henkel Consumer Brands"
+  },
+  {
+   "id": "2259786",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2259786-2259786",
+   "title": "Internship Innovation & Communication Fabric Care EU",
+   "location": "Germany, Düsseldorf, Henkel Consumer Brands"
+  },
+  {
+   "id": "2259506",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2259506-2259506",
+   "title": "Manager Financial Planning & Analysis (d/f/m)",
+   "location": "Germany, Düsseldorf, Controlling and Development"
+  },
+  {
+   "id": "2258976",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2258976-2258976",
+   "title": "Site quality leader (d/m/w)",
+   "location": "Germany, Düsseldorf, Henkel Consumer Brands"
+  },
+  {
+   "id": "2237676",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2237676-2237676",
+   "title": "Ausbildung - Fachlagerist 2027 (d/m/w)",
+   "location": "Germany, Düsseldorf, Human Resources"
+  },
+  {
+   "id": "2237672",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2237672-2237672",
+   "title": "Ausbildung - Maschinen- und Anlagenführer 2027 (d/m/w)",
+   "location": "Germany, Düsseldorf, Human Resources"
+  },
+  {
+   "id": "2237666",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2237666-2237666",
+   "title": "Ausbildung - Maschinen- und Anlagenführer 2027 (d/m/w)",
+   "location": "Germany, Hannover, Human Resources"
+  },
+  {
+   "id": "2231894",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2231894-2231894",
+   "title": "Duales Studium - Bachelor of Science Chemistry and Biotechnology 2027 (d/m/w)",
+   "location": "Germany, Düsseldorf, Human Resources"
+  },
+  {
+   "id": "2231892",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2231892-2231892",
+   "title": "Ausbildung - Produktionsfachkraft Chemie 2027 (d/m/w)",
+   "location": "Germany, Heidelberg, Human Resources"
+  },
+  {
+   "id": "2231898",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2231898-2231898",
+   "title": "Ausbildung - Elektroniker für Automatisierungstechnik 2027 (d/m/w)",
+   "location": "Germany, Düsseldorf, Human Resources"
+  },
+  {
+   "id": "2158290",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2158290-2158290",
+   "title": "Global Cybersecurity Awareness Trainer (d/m/w)",
+   "location": "Germany, Düsseldorf, DX"
+  },
+  {
+   "id": "2131380",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2131380-2131380",
+   "title": "Praktikum Nationales Marketing Henkel Consumer Brands",
+   "location": "Germany, Düsseldorf, Henkel Consumer Brands"
+  },
+  {
+   "id": "2130810",
+   "url": "https://www.henkel.de/karriere/finde-deinen-job-und-bewirb-dich/2130810-2130810",
+   "title": "Senior Manager Occupational Health Governance (d/m/w)",
+   "location": "Germany, Düsseldorf, Infrastructure Services"
+  }
+ ]
+}

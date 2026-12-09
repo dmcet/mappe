@@ -20,6 +20,7 @@ from mappe.llm.demo import (
 from mappe.search import service
 from mappe.search.sources import SOURCES
 from mappe.search.sources.base import SAMPLES_DIR, clear_cache
+from mappe.search.sources.portals import PORTALS
 
 make_extracted = sample_cv
 
@@ -204,9 +205,10 @@ def job_apis(monkeypatch):
     class Apis:
         fail: set[str] = set()
         requests: list[httpx.Request] = []
+        portals: list[str] = []  # portal sources asked (they don't use httpx)
 
     apis = Apis()
-    apis.fail, apis.requests = set(), []
+    apis.fail, apis.requests, apis.portals = set(), [], []
 
     def handler(request: httpx.Request) -> httpx.Response:
         apis.requests.append(request)
@@ -221,15 +223,23 @@ def job_apis(monkeypatch):
         return httpx.Response(200, json=payload)
 
     apis.handler = handler
+
+    def portal_fetch(source):
+        # The portals are read by generated urllib code in a thread: serve the sample instead.
+        async def fetch(client, query, opts):
+            apis.portals.append(source.key)
+            if source.key in apis.fail:
+                raise RuntimeError("HTTP Error 503: Service Unavailable")
+            return [source.sample()]
+
+        return fetch
+
     for key, source in SOURCES.items():
         parse = source.parse
-        monkeypatch.setitem(
-            SOURCES,
-            key,
-            dataclasses.replace(
-                source, parse=lambda p, parse=parse: service._as_of_today(parse(p))
-            ),
-        )
+        changes = {"parse": lambda p, parse=parse: service._as_of_today(parse(p))}
+        if source in PORTALS:
+            changes["fetch"] = portal_fetch(source)
+        monkeypatch.setitem(SOURCES, key, dataclasses.replace(source, **changes))
     monkeypatch.setattr(
         "mappe.search.service.make_client",
         lambda timeout: httpx.AsyncClient(transport=httpx.MockTransport(lambda r: apis.handler(r))),

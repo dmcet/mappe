@@ -1,0 +1,41 @@
+{
+ "typ": "smartrecruiters",
+ "firma": "Haufe Group / Lexware",
+ "feed": {
+  "company": "Haufe Group / Lexware",
+  "url": "https://jobs.smartrecruiters.com/HaufeGroup"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://api.smartrecruiters.com/v1/companies/HaufeGroup/postings?limit=100&offset=0&country=de",
+   "body": null,
+   "antwort": "{\"offset\": 0, \"limit\": 100, \"totalFound\": 31, \"content\": [{\"id\": \"744000164061409\", \"name\": \"Editorial Manager:in Personalmanagement (d/m/w) (80-100%)\", \"uuid\": \"96a1b940-8027-4dfb-a43c-bedd7a898567\", \"jobAdId\": \"900213db-6c82-4d37-a0b4-fef77e30297a\", \"defaultJobAd\": true, \"refNumber\": \"REF561C\", \"company\": {\"identifier\": \"HaufeGroup\", \"name\": \"Haufe Group\"}, \"releasedDate\": \"2026-11-27T15:25:46.858Z\", \"location\": {\"city\": \"Freiburg im Breisgau\", \"region\": \"Baden-Württemberg\", \"country\": \"de\", \"postalCode\": \"79111\", \"remote\": false, \"hybrid\": true, \"fullLocation\": \"Freiburg im Breisgau, Baden-Württemberg, Germany\"}, \"industry\": {\"id\": \"it_and_services\", \"label\": \"Information Technology And Services\"}, \"department\": {}, \"function\": {\"id\": \"other\", \"label\": \"Other\"}, \"typeOfEmployment\": {\"id\": \"permanent\", \"label\": \"Full-time\"}, \"experienceLevel\": {\"id\": \"associate\", \"label\": \"Associate\"}, \"customField\": [{\"fieldId\": \"6862310c498d5774f8c796c5\", \"fieldLabel\": \"Eingruppierung: Level\", \"valueId\": \"8a7457a0-aced-4bd6-a044-6e606135c25c\", \"valueLabel\": \"Professional\"}, {\"fieldId\": \"68623ada13db923712c5ab25\", \"fieldLabel\": \"Beschäftigungsart / type of employment\", \"valueId\": \"3d7fdd20-8e69-44e2-b951-390bda563eda\", \"valueLabel\": \"Vollzeit / full time\"}, {\"fieldId\": \"6846e1c4d695e225d104cff8\", \"fieldLabel\": \"Brands\", \"valueId\": \"e6f049a3-abf0-4eda-b0cf-97ee5c1b5c48\", \"valueLabel\": \"Haufe\"}], \"visibility\": \"PUBLIC\", \"ref\": \"https://api.smartrecruiters.com/v1/companies/HaufeGroup/postings/744000164061409\", \"language\": {\"code\": \"de\", \"label\": \"German\", \"labelNative\": \"Deutsch\"}}, {\"id\": \"744000163985560\", \"name\": \"Werkstudent:in Sales Operations / Backoffice (d/m/w)\", \"uuid\": \"c47db008-82ce-40c6-ae5d-db9b0bcf939a\", \"jobAdId\": \"0435d4df-671b-4b0d-876b-4706bdeb10ba\", \"defaultJobAd\": true, \"refNumber\": \"REF547N\", \"company\": {\"identifier\": \"HaufeGroup\", \"name\": \"Haufe Group\"}, \"releasedDate\": \"2026-11-27T08:40:52.269Z\", \"location\": {\"city\": \"Freiburg im Breisgau\", \"region\": \"Baden-Württemberg\", \"country\": \"de\", \"postalCode\": \"79111\", \"remote\": false, \"hybrid\": true, \"hybridDescription\": \"Arbeiten vor Ort oder im Home-Office möglich\", \"fullLocation\": \"Freiburg im Breisgau, Baden-Württemberg, Germany\"}, \"industry\": {\"id\": \"it_and_services\", \"label\": \"Information Technology And Services\"}, \"department\": {}, \"function\": {\"id\": \"sales\", \"label\": \"Sales\"}, \"typeOfEmployment\": {\"id\": \"part-time\", \"label\": \"Part-time\"}, \"experienceLevel\": {\"id\": \"not_applicable\", \"label\": \"Not Applicable\"}, \"customField\": [{\"fieldId\": \"6862310c498d5774f8c796c5\", \"fieldLabel\": \"Eingruppierung: Level\", \"valueId\": \"e24f6e45-ed0f-4d14-afdf-214f43982b83\", \"valueLabel\": \"Young Talent\"}, {\"fieldId\": \"68623ada13db923712c5ab25\", \"fieldLabel\": \"Beschäftigungsart / type of employment\", \"valueId\": \"b05d4a2c-7086-4c94-9f2a-6677fc773d35\", \"valueLabel\": \"Teilzeit / part time\"}, {\"fieldId\": \"6846e1c4d695e225d104cff8\", \"fieldLabel\": \"Brands\", \"valueId\": \"7447b4ff-6590-4fb9-93a1-2fae9f09b087\", \"valueLabel\": \"Haufe X360\"}], \"visibility\": \"PUBLIC\", \"ref\": \"https://api.smartrecruiters.com/v1/companies/HaufeGroup/postings/744000163985560\", \"language\": {\"code\": \"de\", \"label\": \"German\", \"labelNative\": \"Deutsch\"}}, {\"id\": \"744000163837099\", \"name\": \"Support Specialist Buchhaltung (d/m/w) - Lexware Office\", \"uuid\": \"81a18454-4e69-4beb-aa2f-6d8e10738d5b\", \"jobAdId\": \"be30b403-78fa-4afb-a26f-45ba2e5dc225\", \"defaultJobAd\": true, \"refNumber\": \"REF57D\", \"company\": {\"identifier\": \"HaufeGroup\", \"name\": \"Haufe Group\"}, \"releasedDate\": \"2026-11-26T09:41:03.549Z\", \"location\": {\"city\": \"Freiburg im Breisgau\", \"region\": \"Baden-Württemberg\", \"country\": \"de\", \"postalCode\": \"79111\", \"remote\": false, \"hybrid\": false, \"fullLocation\": \"Freiburg im Breisgau, Baden-Württemberg, Germany\"}, \"industry\": {\"id\": \"it_and_services\", \"label\": \"Information Technology And Services\"}, \"department\": {}, \"function\": {\"id\": \"other\", \"label\": \"Other\"}, \"typeOfEmployment\": {\"id\": \"permanent\", \"label\": \"Full-time\"}, \"experienceLevel\": {\"id\": \"associate\", \"label\": \"Associate\"}, \"customField\": [{\"fieldId\": \"6862310c498d5774f8c796c5\", \"fieldLabel\": \"Eingruppierung: Level\", \"valueId\": \"0744f691-b390-41b1-bdb0-63ad8b14c11b\", \"valueLabel\": \"Professional 2\"}, {\"fieldId\": \"68623ada13db923712c5ab25\", \"fieldLabel\": \"Beschäftigungsart / type of employment\", \"valueId\": \"3d7fdd20-8e69-44e2-b951-390bda563eda\", \"valueLabel\": \"Vollzeit / full time\"}, {\"fieldId\": \"6846e1c4d695e225d104cff8\", \"fieldLabel\": \"Brands\", \"valueId\": \"f932d0e4-ddb7-4587-9aec-265205b43ec5\", \"valueLabel\": \"Lexware\"}], \"visibility\": \"PUBLIC\", \"ref\": \"https://api.smartrecruiters.com/v1/companies/HaufeGroup/postings/744000163837099\", \"language\": {\"code\": \"de\", \"label\": \"German\", \"labelNative\": \"Deutsch\"}}]}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "744000164061409",
+   "url": "https://jobs.smartrecruiters.com/HaufeGroup/744000164061409",
+   "title": "Editorial Manager:in Personalmanagement (d/m/w) (80-100%)",
+   "location": "Freiburg im Breisgau, Baden-Württemberg, Germany",
+   "remote": "hybrid",
+   "posted": "2026-11-27"
+  },
+  {
+   "id": "744000163985560",
+   "url": "https://jobs.smartrecruiters.com/HaufeGroup/744000163985560",
+   "title": "Werkstudent:in Sales Operations / Backoffice (d/m/w)",
+   "location": "Freiburg im Breisgau, Baden-Württemberg, Germany",
+   "remote": "hybrid",
+   "posted": "2026-11-27"
+  },
+  {
+   "id": "744000163837099",
+   "url": "https://jobs.smartrecruiters.com/HaufeGroup/744000163837099",
+   "title": "Support Specialist Buchhaltung (d/m/w) - Lexware Office",
+   "location": "Freiburg im Breisgau, Baden-Württemberg, Germany",
+   "posted": "2026-11-26"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "typ": "bite",
+ "firma": "Stadt Fürth / infra fürth",
+ "feed": {
+  "company": "Stadt Fürth / infra fürth",
+  "url": "https://www.fuerth.de/service-fuerther-rathaus/karriere-und-ausbildung/alle-offenen-stellen/",
+  "type": "bite",
+  "param": {
+   "key": "c35685667902672698215b6889f2bcfcf0242ee0"
+  }
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://jobs.b-ite.com/api/v1/postings/search",
+   "body": "{\"key\": \"c35685667902672698215b6889f2bcfcf0242ee0\", \"channel\": 0, \"locale\": \"de\", \"sort\": {\"by\": \"title\", \"order\": \"asc\"}, \"origin\": \"https://www.fuerth.de/service-fuerther-rathaus/karriere-und-ausbildung/alle-offenen-stellen/\", \"page\": {\"num\": 1000, \"offset\": 0}, \"filter\": {}}",
+   "antwort": "{\"jobPostings\": [{\"id\": \"082fc879000cdc40a27732580127958a0be2246c\", \"anr\": 463, \"title\": \"Assistenz (Vorzimmer) der Amtsleitung im Sozialamt (w/m/d)\", \"locale\": \"de\", \"identification\": \"SzA\", \"keywords\": [\"Fürth\", \"Verwaltung\", \"Öffentlicher Dienst\"], \"openGraphImage\": \"https://jobs.b-ite.com/api/v1/assets/52792413-6740-438a-afaf-14d1b19764b0.png\", \"url\": \"https://bewerbermanagement.net/jobposting/082fc879000cdc40a27732580127958a0be2246c0\", \"applyUrl\": \"https://bewerbermanagement.net/de/jobposting/082fc879000cdc40a27732580127958a0be2246c0/apply\", \"startsOn\": \"2026-11-10T16:00:00+00:00\", \"endsOn\": \"2026-12-01T22:59:00+00:00\", \"createdOn\": \"2026-11-03T12:54:47+00:00\", \"modifiedOn\": \"2026-11-10T15:55:19+00:00\", \"activatedOn\": \"2026-11-10T15:55:12+00:00\", \"employer\": {\"name\": \"Stadt Fürth\", \"uuid\": \"6cf7d0ae-3ca1-4f8b-b9a3-4ce5e75cde9d\"}, \"employmentType\": [\"full_time\"], \"rootHash\": \"082fc879000cdc40a27732580127958a0be2246c\", \"custom\": {\"niiid_recruiting_flow\": \"Allgemein_Formell\", \"bereich\": [\"2\"], \"arbeitszeit\": [\"1\"], \"zuordnung_hp\": [\"2\"], \"eingruppierung\": [\"58\", \"90\"]}}, {\"id\": \"1cf4787a6c0fd02e968a0766985cb553877b8a21\", \"anr\": 445, \"title\": \"Bauingenieur als Projektleitung im Straßenbau (w/m/d)\", \"locale\": \"de\", \"identification\": \"A - TfA\", \"keywords\": [\"Fürth\", \"Verwaltung\", \"Öffentlicher Dienst\"], \"openGraphImage\": \"https://jobs.b-ite.com/api/v1/assets/52792413-6740-438a-afaf-14d1b19764b0.png\", \"url\": \"https://bewerbermanagement.net/jobposting/1cf4787a6c0fd02e968a0766985cb553877b8a210\", \"applyUrl\": \"https://bewerbermanagement.net/de/jobposting/1cf4787a6c0fd02e968a0766985cb553877b8a210/apply\", \"startsOn\": \"2026-11-23T15:45:00+00:00\", \"endsOn\": \"2026-12-14T22:59:00+00:00\", \"createdOn\": \"2026-10-21T06:51:45+00:00\", \"modifiedOn\": \"2026-11-23T16:06:14+00:00\", \"activatedOn\": \"2026-11-23T15:43:45+00:00\", \"employer\": {\"name\": \"Stadt Fürth\", \"uuid\": \"6cf7d0ae-3ca1-4f8b-b9a3-4ce5e75cde9d\"}, \"employmentType\": [\"full_time\", \"part_time\"], \"rootHash\": \"1cf4787a6c0fd02e968a0766985cb553877b8a21\", \"custom\": {\"niiid_recruiting_flow\": \"Allgemein_Formell\", \"bereich\": [\"4\"], \"arbeitszeit\": [\"1\"], \"zuordnung_hp\": [\"4\"], \"eingruppierung\": [\"67\"]}}, {\"id\": \"c190631fa55a5a912e9cc9a8610c653537f637a5\", \"anr\": 448, \"title\": \"Bauingenieur für die Planung von Straßen- und Brückenbaumaßnahmen (w/m/d)\", \"locale\": \"de\", \"identification\": \"A - TfA\", \"keywords\": [\"Fürth\", \"Verwaltung\", \"Öffentlicher Dienst\"], \"openGraphImage\": \"https://jobs.b-ite.com/api/v1/assets/52792413-6740-438a-afaf-14d1b19764b0.png\", \"url\": \"https://bewerbermanagement.net/jobposting/c190631fa55a5a912e9cc9a8610c653537f637a50\", \"applyUrl\": \"https://bewerbermanagement.net/de/jobposting/c190631fa55a5a912e9cc9a8610c653537f637a50/apply\", \"startsOn\": \"2026-11-23T15:45:00+00:00\", \"endsOn\": \"2026-12-14T22:59:00+00:00\", \"createdOn\": \"2026-10-21T08:46:25+00:00\", \"modifiedOn\": \"2026-11-23T16:06:01+00:00\", \"activatedOn\": \"2026-11-23T15:43:29+00:00\", \"employer\": {\"name\": \"Stadt Fürth\", \"uuid\": \"6cf7d0ae-3ca1-4f8b-b9a3-4ce5e75cde9d\"}, \"employmentType\": [\"full_time\", \"part_time\"], \"rootHash\": \"c190631fa55a5a912e9cc9a8610c653537f637a5\", \"custom\": {\"niiid_recruiting_flow\": \"Allgemein_Formell\", \"bereich\": [\"4\"], \"arbeitszeit\": [\"1\"], \"zuordnung_hp\": [\"4\"], \"eingruppierung\": [\"67\"]}}], \"fields\": {\"title\": {\"type\": \"string\", \"label\": null}, \"description\": {\"type\": \"string\", \"label\": null}, \"identification\": {\"type\": \"string\", \"label\": null}, \"startsOn\": {\"type\": \"datetime\", \"label\": null}, \"endsOn\": {\"type\": \"datetime\", \"label\": null}, \"createdOn\": {\"type\": \"datetime\", \"label\": null}, \"modifiedOn\": {\"type\": \"datetime\", \"label\": null}, \"jobSite\": {\"type\": \"select\", \"label\": null, \"options\": [{\"value\": \"\", \"label\": \"\"}]}, \"geoDistance\": {\"type\": \"geoDistance\", \"label\": null}, \"custom.niiid_recruiting_flow\": {\"type\": \"select\", \"label\": \"WhatsApp-/NIIID-Formular\", \"options\": [{\"value\": \"Allgemein_Formell\", \"label\": \"Allgemein\"}]}, \"custom.bereich\": {\"type\": \"select\", \"label\": \"Bereich\", \"options\": [{\"value\": \"1\", \"label\": \"Soziale Berufe\"}, {\"value\": \"2\", \"label\": \"Verwaltungsberufe\"}, {\"value\": \"3\", \"label\": \"Berufe in der Kultur\"}]}, \"custom.entgeltgruppe\": {\"type\": \"select\", \"label\": \"Entgeltgruppe\", \"options\": [{\"value\": \"1\", \"label\": \"EGr 1\"}, {\"value\": \"2\", \"label\": \"EGr 2\"}, {\"value\": \"3\", \"label\": \"EGr 3\"}]}, \"custom.arbeitszeit\": {\"type\": \"select\", \"label\": \"Arbeitszeit\", \"options\": [{\"value\": \"1\", \"label\": \"Vollzeit\"}, {\"value\": \"2\", \"label\": \"Teilzeit\"}, {\"value\": \"3\", \"label\": \"Schichtdienst\"}]}, \"custom.zuordnung_hp\": {\"type\": \"select\", \"label\": \"Zuordnung HP\", \"options\": [{\"value\": \"1\", \"label\": \"Soziale Berufe\"}, {\"value\": \"2\", \"label\": \"Verwaltungsberufe\"}, {\"value\": \"3\", \"label\": \"Berufe in der Kultur\"}]}, \"custom.geva_profileid\": {\"type\": \"select\", \"label\": \"Geva Anforderungsprofil\", \"options\": [{\"value\": \"3075\", \"label\": \"Verwaltungsfachangestellte\"}]}, \"custom.eingruppierung\": {\"type\": \"select\", \"label\": \"Bewertung der Stelle\", \"options\": [{\"value\": \"1\", \"label\": \"Anwärterbezüge\"}, {\"value\": \"2\", \"label\": \"Ausbildungsvergütung\"}, {\"value\": \"20\", \"label\": \"TVöD SuE\"}]}}, \"page\": {\"offset\": 0, \"total\": 17}}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "082fc879000cdc40a27732580127958a0be2246c",
+   "url": "https://bewerbermanagement.net/jobposting/082fc879000cdc40a27732580127958a0be2246c0",
+   "title": "Assistenz (Vorzimmer) der Amtsleitung im Sozialamt (w/m/d)",
+   "posted": "2026-11-10"
+  },
+  {
+   "id": "1cf4787a6c0fd02e968a0766985cb553877b8a21",
+   "url": "https://bewerbermanagement.net/jobposting/1cf4787a6c0fd02e968a0766985cb553877b8a210",
+   "title": "Bauingenieur als Projektleitung im Straßenbau (w/m/d)",
+   "posted": "2026-11-23"
+  },
+  {
+   "id": "c190631fa55a5a912e9cc9a8610c653537f637a5",
+   "url": "https://bewerbermanagement.net/jobposting/c190631fa55a5a912e9cc9a8610c653537f637a50",
+   "title": "Bauingenieur für die Planung von Straßen- und Brückenbaumaßnahmen (w/m/d)",
+   "posted": "2026-11-23"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "typ": "workday",
+ "firma": "DATEV eG",
+ "feed": {
+  "company": "DATEV eG",
+  "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers"
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://datev.wd3.myworkdayjobs.com/wday/cxs/datev/Datev_Careers/jobs",
+   "body": "{\"appliedFacets\": {}, \"limit\": 1, \"offset\": 0, \"searchText\": \"\"}",
+   "antwort": "{\"total\": 58, \"jobPostings\": [{\"title\": \"Senior Specialist Test Engineering / AI-Driven Development (m/w/d)\", \"externalPath\": \"/job/Nuremberg/QA-Lead--Test-Engineering---m-w-d-_ID15235\", \"locationsText\": \"Nuremberg\", \"postedOn\": \"Posted Yesterday\", \"remoteType\": \"Partial option for mobile working\", \"bulletFields\": [\"ID15235\"]}], \"facets\": [{\"facetParameter\": \"workerSubType\", \"descriptor\": \"Contract type\", \"values\": [{\"descriptor\": \"Regular Employee\", \"id\": \"11a24428666901dadc9e3cabe4254117\", \"count\": 28}, {\"descriptor\": \"Auszubildende (Fixed Term)\", \"id\": \"11a2442866690191c6573cabe4253f17\", \"count\": 13}, {\"descriptor\": \"Werkstudent (Fixed Term)\", \"id\": \"11a244286669018d58ea3babe4253c17\", \"count\": 10}]}, {\"facetParameter\": \"jobFamilyGroup\", \"descriptor\": \"Field of activity\", \"values\": [{\"descriptor\": \"Auszubildende/Studenten (Gruppe)\", \"id\": \"43311aba42f1012563bd0c353a29e950\", \"count\": 14}, {\"descriptor\": \"(Studentische) Aushilfe (Gruppe)\", \"id\": \"43311aba42f1019e548911353a290751\", \"count\": 13}, {\"descriptor\": \"Platform, Infrastructure & Reliability\", \"id\": \"47827247830b10009f65e016bcab0000\", \"count\": 9}]}, {\"facetParameter\": \"timeType\", \"descriptor\": \"Time Type\", \"values\": [{\"descriptor\": \"Full time\", \"id\": \"3545835260900138c4d6e2008a257a00\", \"count\": 47}, {\"descriptor\": \"Part time\", \"id\": \"35458352609001ef70c1e2008a257900\", \"count\": 11}]}], \"userAuthenticated\": false}"
+  },
+  {
+   "url": "https://datev.wd3.myworkdayjobs.com/wday/cxs/datev/Datev_Careers/jobs",
+   "body": "{\"appliedFacets\": {}, \"limit\": 20, \"offset\": 0, \"searchText\": \"\"}",
+   "antwort": "{\"total\": 58, \"jobPostings\": [{\"title\": \"Senior Specialist Test Engineering / AI-Driven Development (m/w/d)\", \"externalPath\": \"/job/Nuremberg/QA-Lead--Test-Engineering---m-w-d-_ID15235\", \"locationsText\": \"Nuremberg\", \"postedOn\": \"Posted Yesterday\", \"remoteType\": \"Partial option for mobile working\", \"bulletFields\": [\"ID15235\"]}, {\"title\": \"Werkstudent Serveradministration (m/w/d)\", \"externalPath\": \"/job/Nuremberg/Werkstudent-Serveradministration--m-w-d-_ID15724\", \"locationsText\": \"Nuremberg\", \"postedOn\": \"Posted Yesterday\", \"remoteType\": \"Partial option for mobile working\", \"bulletFields\": [\"ID15724\"]}, {\"title\": \"Mitarbeiter:in im Bereich Projektmanagement & Umsetzungssteuerung (m/w/d)\", \"externalPath\": \"/job/Nuremberg/Mitarbeiter-in-im-Bereich-Projektmanagement---Umsetzungssteuerung--m-w-d-_ID15806\", \"locationsText\": \"Nuremberg\", \"postedOn\": \"Posted Yesterday\", \"remoteType\": \"Partial option for mobile working\", \"bulletFields\": [\"ID15806\"]}], \"facets\": [{\"facetParameter\": \"workerSubType\", \"descriptor\": \"Contract type\", \"values\": [{\"descriptor\": \"Regular Employee\", \"id\": \"11a24428666901dadc9e3cabe4254117\", \"count\": 28}, {\"descriptor\": \"Auszubildende (Fixed Term)\", \"id\": \"11a2442866690191c6573cabe4253f17\", \"count\": 13}, {\"descriptor\": \"Werkstudent (Fixed Term)\", \"id\": \"11a244286669018d58ea3babe4253c17\", \"count\": 10}]}, {\"facetParameter\": \"jobFamilyGroup\", \"descriptor\": \"Field of activity\", \"values\": [{\"descriptor\": \"Auszubildende/Studenten (Gruppe)\", \"id\": \"43311aba42f1012563bd0c353a29e950\", \"count\": 14}, {\"descriptor\": \"(Studentische) Aushilfe (Gruppe)\", \"id\": \"43311aba42f1019e548911353a290751\", \"count\": 13}, {\"descriptor\": \"Platform, Infrastructure & Reliability\", \"id\": \"47827247830b10009f65e016bcab0000\", \"count\": 9}]}, {\"facetParameter\": \"timeType\", \"descriptor\": \"Time Type\", \"values\": [{\"descriptor\": \"Full time\", \"id\": \"3545835260900138c4d6e2008a257a00\", \"count\": 47}, {\"descriptor\": \"Part time\", \"id\": \"35458352609001ef70c1e2008a257900\", \"count\": 11}]}], \"userAuthenticated\": false}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "ID15235",
+   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nuremberg/QA-Lead--Test-Engineering---m-w-d-_ID15235",
+   "title": "Senior Specialist Test Engineering / AI-Driven Development (m/w/d)",
+   "location": "Nuremberg",
+   "posted": "2026-11-28"
+  },
+  {
+   "id": "ID15724",
+   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nuremberg/Werkstudent-Serveradministration--m-w-d-_ID15724",
+   "title": "Werkstudent Serveradministration (m/w/d)",
+   "location": "Nuremberg",
+   "posted": "2026-11-28"
+  },
+  {
+   "id": "ID15806",
+   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nuremberg/Mitarbeiter-in-im-Bereich-Projektmanagement---Umsetzungssteuerung--m-w-d-_ID15806",
+   "title": "Mitarbeiter:in im Bereich Projektmanagement & Umsetzungssteuerung (m/w/d)",
+   "location": "Nuremberg",
+   "posted": "2026-11-28"
+  }
+ ]
+}

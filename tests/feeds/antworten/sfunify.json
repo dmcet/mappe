@@ -1,0 +1,674 @@
+{
+ "typ": "sfunify",
+ "firma": "DKB (Deutsche Kreditbank)",
+ "feed": {
+  "company": "DKB (Deutsche Kreditbank)",
+  "url": "https://jobs.dkb.de/",
+  "type": "sfunify"
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 0, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Business-Analyst-%28mwd%29-Bereich-Finanzen\", \"unifiedStandardStart\": \"05.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Business Analyst (m/w/d) - Bereich Finanzen\", \"id\": \"22284\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Business-Analyst-%28mwd%29-Bereich-Finanzen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Experte-Regulatory-Reporting-Meldewesen-MREL-&amp;-Liquidit%C3%A4t\", \"unifiedStandardStart\": \"05.06.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Experte Regulatory Reporting / Meldewesen - MREL & Liquidität\", \"id\": \"21557\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Experte-Regulatory-Reporting-Meldewesen-MREL-&amp;-Liquidit%C3%A4t\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"befristet für zwei Jahre\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"HR-Strategie-Mitarbeiter\", \"unifiedStandardStart\": \"29.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"HR Strategie Mitarbeiter\", \"id\": \"22100\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"HR-Strategie-Mitarbeiter\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Strategie / Projekte\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Spezialist-Strategie-und-Transformation-Gesch%C3%A4ftskunden\", \"unifiedStandardStart\": \"19.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Spezialist Strategie und Transformation Geschäftskunden\", \"id\": \"22129\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Spezialist-Strategie-und-Transformation-Gesch%C3%A4ftskunden\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\", \"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Senior-GenAI-Product-Analyst\", \"unifiedStandardStart\": \"27.01.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior GenAI Product Analyst\", \"id\": \"21390\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-GenAI-Product-Analyst\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\", \"Prozess- / Risikomanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Portfolio-Analyst-Kreditrisiko-&amp;-Reporting\", \"unifiedStandardStart\": \"03.05.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Portfolio Analyst Kreditrisiko & Reporting\", \"id\": \"21698\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Portfolio-Analyst-Kreditrisiko-&amp;-Reporting\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Experte-%28HR-%29-Governance-Labour-Relations-Specialist\", \"unifiedStandardStart\": \"08.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Experte (HR-) Governance - Labour Relations Specialist\", \"id\": \"21202\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Experte-%28HR-%29-Governance-Labour-Relations-Specialist\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Führungskräfte\", \"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Tech-Lead-Retail-Banking\", \"unifiedStandardStart\": \"22.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Tech Lead Retail Banking\", \"id\": \"21459\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Tech-Lead-Retail-Banking\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Produktmanagement / Innovationen\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Product-Owner-im-Customer-Service-Back-Office-%C2%A0-Digitaler-Euro\", \"unifiedStandardStart\": \"02.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Product Owner im Customer Service Back Office  - Digitaler Euro\", \"id\": \"22240\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Product-Owner-im-Customer-Service-Back-Office-%C2%A0-Digitaler-Euro\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Strategie / Projekte\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Strategieexperte-Corporate-Finance-Sektor-Energie-%28mwd%29\", \"unifiedStandardStart\": \"18.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Strategieexperte Corporate Finance - Sektor Energie (m/w/d)\", \"id\": \"22241\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Strategieexperte-Corporate-Finance-Sektor-Energie-%28mwd%29\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 1, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Applied-AI-Engineer\", \"unifiedStandardStart\": \"30.07.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Applied AI Engineer\", \"id\": \"22001\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Applied-AI-Engineer\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Führungskräfte\", \"Berufserfahrene\"], \"mfield3\": [\"Prozess- / Risikomanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Teamleiter-Defense-Anti-Fraudmanagment\", \"unifiedStandardStart\": \"03.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Teamleiter Defense Anti-Fraudmanagment\", \"id\": \"22266\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Teamleiter-Defense-Anti-Fraudmanagment\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Strategie-Experte-gewerbliche-Immobilienfinanzierung\", \"unifiedStandardStart\": \"08.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Strategie-Experte gewerbliche Immobilienfinanzierung\", \"id\": \"21245\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Strategie-Experte-gewerbliche-Immobilienfinanzierung\"}}, {\"response\": {\"jobLocationShort\": [\"Neubrandenburg \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Neubrandenburg \", \"key\": \"53.5587068,13.2671774\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Neubrandenburg    17033 \"], \"unifiedUrlTitle\": \"Werkstudent-Kreditanalyse-Landwirtschaft\", \"unifiedStandardStart\": \"02.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent Kreditanalyse Landwirtschaft\", \"id\": \"22143\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent-Kreditanalyse-Landwirtschaft\"}}, {\"response\": {\"jobLocationShort\": [\"Rostock \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Rostock \", \"key\": \"54.0764139,12.1287289\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Rostock    18059 \"], \"unifiedUrlTitle\": \"Werkstudent-Tourismus-und-Wohnen\", \"unifiedStandardStart\": \"05.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent Tourismus und Wohnen\", \"id\": \"22316\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent-Tourismus-und-Wohnen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Werkstudent-Software-Quality-Assurance-%28mwd%29\", \"unifiedStandardStart\": \"02.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent Software Quality Assurance (m/w/d)\", \"id\": \"22299\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent-Software-Quality-Assurance-%28mwd%29\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"befristet für zwei Jahre\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"HR-Business-Partner\", \"unifiedStandardStart\": \"08.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"HR Business Partner\", \"id\": \"22221\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"HR-Business-Partner\"}}, {\"response\": {\"jobLocationShort\": [\"Frankfurt Main \", \"Kassel \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Frankfurt Main \", \"key\": \"50.11033,8.6637989\"}, {\"value\": \"Kassel \", \"key\": \"51.3144892,9.4945195\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Frankfurt Main    60329 \", \"Kassel    34117 \"], \"unifiedUrlTitle\": \"Firmenkundenbetreuer-Wohnungsunternehmen\", \"unifiedStandardStart\": \"02.04.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Firmenkundenbetreuer Wohnungsunternehmen\", \"id\": \"21569\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Firmenkundenbetreuer-Wohnungsunternehmen\"}}, {\"response\": {\"jobLocationShort\": [\"München \", \"Stuttgart \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Stuttgart \", \"key\": \"48.7726173,9.1749402\"}, {\"value\": \"München \", \"key\": \"48.1442628,11.5731589\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"München    80333 \", \"Stuttgart    70178 \"], \"unifiedUrlTitle\": \"Gesch%C3%A4ftskundenbetreuer-%28New-Energies%29\", \"unifiedStandardStart\": \"22.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Geschäftskundenbetreuer (New Energies)\", \"id\": \"22153\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Gesch%C3%A4ftskundenbetreuer-%28New-Energies%29\"}}, {\"response\": {\"jobLocationShort\": [\"Düsseldorf \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \"], \"unifiedUrlTitle\": \"Werkstudent-Wohnen-%28Bautr%C3%A4gerInvestoren%29\", \"unifiedStandardStart\": \"26.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent Wohnen (Bauträger/Investoren)\", \"id\": \"22293\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent-Wohnen-%28Bautr%C3%A4gerInvestoren%29\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 2, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Magdeburg \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Magdeburg \", \"key\": \"52.1329253,11.6379319\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Magdeburg    39104 \"], \"unifiedUrlTitle\": \"Kreditsachbearbeiter-Gesch%C3%A4ftskunden\", \"unifiedStandardStart\": \"04.05.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kreditsachbearbeiter Geschäftskunden\", \"id\": \"21684\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kreditsachbearbeiter-Gesch%C3%A4ftskunden\"}}, {\"response\": {\"jobLocationShort\": [\"Cottbus \", \"Erfurt \", \"Magdeburg \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Cottbus \", \"key\": \"51.7589768,14.340622\"}, {\"value\": \"Erfurt \", \"key\": \"50.9745918,11.0320435\"}, {\"value\": \"Magdeburg \", \"key\": \"52.1329253,11.6379319\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Cottbus    03046 \", \"Erfurt    99084 \", \"Magdeburg    39104 \"], \"unifiedUrlTitle\": \"Kreditanalyst-Ern%C3%A4hrungswirtschaft\", \"unifiedStandardStart\": \"08.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kreditanalyst Ernährungswirtschaft\", \"id\": \"22246\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Kreditanalyst-Ern%C3%A4hrungswirtschaft\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Cottbus \", \"Erfurt \", \"Frankfurt/Oder \", \"Leipzig \", \"Neubrandenburg \", \"Rostock \", \"Schwerin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Leipzig \", \"key\": \"51.3375797,12.373065\"}, {\"value\": \"Cottbus \", \"key\": \"51.7563108,14.3328679\"}, {\"value\": \"Frankfurt/Oder \", \"key\": \"52.3472237,14.5505673\"}, {\"value\": \"Neubrandenburg \", \"key\": \"53.5678292,13.2779269\"}, {\"value\": \"Schwerin \", \"key\": \"53.6353316,11.4003136\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Rostock \", \"key\": \"54.0924406,12.0991466\"}, {\"value\": \"Erfurt \", \"key\": \"50.9847679,11.0298799\"}], \"legalEntity_obj\": [\"DKB Grund GmbH\"], \"jobLocationLong\": [\"Berlin    \", \"Cottbus    \", \"Erfurt    \", \"Frankfurt/Oder    \", \"Leipzig    04109 \", \"Neubrandenburg    \", \"Rostock    \", \"Schwerin    \"], \"unifiedUrlTitle\": \"Finanzierungsberater-%28mwd%29-Baufinanzierungen\", \"unifiedStandardStart\": \"15.08.24\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Finanzierungsberater (m/w/d) Baufinanzierungen\", \"id\": \"20043\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Finanzierungsberater-%28mwd%29-Baufinanzierungen\"}}, {\"response\": {\"jobLocationShort\": [\"Hannover \", \"Düsseldorf \", \"Köln \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Hannover    30159 \", \"Düsseldorf    40474 \", \"Köln    51103 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Betrieb-Wohnungsunternehmen\", \"unifiedStandardStart\": \"25.06.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Betrieb Wohnungsunternehmen\", \"id\": \"21901\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Betrieb-Wohnungsunternehmen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Berlin \", \"Berlin \", \"Potsdam \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Produktmanagement / Innovationen\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}, {\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Berlin    \", \"Berlin    10365 \", \"Potsdam    14469 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Product-Owner-im-Customer-Service-Back-Office-%C2%A0-%C2%A0Onboarding-&amp;-Automation\", \"unifiedStandardStart\": \"21.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Product Owner im Customer Service Back Office  - Onboarding & Automation\", \"id\": \"22287\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Product-Owner-im-Customer-Service-Back-Office-%C2%A0-%C2%A0Onboarding-&amp;-Automation\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    \"], \"unifiedUrlTitle\": \"Werkstudent\", \"unifiedStandardStart\": \"27.01.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent\", \"id\": \"21330\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"DKB Grund GmbH\"], \"jobLocationLong\": [\"Berlin    \"], \"unifiedUrlTitle\": \"Finanzierungsberater-Baufinanzierungen-%28mwd%29\", \"unifiedStandardStart\": \"13.09.23\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Finanzierungsberater Baufinanzierungen (m/w/d)\", \"id\": \"19225\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Finanzierungsberater-Baufinanzierungen-%28mwd%29\"}}, {\"response\": {\"jobLocationShort\": [\"Saarbrücken \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Saarbrücken \", \"key\": \"49.2371012,6.990178\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Saarbrücken    66111 \"], \"unifiedUrlTitle\": \"Firmenkundenbetreuer-Energie-und-Versorgung\", \"unifiedStandardStart\": \"12.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Firmenkundenbetreuer Energie und Versorgung\", \"id\": \"22044\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Firmenkundenbetreuer-Energie-und-Versorgung\"}}, {\"response\": {\"jobLocationShort\": [\"Frankfurt/Oder \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Frankfurt/Oder \", \"key\": \"52.3472237,14.5505673\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"DKB Grund GmbH\"], \"jobLocationLong\": [\"Frankfurt/Oder    \"], \"unifiedUrlTitle\": \"Finanzierungsberater-Baufinanzierungen-%28mwd%29\", \"unifiedStandardStart\": \"26.06.24\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Finanzierungsberater Baufinanzierungen (m/w/d)\", \"id\": \"19869\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Finanzierungsberater-Baufinanzierungen-%28mwd%29\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Hannover \", \"Magdeburg \", \"Münster \", \"Oldenburg \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Münster \", \"key\": \"51.9510283,7.6402935\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}, {\"value\": \"Magdeburg \", \"key\": \"52.1329253,11.6379319\"}, {\"value\": \"Oldenburg \", \"key\": \"53.1390544,8.2300971\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Hannover    30159 \", \"Magdeburg    39104 \", \"Münster    48155 \", \"Oldenburg    26135 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Gesch%C3%A4ftskundenmanagement\", \"unifiedStandardStart\": \"24.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Geschäftskundenmanagement\", \"id\": \"22176\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Gesch%C3%A4ftskundenmanagement\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 3, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Frankfurt/Oder \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Frankfurt/Oder \", \"key\": \"52.3472237,14.5505673\"}], \"legalEntity_obj\": [\"DKB Grund GmbH\"], \"jobLocationLong\": [\"Frankfurt/Oder    \"], \"unifiedUrlTitle\": \"Office-Manager-%28mwd%29-Vertriebsunterst%C3%BCtzung\", \"unifiedStandardStart\": \"16.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Office Manager (m/w/d) Vertriebsunterstützung\", \"id\": \"19747\", \"urlTitle\": \"Office-Manager-%28mwd%29-Vertriebsunterst%C3%BCtzung\"}}, {\"response\": {\"jobLocationShort\": [\"Düsseldorf \", \"Hannover \", \"Köln \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \", \"Hannover    30159 \", \"Köln    51103 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Immobilieninvestoren-&amp;-Bautr%C3%A4ger\", \"unifiedStandardStart\": \"07.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Immobilieninvestoren & Bauträger\", \"id\": \"21923\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Immobilieninvestoren-&amp;-Bautr%C3%A4ger\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Berlin \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Strategie / Projekte\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Berlin    \", \"Berlin    10365 \"], \"unifiedUrlTitle\": \"Senior-Inhouse-Consultant\", \"unifiedStandardStart\": \"08.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Inhouse Consultant\", \"id\": \"21615\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Inhouse-Consultant\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Berlin \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Berlin    \", \"Berlin    10365 \"], \"unifiedUrlTitle\": \"Senior-Strategischer-Eink%C3%A4ufer-indirekte-Dienstleistungen\", \"unifiedStandardStart\": \"20.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Strategischer Einkäufer indirekte Dienstleistungen\", \"id\": \"22066\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Senior-Strategischer-Eink%C3%A4ufer-indirekte-Dienstleistungen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Berlin \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Berlin    \", \"Berlin    10365 \"], \"unifiedUrlTitle\": \"Eink%C3%A4ufer-Strategischer-Einkauf-indirekter-Dienstleistungen\", \"unifiedStandardStart\": \"21.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Einkäufer - Strategischer Einkauf indirekter Dienstleistungen\", \"id\": \"22067\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Eink%C3%A4ufer-Strategischer-Einkauf-indirekter-Dienstleistungen\"}}, {\"response\": {\"jobLocationShort\": [\"Düsseldorf \", \"Köln \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \", \"Köln    51103 \"], \"unifiedUrlTitle\": \"Firmenkundenbetreuer-Vertrieb-Bautr%C3%A4ger-&amp;-Investoren\", \"unifiedStandardStart\": \"07.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Firmenkundenbetreuer Vertrieb Bauträger & Investoren\", \"id\": \"21941\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Firmenkundenbetreuer-Vertrieb-Bautr%C3%A4ger-&amp;-Investoren\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Berlin \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Berlin    \", \"Berlin    10365 \"], \"unifiedUrlTitle\": \"Kreditanalyst-Wohnen\", \"unifiedStandardStart\": \"27.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kreditanalyst Wohnen\", \"id\": \"22261\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Kreditanalyst-Wohnen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Dresden \", \"Gera \", \"Halle \", \"Leipzig \", \"Schwerin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Leipzig \", \"key\": \"51.3375797,12.373065\"}, {\"value\": \"Dresden \", \"key\": \"51.0492195,13.7433861\"}, {\"value\": \"Schwerin \", \"key\": \"53.6353316,11.4003136\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Gera \", \"key\": \"50.8798234,12.0819142\"}, {\"value\": \"Halle \", \"key\": \"51.4855473,11.9738618\"}], \"legalEntity_obj\": [\"DKB Grund GmbH\"], \"jobLocationLong\": [\"Berlin    \", \"Dresden    01067 \", \"Gera    07545 \", \"Halle    06108 \", \"Leipzig    04109 \", \"Schwerin    \"], \"unifiedUrlTitle\": \"Immobilienmakler-%28mwd%29\", \"unifiedStandardStart\": \"15.08.24\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Immobilienmakler (m/w/d)\", \"id\": \"20022\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Immobilienmakler-%28mwd%29\"}}, {\"response\": {\"jobLocationShort\": [\"Frankfurt Main \", \"Hamburg \", \"Köln \", \"Stuttgart \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Frankfurt Main \", \"key\": \"50.11033,8.6637989\"}, {\"value\": \"Stuttgart \", \"key\": \"48.7726173,9.1749402\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hamburg \", \"key\": \"53.5486728,9.9934113\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Frankfurt Main    60329 \", \"Hamburg    20095 \", \"Köln    51103 \", \"Stuttgart    70178 \"], \"unifiedUrlTitle\": \"Key-Account-Manager-Baufinanzierung\", \"unifiedStandardStart\": \"02.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Key Account Manager Baufinanzierung\", \"id\": \"22264\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Key-Account-Manager-Baufinanzierung\"}}, {\"response\": {\"jobLocationShort\": [\"Cottbus \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Prozess- / Risikomanagement\", \"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Cottbus \", \"key\": \"51.7589768,14.340622\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Cottbus    03046 \"], \"unifiedUrlTitle\": \"Prozessexperte-in-der-Abwicklungsbearbeitung\", \"unifiedStandardStart\": \"17.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Prozessexperte in der Abwicklungsbearbeitung\", \"id\": \"22206\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Prozessexperte-in-der-Abwicklungsbearbeitung\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 4, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Produktmanagement / Innovationen\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Produktmanager-Kartenpaymentl%C3%B6sungen\", \"unifiedStandardStart\": \"04.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Produktmanager Kartenpaymentlösungen\", \"id\": \"22204\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Produktmanager-Kartenpaymentl%C3%B6sungen\"}}, {\"response\": {\"jobLocationShort\": [\"Frankfurt Oder \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Frankfurt Oder \", \"key\": \"52.3431874,14.5535478\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Frankfurt Oder    15230 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Electronic-Banking-Berater-im-Team-eBanking-Gesch%C3%A4ftskunden\", \"unifiedStandardStart\": \"06.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Electronic Banking Berater im Team eBanking Geschäftskunden\", \"id\": \"22198\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Electronic-Banking-Berater-im-Team-eBanking-Gesch%C3%A4ftskunden\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Data-Platform-Engineer-Fraud-&amp;-Integration\", \"unifiedStandardStart\": \"21.05.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Data Platform Engineer | Fraud & Integration\", \"id\": \"21764\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Data-Platform-Engineer-Fraud-&amp;-Integration\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Führungskräfte\", \"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Tech-Lead-AI-&amp;-Customer-Service-Platforms\", \"unifiedStandardStart\": \"20.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Tech Lead AI & Customer Service Platforms\", \"id\": \"22297\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Tech-Lead-AI-&amp;-Customer-Service-Platforms\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Application-Manager-Banksteuerung\", \"unifiedStandardStart\": \"08.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Application Manager Banksteuerung\", \"id\": \"22295\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Application-Manager-Banksteuerung\"}}, {\"response\": {\"jobLocationShort\": [\"Kassel \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Kassel \", \"key\": \"51.3144892,9.4945195\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Kassel    34117 \"], \"unifiedUrlTitle\": \"Kreditsachbearbeiter-Firmenkunden\", \"unifiedStandardStart\": \"31.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kreditsachbearbeiter Firmenkunden\", \"id\": \"22092\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kreditsachbearbeiter-Firmenkunden\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Produktmanagement / Innovationen\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    \"], \"unifiedUrlTitle\": \"Business-Analyst-Fokus-Prozesse\", \"unifiedStandardStart\": \"28.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Business Analyst - Fokus Prozesse\", \"id\": \"22270\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Business-Analyst-Fokus-Prozesse\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Application-Management\", \"unifiedStandardStart\": \"11.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Application Management\", \"id\": \"22300\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Application-Management\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Spezialist-Kundensupport-Zahlungsverkehr\", \"unifiedStandardStart\": \"05.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Spezialist Kundensupport Zahlungsverkehr\", \"id\": \"21917\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Spezialist-Kundensupport-Zahlungsverkehr\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\", \"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"HR-Controlling-Mitarbeiterin\", \"unifiedStandardStart\": \"11.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"HR-Controlling Mitarbeiter*in\", \"id\": \"22304\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"HR-Controlling-Mitarbeiterin\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 5, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Produktmanagement / Innovationen\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    \"], \"unifiedUrlTitle\": \"Produkt-Manager-Customer-Value-&amp;-Analytics\", \"unifiedStandardStart\": \"19.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Produkt Manager - Customer Value & Analytics\", \"id\": \"21994\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Produkt-Manager-Customer-Value-&amp;-Analytics\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\", \"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"GenAI-Specialist-ChatGPT-Enterprise\", \"unifiedStandardStart\": \"28.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"GenAI Specialist - ChatGPT Enterprise\", \"id\": \"22193\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"GenAI-Specialist-ChatGPT-Enterprise\"}}, {\"response\": {\"jobLocationShort\": [\"Rostock \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Rostock \", \"key\": \"54.0764139,12.1287289\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Rostock    18059 \"], \"unifiedUrlTitle\": \"Werkstudent-New-Energies-Betrieb\", \"unifiedStandardStart\": \"23.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent New Energies Betrieb\", \"id\": \"22039\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent-New-Energies-Betrieb\"}}, {\"response\": {\"jobLocationShort\": [\"Suhl \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Suhl \", \"key\": \"50.6077318,10.6901108\"}], \"custLimitation\": [\"befristet für zwei Jahre\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Suhl    98527 \"], \"unifiedUrlTitle\": \"Mitarbeiter-im-Kundenservice-Kartenprodukte\", \"unifiedStandardStart\": \"23.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Mitarbeiter im Kundenservice - Kartenprodukte\", \"id\": \"22353\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Mitarbeiter-im-Kundenservice-Kartenprodukte\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10365 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Mitarbeiter-f%C3%BCr-Beh%C3%B6rdliche-Auskunftsersuchen-und-DSGVO\", \"unifiedStandardStart\": \"10.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Mitarbeiter für Behördliche Auskunftsersuchen und DSGVO\", \"id\": \"22327\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Mitarbeiter-f%C3%BCr-Beh%C3%B6rdliche-Auskunftsersuchen-und-DSGVO\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Berlin \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}, {\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Berlin    \", \"Berlin    10365 \"], \"unifiedUrlTitle\": \"Business-&amp;-Data-Analyst\", \"unifiedStandardStart\": \"16.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Business & Data Analyst\", \"id\": \"22340\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Business-&amp;-Data-Analyst\"}}, {\"response\": {\"jobLocationShort\": [\"Potsdam \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Banking Services\", \"Strategie / Projekte\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Potsdam    14469 \", \"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Expert-Performance-Solutions\", \"unifiedStandardStart\": \"23.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Expert Performance Solutions\", \"id\": \"21736\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Expert-Performance-Solutions\"}}, {\"response\": {\"jobLocationShort\": [\"Chemnitz \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Chemnitz \", \"key\": \"50.8238832,12.9206856\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Chemnitz    09111 \"], \"unifiedUrlTitle\": \"Mitarbeiter-im-Kundensupport-Nachlassbearbeitung\", \"unifiedStandardStart\": \"10.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Mitarbeiter im Kundensupport - Nachlassbearbeitung\", \"id\": \"22328\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Mitarbeiter-im-Kundensupport-Nachlassbearbeitung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Business-Analyst\", \"unifiedStandardStart\": \"30.07.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Business Analyst\", \"id\": \"21871\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Business-Analyst\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Audit / Compliance / Datenschutz\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Spezialist-in-der-Informationssicherheit\", \"unifiedStandardStart\": \"24.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Spezialist in der Informationssicherheit\", \"id\": \"22361\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Spezialist-in-der-Informationssicherheit\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 6, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Düsseldorf \", \"Hamburg \", \"Hannover \", \"Köln \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hamburg \", \"key\": \"53.5486728,9.9934113\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \", \"Hamburg    20095 \", \"Hannover    30159 \", \"Köln    51103 \"], \"unifiedUrlTitle\": \"Junior-Kreditanalyst-Soziale-Infrastruktur\", \"unifiedStandardStart\": \"05.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Junior Kreditanalyst Soziale Infrastruktur\", \"id\": \"22165\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Junior-Kreditanalyst-Soziale-Infrastruktur\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Expert-Compensation\", \"unifiedStandardStart\": \"11.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Expert Compensation\", \"id\": \"21891\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Expert-Compensation\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Expert-Compensation-und-Benefits\", \"unifiedStandardStart\": \"11.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Expert Compensation und Benefits\", \"id\": \"22056\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Expert-Compensation-und-Benefits\"}}, {\"response\": {\"jobLocationShort\": [\"München \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"München \", \"key\": \"48.1442628,11.5731589\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"München    80333 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Immobilienverwaltungen\", \"unifiedStandardStart\": \"23.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Immobilienverwaltungen\", \"id\": \"22311\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Immobilienverwaltungen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Data-Analyst-Finance\", \"unifiedStandardStart\": \"29.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Data Analyst Finance\", \"id\": \"22174\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Data-Analyst-Finance\"}}, {\"response\": {\"jobLocationShort\": [\"Stuttgart \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Stuttgart \", \"key\": \"48.7726173,9.1749402\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Stuttgart    70178 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Vertrieb-%28Soziale-Infrastruktur%29\", \"unifiedStandardStart\": \"25.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Vertrieb (Soziale Infrastruktur)\", \"id\": \"21682\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Vertrieb-%28Soziale-Infrastruktur%29\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Finanz- und Datenmanagement\", \"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Data-Engineer-Banksteuerung\", \"unifiedStandardStart\": \"24.06.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Data Engineer - Banksteuerung\", \"id\": \"21868\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Data-Engineer-Banksteuerung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Cloud-Database-Engineer\", \"unifiedStandardStart\": \"16.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Cloud Database Engineer\", \"id\": \"21282\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Cloud-Database-Engineer\"}}, {\"response\": {\"jobLocationShort\": [\"Chemnitz \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Führungskräfte\", \"Berufserfahrene\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Chemnitz \", \"key\": \"50.8238832,12.9206856\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Chemnitz    09111 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Teamleiter-Stammdaten%C3%A4nderung\", \"unifiedStandardStart\": \"25.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Teamleiter Stammdatenänderung\", \"id\": \"22366\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Teamleiter-Stammdaten%C3%A4nderung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\", \"Prozess- / Risikomanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"befristet für zwei Jahre\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Business-Analyst-Kreditrisikomanagement\", \"unifiedStandardStart\": \"06.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Business Analyst Kreditrisikomanagement\", \"id\": \"22292\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Business-Analyst-Kreditrisikomanagement\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 7, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Potsdam \", \"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Banking Services\", \"Strategie / Projekte\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Potsdam    14469 \", \"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Expert-Performance-Solutions\", \"unifiedStandardStart\": \"23.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Expert Performance Solutions\", \"id\": \"21736\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Expert-Performance-Solutions\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Audit / Compliance / Datenschutz\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Spezialist-in-der-Informationssicherheit\", \"unifiedStandardStart\": \"24.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Spezialist in der Informationssicherheit\", \"id\": \"22361\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Spezialist-in-der-Informationssicherheit\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Business-Analyst\", \"unifiedStandardStart\": \"30.07.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Business Analyst\", \"id\": \"21871\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Business-Analyst\"}}, {\"response\": {\"jobLocationShort\": [\"Chemnitz \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Chemnitz \", \"key\": \"50.8238832,12.9206856\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Chemnitz    09111 \"], \"unifiedUrlTitle\": \"Mitarbeiter-im-Kundensupport-Nachlassbearbeitung\", \"unifiedStandardStart\": \"10.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Mitarbeiter im Kundensupport - Nachlassbearbeitung\", \"id\": \"22328\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Mitarbeiter-im-Kundensupport-Nachlassbearbeitung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Expert-Compensation\", \"unifiedStandardStart\": \"11.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Expert Compensation\", \"id\": \"21891\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Expert-Compensation\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Expert-Compensation-und-Benefits\", \"unifiedStandardStart\": \"11.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Expert Compensation und Benefits\", \"id\": \"22056\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Expert-Compensation-und-Benefits\"}}, {\"response\": {\"jobLocationShort\": [\"Düsseldorf \", \"Hamburg \", \"Hannover \", \"Köln \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hamburg \", \"key\": \"53.5486728,9.9934113\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \", \"Hamburg    20095 \", \"Hannover    30159 \", \"Köln    51103 \"], \"unifiedUrlTitle\": \"Junior-Kreditanalyst-Soziale-Infrastruktur\", \"unifiedStandardStart\": \"05.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Junior Kreditanalyst Soziale Infrastruktur\", \"id\": \"22165\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Junior-Kreditanalyst-Soziale-Infrastruktur\"}}, {\"response\": {\"jobLocationShort\": [\"München \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"München \", \"key\": \"48.1442628,11.5731589\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"München    80333 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Immobilienverwaltungen\", \"unifiedStandardStart\": \"23.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Immobilienverwaltungen\", \"id\": \"22311\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Immobilienverwaltungen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Data-Analyst-Finance\", \"unifiedStandardStart\": \"29.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Data Analyst Finance\", \"id\": \"22174\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Data-Analyst-Finance\"}}, {\"response\": {\"jobLocationShort\": [\"Stuttgart \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Stuttgart \", \"key\": \"48.7726173,9.1749402\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Stuttgart    70178 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Vertrieb-%28Soziale-Infrastruktur%29\", \"unifiedStandardStart\": \"25.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Vertrieb (Soziale Infrastruktur)\", \"id\": \"21682\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Vertrieb-%28Soziale-Infrastruktur%29\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 8, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Finanz- und Datenmanagement\", \"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Data-Engineer-Banksteuerung\", \"unifiedStandardStart\": \"24.06.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Data Engineer - Banksteuerung\", \"id\": \"21868\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Data-Engineer-Banksteuerung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Cloud-Database-Engineer\", \"unifiedStandardStart\": \"16.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Cloud Database Engineer\", \"id\": \"21282\", \"custWorkingTime\": [\"Vollzeit\"], \"urlTitle\": \"Cloud-Database-Engineer\"}}, {\"response\": {\"jobLocationShort\": [\"Chemnitz \", \"Potsdam \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Führungskräfte\", \"Berufserfahrene\"], \"mfield3\": [\"Banking Services\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Potsdam \", \"key\": \"52.406888,13.05359\"}, {\"value\": \"Chemnitz \", \"key\": \"50.8238832,12.9206856\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Chemnitz    09111 \", \"Potsdam    14469 \"], \"unifiedUrlTitle\": \"Teamleiter-Stammdaten%C3%A4nderung\", \"unifiedStandardStart\": \"25.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Teamleiter Stammdatenänderung\", \"id\": \"22366\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Teamleiter-Stammdaten%C3%A4nderung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Tech-Analyst-Application-Lifecycle-Management\", \"unifiedStandardStart\": \"15.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Tech Analyst - Application Lifecycle Management\", \"id\": \"22197\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Tech-Analyst-Application-Lifecycle-Management\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Marktfolge / Kreditmanagement\", \"Prozess- / Risikomanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Functional-Lead-F%C3%B6rderdarlehen\", \"unifiedStandardStart\": \"26.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Functional Lead Förderdarlehen\", \"id\": \"22329\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Functional-Lead-F%C3%B6rderdarlehen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5200066,13.404954\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    \"], \"unifiedUrlTitle\": \"Tech-Analyst-Cloud-Platform-Experience\", \"unifiedStandardStart\": \"13.08.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Tech Analyst - Cloud Platform Experience\", \"id\": \"21864\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Tech-Analyst-Cloud-Platform-Experience\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufseinsteigende\"], \"mfield3\": [\"IT\", \"Produktmanagement / Innovationen\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Tech-Analyst-Delivery-Management\", \"unifiedStandardStart\": \"02.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Tech Analyst - Delivery Management\", \"id\": \"22269\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Tech-Analyst-Delivery-Management\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Finanzbuchhalter-Schwerpunkt-Kreditorenbuchhaltung\", \"unifiedStandardStart\": \"18.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Finanzbuchhalter - Schwerpunkt Kreditorenbuchhaltung\", \"id\": \"22235\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Finanzbuchhalter-Schwerpunkt-Kreditorenbuchhaltung\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10365 \"], \"unifiedUrlTitle\": \"1st-Level-HR-Services-&amp;-Payroll-Mitarbeiter\", \"unifiedStandardStart\": \"27.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"1st Level HR Services & Payroll Mitarbeiter\", \"id\": \"22362\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"1st-Level-HR-Services-&amp;-Payroll-Mitarbeiter\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Facility Management\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Fachexperte-Stakeholder-Management-und-Business-Transformation-im-Workplace-Management\", \"unifiedStandardStart\": \"24.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Fachexperte Stakeholder Management und Business Transformation im Workplace Management\", \"id\": \"22360\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Fachexperte-Stakeholder-Management-und-Business-Transformation-im-Workplace-Management\"}}], \"totalJobs\": 100}"
+  },
+  {
+   "url": "https://jobs.dkb.de/services/recruiting/v1/jobs",
+   "body": "{\"locale\": \"de_DE\", \"pageNumber\": 9, \"sortBy\": \"\", \"keywords\": \"\", \"location\": \"\", \"facetFilters\": {}, \"brand\": \"\", \"skills\": [], \"categoryId\": 0, \"alertId\": \"\", \"rcmCandidateId\": \"\"}",
+   "antwort": "{\"jobSearchResult\": [{\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Berufseinsteigende\"], \"mfield3\": [\"Finanz- und Datenmanagement\", \"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Data-Engineer-Customer-Service\", \"unifiedStandardStart\": \"07.07.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Data Engineer - Customer Service\", \"id\": \"21480\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Data-Engineer-Customer-Service\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"HR\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.52625741,13.4985772\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10365 \"], \"unifiedUrlTitle\": \"1st-Level-HR-Services-&amp;-Payroll-Mitarbeiter\", \"unifiedStandardStart\": \"27.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"1st Level HR Services & Payroll Mitarbeiter\", \"id\": \"22362\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"1st-Level-HR-Services-&amp;-Payroll-Mitarbeiter\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Facility Management\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"DKB Service GmbH\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Senior-Fachexperte-Stakeholder-Management-und-Business-Transformation-im-Workplace-Management\", \"unifiedStandardStart\": \"24.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Senior Fachexperte Stakeholder Management und Business Transformation im Workplace Management\", \"id\": \"22360\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Senior-Fachexperte-Stakeholder-Management-und-Business-Transformation-im-Workplace-Management\"}}, {\"response\": {\"jobLocationShort\": [\"Düsseldorf \", \"Hannover \", \"Köln \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \", \"Hannover    30159 \", \"Köln    51103 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Betrieb-Wohnungsunternehmen\", \"unifiedStandardStart\": \"02.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Betrieb Wohnungsunternehmen\", \"id\": \"22265\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Betrieb-Wohnungsunternehmen\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Finanz- und Datenmanagement\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Data-Analyst-mit-Schwerpunkt-Datenqualit%C3%A4t\", \"unifiedStandardStart\": \"07.09.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Data Analyst mit Schwerpunkt Datenqualität\", \"id\": \"22114\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Data-Analyst-mit-Schwerpunkt-Datenqualit%C3%A4t\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Studierende\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"befristet für ein Jahr\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Werkstudent-Software-Quality-Assurance-Software-Testing-Data-Warehouse\", \"unifiedStandardStart\": \"24.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Werkstudent Software Quality Assurance / Software Testing - Data Warehouse\", \"id\": \"22272\", \"custWorkingTime\": [\"Teilzeit\"], \"urlTitle\": \"Werkstudent-Software-Quality-Assurance-Software-Testing-Data-Warehouse\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"MLOps-Engineer\", \"unifiedStandardStart\": \"20.07.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"MLOps Engineer\", \"id\": \"21985\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"MLOps-Engineer\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \", \"Düsseldorf \", \"Hannover \", \"Köln \", \"Magdeburg \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}, {\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}, {\"value\": \"Köln \", \"key\": \"50.9403744,6.9920581\"}, {\"value\": \"Hannover \", \"key\": \"52.3744453,9.7331741\"}, {\"value\": \"Magdeburg \", \"key\": \"52.1329253,11.6379319\"}], \"custLimitation\": [\"befristet für zwei Jahre\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \", \"Düsseldorf    40474 \", \"Hannover    30159 \", \"Köln    51103 \", \"Magdeburg    39104 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Betrieb-Wohnungsunternehmen\", \"unifiedStandardStart\": \"10.11.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Betrieb Wohnungsunternehmen\", \"id\": \"22294\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Betrieb-Wohnungsunternehmen\"}}, {\"response\": {\"jobLocationShort\": [\"Düsseldorf \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\"], \"mfield3\": [\"Vertrieb / Vertriebsunterstützung\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Düsseldorf \", \"key\": \"51.2416463,6.7715268\"}], \"custLimitation\": [\"befristet für zwei Jahre\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Düsseldorf    40474 \"], \"unifiedUrlTitle\": \"Kundenbetreuer-Vertrieb-Soziale-Infrastruktur\", \"unifiedStandardStart\": \"09.06.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Kundenbetreuer Vertrieb Soziale Infrastruktur\", \"id\": \"21474\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Kundenbetreuer-Vertrieb-Soziale-Infrastruktur\"}}, {\"response\": {\"jobLocationShort\": [\"Berlin \"], \"supportedLocales\": [\"de_DE\"], \"mfield2\": [\"Berufserfahrene\", \"Führungskräfte\"], \"mfield3\": [\"IT\"], \"jobLocationShortWithCoordinates\": [{\"value\": \"Berlin \", \"key\": \"52.5127989,13.3880927\"}], \"custLimitation\": [\"unbefristet\"], \"legalEntity_obj\": [\"Deutsche Kreditbank AG\"], \"jobLocationLong\": [\"Berlin    10117 \"], \"unifiedUrlTitle\": \"Fraud-Credit-Card-Product-Manager\", \"unifiedStandardStart\": \"20.10.26\", \"currency\": [\"EUR\"], \"unifiedStandardTitle\": \"Fraud Credit Card Product Manager\", \"id\": \"22252\", \"custWorkingTime\": [\"Teilzeit/Vollzeit\"], \"urlTitle\": \"Fraud-Credit-Card-Product-Manager\"}}], \"totalJobs\": 100}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "22284",
+   "url": "https://jobs.dkb.de/job/Business-Analyst-%28mwd%29-Bereich-Finanzen/22284-de_DE/",
+   "title": "Business Analyst (m/w/d) - Bereich Finanzen",
+   "location": "Berlin",
+   "posted": "2026-11-05"
+  },
+  {
+   "id": "21557",
+   "url": "https://jobs.dkb.de/job/Experte-Regulatory-Reporting-Meldewesen-MREL-&-Liquidit%C3%A4t/21557-de_DE/",
+   "title": "Experte Regulatory Reporting / Meldewesen - MREL & Liquidität",
+   "location": "Berlin",
+   "posted": "2026-06-05"
+  },
+  {
+   "id": "22100",
+   "url": "https://jobs.dkb.de/job/HR-Strategie-Mitarbeiter/22100-de_DE/",
+   "title": "HR Strategie Mitarbeiter",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2026-10-29"
+  },
+  {
+   "id": "22129",
+   "url": "https://jobs.dkb.de/job/Spezialist-Strategie-und-Transformation-Gesch%C3%A4ftskunden/22129-de_DE/",
+   "title": "Spezialist Strategie und Transformation Geschäftskunden",
+   "location": "Berlin",
+   "posted": "2026-10-19"
+  },
+  {
+   "id": "21390",
+   "url": "https://jobs.dkb.de/job/Senior-GenAI-Product-Analyst/21390-de_DE/",
+   "title": "Senior GenAI Product Analyst",
+   "location": "Berlin, Potsdam",
+   "posted": "2026-01-27"
+  },
+  {
+   "id": "21698",
+   "url": "https://jobs.dkb.de/job/Portfolio-Analyst-Kreditrisiko-&-Reporting/21698-de_DE/",
+   "title": "Portfolio Analyst Kreditrisiko & Reporting",
+   "location": "Berlin",
+   "posted": "2026-05-03"
+  },
+  {
+   "id": "21202",
+   "url": "https://jobs.dkb.de/job/Senior-Experte-%28HR-%29-Governance-Labour-Relations-Specialist/21202-de_DE/",
+   "title": "Senior Experte (HR-) Governance - Labour Relations Specialist",
+   "location": "Berlin",
+   "posted": "2026-09-08"
+  },
+  {
+   "id": "21459",
+   "url": "https://jobs.dkb.de/job/Tech-Lead-Retail-Banking/21459-de_DE/",
+   "title": "Tech Lead Retail Banking",
+   "location": "Berlin",
+   "posted": "2026-09-22"
+  },
+  {
+   "id": "22240",
+   "url": "https://jobs.dkb.de/job/Product-Owner-im-Customer-Service-Back-Office-%C2%A0-Digitaler-Euro/22240-de_DE/",
+   "title": "Product Owner im Customer Service Back Office - Digitaler Euro",
+   "location": "Berlin, Potsdam",
+   "posted": "2026-10-02"
+  },
+  {
+   "id": "22241",
+   "url": "https://jobs.dkb.de/job/Strategieexperte-Corporate-Finance-Sektor-Energie-%28mwd%29/22241-de_DE/",
+   "title": "Strategieexperte Corporate Finance - Sektor Energie (m/w/d)",
+   "location": "Berlin",
+   "posted": "2026-10-18"
+  },
+  {
+   "id": "22001",
+   "url": "https://jobs.dkb.de/job/Senior-Applied-AI-Engineer/22001-de_DE/",
+   "title": "Senior Applied AI Engineer",
+   "location": "Berlin",
+   "posted": "2026-07-30"
+  },
+  {
+   "id": "22266",
+   "url": "https://jobs.dkb.de/job/Teamleiter-Defense-Anti-Fraudmanagment/22266-de_DE/",
+   "title": "Teamleiter Defense Anti-Fraudmanagment",
+   "location": "Berlin",
+   "posted": "2026-11-03"
+  },
+  {
+   "id": "21245",
+   "url": "https://jobs.dkb.de/job/Strategie-Experte-gewerbliche-Immobilienfinanzierung/21245-de_DE/",
+   "title": "Strategie-Experte gewerbliche Immobilienfinanzierung",
+   "location": "Berlin",
+   "posted": "2026-09-08"
+  },
+  {
+   "id": "22143",
+   "url": "https://jobs.dkb.de/job/Werkstudent-Kreditanalyse-Landwirtschaft/22143-de_DE/",
+   "title": "Werkstudent Kreditanalyse Landwirtschaft",
+   "location": "Neubrandenburg",
+   "contract": "BEFRISTET",
+   "posted": "2026-09-02"
+  },
+  {
+   "id": "22316",
+   "url": "https://jobs.dkb.de/job/Werkstudent-Tourismus-und-Wohnen/22316-de_DE/",
+   "title": "Werkstudent Tourismus und Wohnen",
+   "location": "Rostock",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-05"
+  },
+  {
+   "id": "22299",
+   "url": "https://jobs.dkb.de/job/Werkstudent-Software-Quality-Assurance-%28mwd%29/22299-de_DE/",
+   "title": "Werkstudent Software Quality Assurance (m/w/d)",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-02"
+  },
+  {
+   "id": "22221",
+   "url": "https://jobs.dkb.de/job/HR-Business-Partner/22221-de_DE/",
+   "title": "HR Business Partner",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2026-10-08"
+  },
+  {
+   "id": "21569",
+   "url": "https://jobs.dkb.de/job/Firmenkundenbetreuer-Wohnungsunternehmen/21569-de_DE/",
+   "title": "Firmenkundenbetreuer Wohnungsunternehmen",
+   "location": "Frankfurt Main, Kassel",
+   "posted": "2026-04-02"
+  },
+  {
+   "id": "22153",
+   "url": "https://jobs.dkb.de/job/Gesch%C3%A4ftskundenbetreuer-%28New-Energies%29/22153-de_DE/",
+   "title": "Geschäftskundenbetreuer (New Energies)",
+   "location": "München, Stuttgart",
+   "posted": "2026-09-22"
+  },
+  {
+   "id": "22293",
+   "url": "https://jobs.dkb.de/job/Werkstudent-Wohnen-%28Bautr%C3%A4gerInvestoren%29/22293-de_DE/",
+   "title": "Werkstudent Wohnen (Bauträger/Investoren)",
+   "location": "Düsseldorf",
+   "contract": "BEFRISTET",
+   "posted": "2026-10-26"
+  },
+  {
+   "id": "21684",
+   "url": "https://jobs.dkb.de/job/Kreditsachbearbeiter-Gesch%C3%A4ftskunden/21684-de_DE/",
+   "title": "Kreditsachbearbeiter Geschäftskunden",
+   "location": "Magdeburg",
+   "posted": "2026-05-04"
+  },
+  {
+   "id": "22246",
+   "url": "https://jobs.dkb.de/job/Kreditanalyst-Ern%C3%A4hrungswirtschaft/22246-de_DE/",
+   "title": "Kreditanalyst Ernährungswirtschaft",
+   "location": "Cottbus, Erfurt, Magdeburg",
+   "posted": "2026-11-08"
+  },
+  {
+   "id": "20043",
+   "url": "https://jobs.dkb.de/job/Finanzierungsberater-%28mwd%29-Baufinanzierungen/20043-de_DE/",
+   "title": "Finanzierungsberater (m/w/d) Baufinanzierungen",
+   "location": "Berlin, Cottbus, Erfurt, Frankfurt/Oder, Leipzig, Neubrandenburg, Rostock, Schwerin",
+   "posted": "2024-08-15"
+  },
+  {
+   "id": "21901",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Betrieb-Wohnungsunternehmen/21901-de_DE/",
+   "title": "Kundenbetreuer Betrieb Wohnungsunternehmen",
+   "location": "Hannover, Düsseldorf, Köln",
+   "posted": "2026-06-25"
+  },
+  {
+   "id": "22287",
+   "url": "https://jobs.dkb.de/job/Product-Owner-im-Customer-Service-Back-Office-%C2%A0-%C2%A0Onboarding-&-Automation/22287-de_DE/",
+   "title": "Product Owner im Customer Service Back Office - Onboarding & Automation",
+   "location": "Berlin, Berlin, Berlin, Potsdam, Potsdam",
+   "posted": "2026-10-21"
+  },
+  {
+   "id": "21330",
+   "url": "https://jobs.dkb.de/job/Werkstudent/21330-de_DE/",
+   "title": "Werkstudent",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2026-01-27"
+  },
+  {
+   "id": "19225",
+   "url": "https://jobs.dkb.de/job/Finanzierungsberater-Baufinanzierungen-%28mwd%29/19225-de_DE/",
+   "title": "Finanzierungsberater Baufinanzierungen (m/w/d)",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2023-09-13"
+  },
+  {
+   "id": "22044",
+   "url": "https://jobs.dkb.de/job/Firmenkundenbetreuer-Energie-und-Versorgung/22044-de_DE/",
+   "title": "Firmenkundenbetreuer Energie und Versorgung",
+   "location": "Saarbrücken",
+   "posted": "2026-08-12"
+  },
+  {
+   "id": "19869",
+   "url": "https://jobs.dkb.de/job/Finanzierungsberater-Baufinanzierungen-%28mwd%29/19869-de_DE/",
+   "title": "Finanzierungsberater Baufinanzierungen (m/w/d)",
+   "location": "Frankfurt/Oder",
+   "contract": "BEFRISTET",
+   "posted": "2024-06-26"
+  },
+  {
+   "id": "22176",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Gesch%C3%A4ftskundenmanagement/22176-de_DE/",
+   "title": "Kundenbetreuer Geschäftskundenmanagement",
+   "location": "Berlin, Hannover, Magdeburg, Münster, Oldenburg",
+   "posted": "2026-09-24"
+  },
+  {
+   "id": "19747",
+   "url": "https://jobs.dkb.de/job/Office-Manager-%28mwd%29-Vertriebsunterst%C3%BCtzung/19747-de_DE/",
+   "title": "Office Manager (m/w/d) Vertriebsunterstützung",
+   "location": "Frankfurt/Oder",
+   "posted": "2026-10-16"
+  },
+  {
+   "id": "21923",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Immobilieninvestoren-&-Bautr%C3%A4ger/21923-de_DE/",
+   "title": "Kundenbetreuer Immobilieninvestoren & Bauträger",
+   "location": "Düsseldorf, Hannover, Köln",
+   "posted": "2026-09-07"
+  },
+  {
+   "id": "21615",
+   "url": "https://jobs.dkb.de/job/Senior-Inhouse-Consultant/21615-de_DE/",
+   "title": "Senior Inhouse Consultant",
+   "location": "Berlin, Berlin, Berlin",
+   "posted": "2026-11-08"
+  },
+  {
+   "id": "22066",
+   "url": "https://jobs.dkb.de/job/Senior-Strategischer-Eink%C3%A4ufer-indirekte-Dienstleistungen/22066-de_DE/",
+   "title": "Senior Strategischer Einkäufer indirekte Dienstleistungen",
+   "location": "Berlin, Berlin, Berlin",
+   "posted": "2026-08-20"
+  },
+  {
+   "id": "22067",
+   "url": "https://jobs.dkb.de/job/Eink%C3%A4ufer-Strategischer-Einkauf-indirekter-Dienstleistungen/22067-de_DE/",
+   "title": "Einkäufer - Strategischer Einkauf indirekter Dienstleistungen",
+   "location": "Berlin, Berlin, Berlin",
+   "posted": "2026-08-21"
+  },
+  {
+   "id": "21941",
+   "url": "https://jobs.dkb.de/job/Firmenkundenbetreuer-Vertrieb-Bautr%C3%A4ger-&-Investoren/21941-de_DE/",
+   "title": "Firmenkundenbetreuer Vertrieb Bauträger & Investoren",
+   "location": "Düsseldorf, Köln",
+   "posted": "2026-09-07"
+  },
+  {
+   "id": "22261",
+   "url": "https://jobs.dkb.de/job/Kreditanalyst-Wohnen/22261-de_DE/",
+   "title": "Kreditanalyst Wohnen",
+   "location": "Berlin, Berlin, Berlin",
+   "posted": "2026-10-27"
+  },
+  {
+   "id": "20022",
+   "url": "https://jobs.dkb.de/job/Immobilienmakler-%28mwd%29/20022-de_DE/",
+   "title": "Immobilienmakler (m/w/d)",
+   "location": "Berlin, Dresden, Gera, Halle, Leipzig, Schwerin",
+   "posted": "2024-08-15"
+  },
+  {
+   "id": "22264",
+   "url": "https://jobs.dkb.de/job/Key-Account-Manager-Baufinanzierung/22264-de_DE/",
+   "title": "Key Account Manager Baufinanzierung",
+   "location": "Frankfurt Main, Hamburg, Köln, Stuttgart",
+   "posted": "2026-11-02"
+  },
+  {
+   "id": "22206",
+   "url": "https://jobs.dkb.de/job/Prozessexperte-in-der-Abwicklungsbearbeitung/22206-de_DE/",
+   "title": "Prozessexperte in der Abwicklungsbearbeitung",
+   "location": "Cottbus",
+   "posted": "2026-09-17"
+  },
+  {
+   "id": "22204",
+   "url": "https://jobs.dkb.de/job/Produktmanager-Kartenpaymentl%C3%B6sungen/22204-de_DE/",
+   "title": "Produktmanager Kartenpaymentlösungen",
+   "location": "Berlin",
+   "posted": "2026-11-04"
+  },
+  {
+   "id": "22198",
+   "url": "https://jobs.dkb.de/job/Electronic-Banking-Berater-im-Team-eBanking-Gesch%C3%A4ftskunden/22198-de_DE/",
+   "title": "Electronic Banking Berater im Team eBanking Geschäftskunden",
+   "location": "Frankfurt Oder, Potsdam",
+   "posted": "2026-11-06"
+  },
+  {
+   "id": "21764",
+   "url": "https://jobs.dkb.de/job/Data-Platform-Engineer-Fraud-&-Integration/21764-de_DE/",
+   "title": "Data Platform Engineer | Fraud & Integration",
+   "location": "Berlin",
+   "posted": "2026-05-21"
+  },
+  {
+   "id": "22297",
+   "url": "https://jobs.dkb.de/job/Tech-Lead-AI-&-Customer-Service-Platforms/22297-de_DE/",
+   "title": "Tech Lead AI & Customer Service Platforms",
+   "location": "Berlin",
+   "posted": "2026-11-20"
+  },
+  {
+   "id": "22295",
+   "url": "https://jobs.dkb.de/job/Application-Manager-Banksteuerung/22295-de_DE/",
+   "title": "Application Manager Banksteuerung",
+   "location": "Berlin",
+   "posted": "2026-11-08"
+  },
+  {
+   "id": "22092",
+   "url": "https://jobs.dkb.de/job/Kreditsachbearbeiter-Firmenkunden/22092-de_DE/",
+   "title": "Kreditsachbearbeiter Firmenkunden",
+   "location": "Kassel",
+   "posted": "2026-08-31"
+  },
+  {
+   "id": "22270",
+   "url": "https://jobs.dkb.de/job/Business-Analyst-Fokus-Prozesse/22270-de_DE/",
+   "title": "Business Analyst - Fokus Prozesse",
+   "location": "Berlin",
+   "posted": "2026-10-28"
+  },
+  {
+   "id": "22300",
+   "url": "https://jobs.dkb.de/job/Application-Management/22300-de_DE/",
+   "title": "Application Management",
+   "location": "Berlin",
+   "posted": "2026-11-11"
+  },
+  {
+   "id": "21917",
+   "url": "https://jobs.dkb.de/job/Spezialist-Kundensupport-Zahlungsverkehr/21917-de_DE/",
+   "title": "Spezialist Kundensupport Zahlungsverkehr",
+   "location": "Berlin, Potsdam",
+   "posted": "2026-10-05"
+  },
+  {
+   "id": "22304",
+   "url": "https://jobs.dkb.de/job/HR-Controlling-Mitarbeiterin/22304-de_DE/",
+   "title": "HR-Controlling Mitarbeiter*in",
+   "location": "Berlin",
+   "posted": "2026-11-11"
+  },
+  {
+   "id": "21994",
+   "url": "https://jobs.dkb.de/job/Produkt-Manager-Customer-Value-&-Analytics/21994-de_DE/",
+   "title": "Produkt Manager - Customer Value & Analytics",
+   "location": "Berlin",
+   "posted": "2026-11-19"
+  },
+  {
+   "id": "22193",
+   "url": "https://jobs.dkb.de/job/GenAI-Specialist-ChatGPT-Enterprise/22193-de_DE/",
+   "title": "GenAI Specialist - ChatGPT Enterprise",
+   "location": "Berlin",
+   "posted": "2026-09-28"
+  },
+  {
+   "id": "22039",
+   "url": "https://jobs.dkb.de/job/Werkstudent-New-Energies-Betrieb/22039-de_DE/",
+   "title": "Werkstudent New Energies Betrieb",
+   "location": "Rostock",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-23"
+  },
+  {
+   "id": "22353",
+   "url": "https://jobs.dkb.de/job/Mitarbeiter-im-Kundenservice-Kartenprodukte/22353-de_DE/",
+   "title": "Mitarbeiter im Kundenservice - Kartenprodukte",
+   "location": "Suhl",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-23"
+  },
+  {
+   "id": "22327",
+   "url": "https://jobs.dkb.de/job/Mitarbeiter-f%C3%BCr-Beh%C3%B6rdliche-Auskunftsersuchen-und-DSGVO/22327-de_DE/",
+   "title": "Mitarbeiter für Behördliche Auskunftsersuchen und DSGVO",
+   "location": "Berlin, Potsdam",
+   "posted": "2026-11-10"
+  },
+  {
+   "id": "22340",
+   "url": "https://jobs.dkb.de/job/Business-&-Data-Analyst/22340-de_DE/",
+   "title": "Business & Data Analyst",
+   "location": "Berlin, Berlin, Berlin",
+   "posted": "2026-11-16"
+  },
+  {
+   "id": "21736",
+   "url": "https://jobs.dkb.de/job/Senior-Expert-Performance-Solutions/21736-de_DE/",
+   "title": "Senior Expert Performance Solutions",
+   "location": "Potsdam, Berlin",
+   "posted": "2026-09-23"
+  },
+  {
+   "id": "22328",
+   "url": "https://jobs.dkb.de/job/Mitarbeiter-im-Kundensupport-Nachlassbearbeitung/22328-de_DE/",
+   "title": "Mitarbeiter im Kundensupport - Nachlassbearbeitung",
+   "location": "Chemnitz",
+   "posted": "2026-11-10"
+  },
+  {
+   "id": "21871",
+   "url": "https://jobs.dkb.de/job/Business-Analyst/21871-de_DE/",
+   "title": "Business Analyst",
+   "location": "Berlin",
+   "posted": "2026-07-30"
+  },
+  {
+   "id": "22361",
+   "url": "https://jobs.dkb.de/job/Spezialist-in-der-Informationssicherheit/22361-de_DE/",
+   "title": "Spezialist in der Informationssicherheit",
+   "location": "Berlin",
+   "posted": "2026-11-24"
+  },
+  {
+   "id": "22165",
+   "url": "https://jobs.dkb.de/job/Junior-Kreditanalyst-Soziale-Infrastruktur/22165-de_DE/",
+   "title": "Junior Kreditanalyst Soziale Infrastruktur",
+   "location": "Düsseldorf, Hamburg, Hannover, Köln",
+   "posted": "2026-10-05"
+  },
+  {
+   "id": "21891",
+   "url": "https://jobs.dkb.de/job/Senior-Expert-Compensation/21891-de_DE/",
+   "title": "Senior Expert Compensation",
+   "location": "Berlin",
+   "posted": "2026-08-11"
+  },
+  {
+   "id": "22056",
+   "url": "https://jobs.dkb.de/job/Expert-Compensation-und-Benefits/22056-de_DE/",
+   "title": "Expert Compensation und Benefits",
+   "location": "Berlin",
+   "posted": "2026-08-11"
+  },
+  {
+   "id": "22311",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Immobilienverwaltungen/22311-de_DE/",
+   "title": "Kundenbetreuer Immobilienverwaltungen",
+   "location": "München",
+   "posted": "2026-11-23"
+  },
+  {
+   "id": "22174",
+   "url": "https://jobs.dkb.de/job/Data-Analyst-Finance/22174-de_DE/",
+   "title": "Data Analyst Finance",
+   "location": "Berlin",
+   "posted": "2026-09-29"
+  },
+  {
+   "id": "21682",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Vertrieb-%28Soziale-Infrastruktur%29/21682-de_DE/",
+   "title": "Kundenbetreuer Vertrieb (Soziale Infrastruktur)",
+   "location": "Stuttgart",
+   "posted": "2026-11-25"
+  },
+  {
+   "id": "21868",
+   "url": "https://jobs.dkb.de/job/Senior-Data-Engineer-Banksteuerung/21868-de_DE/",
+   "title": "Senior Data Engineer - Banksteuerung",
+   "location": "Berlin",
+   "posted": "2026-06-24"
+  },
+  {
+   "id": "21282",
+   "url": "https://jobs.dkb.de/job/Cloud-Database-Engineer/21282-de_DE/",
+   "title": "Cloud Database Engineer",
+   "location": "Berlin",
+   "posted": "2026-09-16"
+  },
+  {
+   "id": "22366",
+   "url": "https://jobs.dkb.de/job/Teamleiter-Stammdaten%C3%A4nderung/22366-de_DE/",
+   "title": "Teamleiter Stammdatenänderung",
+   "location": "Chemnitz, Potsdam",
+   "posted": "2026-11-25"
+  },
+  {
+   "id": "22292",
+   "url": "https://jobs.dkb.de/job/Business-Analyst-Kreditrisikomanagement/22292-de_DE/",
+   "title": "Business Analyst Kreditrisikomanagement",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-06"
+  },
+  {
+   "id": "22197",
+   "url": "https://jobs.dkb.de/job/Tech-Analyst-Application-Lifecycle-Management/22197-de_DE/",
+   "title": "Tech Analyst - Application Lifecycle Management",
+   "location": "Berlin",
+   "posted": "2026-09-15"
+  },
+  {
+   "id": "22329",
+   "url": "https://jobs.dkb.de/job/Functional-Lead-F%C3%B6rderdarlehen/22329-de_DE/",
+   "title": "Functional Lead Förderdarlehen",
+   "location": "Berlin",
+   "posted": "2026-11-26"
+  },
+  {
+   "id": "21864",
+   "url": "https://jobs.dkb.de/job/Tech-Analyst-Cloud-Platform-Experience/21864-de_DE/",
+   "title": "Tech Analyst - Cloud Platform Experience",
+   "location": "Berlin",
+   "posted": "2026-08-13"
+  },
+  {
+   "id": "22269",
+   "url": "https://jobs.dkb.de/job/Tech-Analyst-Delivery-Management/22269-de_DE/",
+   "title": "Tech Analyst - Delivery Management",
+   "location": "Berlin",
+   "posted": "2026-11-02"
+  },
+  {
+   "id": "22235",
+   "url": "https://jobs.dkb.de/job/Finanzbuchhalter-Schwerpunkt-Kreditorenbuchhaltung/22235-de_DE/",
+   "title": "Finanzbuchhalter - Schwerpunkt Kreditorenbuchhaltung",
+   "location": "Berlin",
+   "posted": "2026-11-18"
+  },
+  {
+   "id": "22362",
+   "url": "https://jobs.dkb.de/job/1st-Level-HR-Services-&-Payroll-Mitarbeiter/22362-de_DE/",
+   "title": "1st Level HR Services & Payroll Mitarbeiter",
+   "location": "Berlin",
+   "posted": "2026-11-27"
+  },
+  {
+   "id": "22360",
+   "url": "https://jobs.dkb.de/job/Senior-Fachexperte-Stakeholder-Management-und-Business-Transformation-im-Workplace-Management/22360-de_DE/",
+   "title": "Senior Fachexperte Stakeholder Management und Business Transformation im Workplace Management",
+   "location": "Berlin",
+   "posted": "2026-11-24"
+  },
+  {
+   "id": "21480",
+   "url": "https://jobs.dkb.de/job/Senior-Data-Engineer-Customer-Service/21480-de_DE/",
+   "title": "Senior Data Engineer - Customer Service",
+   "location": "Berlin",
+   "posted": "2026-07-07"
+  },
+  {
+   "id": "22265",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Betrieb-Wohnungsunternehmen/22265-de_DE/",
+   "title": "Kundenbetreuer Betrieb Wohnungsunternehmen",
+   "location": "Düsseldorf, Hannover, Köln",
+   "posted": "2026-11-02"
+  },
+  {
+   "id": "22114",
+   "url": "https://jobs.dkb.de/job/Data-Analyst-mit-Schwerpunkt-Datenqualit%C3%A4t/22114-de_DE/",
+   "title": "Data Analyst mit Schwerpunkt Datenqualität",
+   "location": "Berlin",
+   "posted": "2026-09-07"
+  },
+  {
+   "id": "22272",
+   "url": "https://jobs.dkb.de/job/Werkstudent-Software-Quality-Assurance-Software-Testing-Data-Warehouse/22272-de_DE/",
+   "title": "Werkstudent Software Quality Assurance / Software Testing - Data Warehouse",
+   "location": "Berlin",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-24"
+  },
+  {
+   "id": "21985",
+   "url": "https://jobs.dkb.de/job/MLOps-Engineer/21985-de_DE/",
+   "title": "MLOps Engineer",
+   "location": "Berlin",
+   "posted": "2026-07-20"
+  },
+  {
+   "id": "22294",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Betrieb-Wohnungsunternehmen/22294-de_DE/",
+   "title": "Kundenbetreuer Betrieb Wohnungsunternehmen",
+   "location": "Berlin, Düsseldorf, Hannover, Köln, Magdeburg",
+   "contract": "BEFRISTET",
+   "posted": "2026-11-10"
+  },
+  {
+   "id": "21474",
+   "url": "https://jobs.dkb.de/job/Kundenbetreuer-Vertrieb-Soziale-Infrastruktur/21474-de_DE/",
+   "title": "Kundenbetreuer Vertrieb Soziale Infrastruktur",
+   "location": "Düsseldorf",
+   "contract": "BEFRISTET",
+   "posted": "2026-06-09"
+  },
+  {
+   "id": "22252",
+   "url": "https://jobs.dkb.de/job/Fraud-Credit-Card-Product-Manager/22252-de_DE/",
+   "title": "Fraud Credit Card Product Manager",
+   "location": "Berlin",
+   "posted": "2026-10-20"
+  }
+ ]
+}

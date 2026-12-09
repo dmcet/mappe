@@ -1,0 +1,234 @@
+{
+ "typ": "cornerstone",
+ "firma": "OHB",
+ "feed": {
+  "company": "OHB",
+  "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home?c=career-ohb&lang=de-DE",
+  "type": "cornerstone"
+ },
+ "aufgenommen": "2026-11-30",
+ "abrufe": [
+  {
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home?c=career-ohb&lang=de-DE",
+   "body": null,
+   "antwort": "<!DOCTYPE html>\r\n<html lang=\"de\">\r\n<head>\r\n<meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1.0, minimum-scale=1.0\">\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /><meta name=\"robots\" content=\"noindex\" /><link href=\"/player-career-site/1.25.6/node_modules/player-core-ui/assets/normalize.css\" id=\"player-normalize\" rel=\"stylesheet\" type=\"text/css\" /><link href=\"/player-career-site/1.25.6/node_modules/player-core-ui/assets/csod-icons.css\" id=\"player-icons\" rel=\"stylesheet\" type=\"text/css\" /><link href=\"/player-career-site/1.25.6/pages/home.styles.css\" id=\"player-page-styles\" rel=\"stylesheet\" type=\"text/css\" /><link href=\"/player-theming/1.0.13/theme.css?baseColor=%23003255\" id=\"player-theming\" rel=\"stylesheet\" type=\"text/css\" /></head>\r\n<body> \r\n<div id=\"cs-root\"></div><script type=\"text/javascript\">if(!csod.context  || !csod.context.token)  csod.context={\"corp\":\"career-ohb\",\"user\":-103,\"cultureID\":4,\"cultureName\":\"de-DE\",\"timezone\":1,\"localizationVersion\":\"63930774240\",\"package\":\"career-site\",\"page\":\"home\",\"basePath\":\"/player-career-site/1.25.6/\",\"serviceBase\":\"/\",\"applicationBase\":\"/\",\"playerBase\":\"/\",\"home\":\"/ui/home\",\"endpoints\":{\"cloud\":\"https://eu-fra.api.csod.com/\",\"api\":\"/\"},\"token\":\"TESTTOKEN\",\"debug\":false,\"log\":{\"level\":\"Warn\",\"batchSize\":5,\"service\":{\"contentSize\":1048576,\"responseTime\":2001},\"page\":{\"loadTime\":5000}},\"correlation\":\"fa1b5565-6d12-4829-bea8-52e84ae43192\",\"version\":\"1.25.6\",\"tracking\":null,\"theming\":{\"primary\":\"003255\"},\"trackerSettings\":{\"anonymizePortalName\":false,\"vendorAPIKeys\":{\"amplitude\":\"a328ec1895b18ee52643ef53449b6ecb\"}},\"isTrackerProxyEnabled\":false,\"trackWithAmplitude\":false,\"officeUser\":null};</script></body>\r\n</html>\r\n"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 1, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:37.8092831Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [{\"requisitionId\": 9101, \"postingEffectiveDate\": \"27.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Unterauftragnehmer Manager:in (m/w/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Verantwortung für die Steuerung und Betreuung von Unterauftragnehmern innerhalb komplexer Raumfahrtprogramme Sicherstellung der termin-, kosten- und qualitätsgerechten Erbringung von Lieferungen und Leistungen Durchführung von Ausschreibungen, Lieferantenauswahl sowie Vertrags- und Preisverhandlung […]\"}, {\"requisitionId\": 9030, \"postingEffectiveDate\": \"27.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Systems Engineer (m/f/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Analyzing the mission requirements related to the antennas, including Link budget Coverage analysis Trade off antenna solutions including EMC/EMI effects, antenna placement Requirements engineering for the antenna subsystem Perform RF system analyses including impact of the antenna on Navigation pe […]\"}, {\"requisitionId\": 9028, \"postingEffectiveDate\": \"27.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Senior Engineer Avionics (m/f/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Data Handling Subsystem Engineering Design, specification and development of the spacecraft Data Handling Subsystem and its constituent units, including onboard computers, telemetry acquisition units, mass memory units and related equipment Definition of subsystem architectures and technical soluti […]\"}, {\"requisitionId\": 9014, \"postingEffectiveDate\": \"27.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Fachkraft (m/w/d) Elektronikfertigung - Bestückung und Integration elektronischer Baugruppen\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Kommissionierung und Vorbereitung elektronischer Bauteile zur Sicherstellung eines reibungslosen Fertigungsprozesses, einschließlich Formen von Anschlüssen, Entgolden sowie Vorverzinnen von Bauteilen Manuelle Bestückung und Handlötung von Leiterplatten unter Einhaltung definierter Qualitäts- und Fe […]\"}, {\"requisitionId\": 9010, \"postingEffectiveDate\": \"27.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Architekt (m/w/d) Kryptographiesysteme\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Entwicklung der Systemarchitektur und des konzeptionellen Designs von Kryptogeräten unter Berücksichtigung funktionaler und sicherheitsrelevanter Anforderungen Analyse und Ableitung von Anforderungen sowie Erstellung von Subsystem- und Gerätespezifikationen für Mechanik, FPGA, Software, elektronisc […]\"}], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 2, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:38.7968051Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [{\"requisitionId\": 8783, \"postingEffectiveDate\": \"20.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"IT Systemingenieur:in (m/w/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Planung von komplexen IT-Systemen im Bodensegment zur Erfüllung von Kundenvorgaben Abstimmung mit Systemingenieuren, Teilprojektleitung, Dienstleistern und Lieferanten Detaillierte Dokumentation von IT Systemen und Prozessen Durchführung von Bestellprozessen in Zusammenarbeit mit dem Einkauf für Ha […]\"}, {\"requisitionId\": 8671, \"postingEffectiveDate\": \"20.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"QA Inspector (m/f/d)\", \"locations\": [{\"city\": \"Weßling bei München\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Support and witness Assembly, Integration and Test (AIT) activities in ISO 5 / ISO 8 cleanroom environments, including verification of the correct application of procedures and processes Perform hardware inspections and validation activities in the context of integration operations Verify test setu […]\"}, {\"requisitionId\": 8127, \"postingEffectiveDate\": \"20.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Software Architekt:in (m/w/d)\", \"locations\": [{\"city\": \"Mainz\", \"state\": \"Rheinland-Pfalz\", \"country\": \"DE\"}], \"externalDescription\": \" Verantwortung für die Gesamtarchitektur von Software-Systemen Design von Schnittstellen und Software-Architekturen Entwicklung von Unit-Tests sowie die Unterstützung bei Integrations- und Validierungstests Dokumentation für alle vorgenannten Aufgaben Mitarbeit in agilen Projekten, ggf. Koordination […]\"}, {\"requisitionId\": 7733, \"postingEffectiveDate\": \"20.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Systems Engineer Satellite Operations (m/f/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" At OHB, we take on some of the most exciting challenges in the space industry. We work across a wide spectrum of spacecraft missions — from single satellites to entire constellations, from LEO to interplanetary exploration, supporting customers in Defence, Science, and beyond. In our Spacecraft Ope […]\"}, {\"requisitionId\": 8380, \"postingEffectiveDate\": \"20.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Informationsmanager:in (m/w/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}, {\"city\": \"Weßling bei München\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Lenkung, Ablage und Wartung der gesamten Projektdokumentation und Projektinformation mittels zentraler Datenbank Erstellung von Dokumentationsstatuslisten, Dokumentreferenzlisten und deren Status Reports Zusammenstellung und Auslieferung der Projektdokumentation, Datenpakete und Status Reports für  […]\"}], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 3, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:39.8024884Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [{\"requisitionId\": 8922, \"postingEffectiveDate\": \"11.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Leiter*in CFK Fertigung IPA (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Leiten einer Produktionsabteilung Sicherstellen der Einsatzfähigkeit und optimalen Nutzung von Maschinen, Anlagen und Betriebsmitteln Sicherstellen und Einhalten von Arbeitssicherheit, Termin, Qualität und Herstellkosten Sicherstellen und Einhalten aller gültigen Normen und Regeln in den übertragen […]\"}, {\"requisitionId\": 8884, \"postingEffectiveDate\": \"11.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Techniker*in Component Testing (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Verantwortlich für die Organisation und Bereitstellung der für die Tests benötigten Peripherie Aufbau und Durchführung von komplexen statischen und dynamischen Bauteiltests in Serie und Entwicklung Unterstützung bei der Definition und Optimierung von Testabläufen Durchführung von statischen oder dy […]\"}, {\"requisitionId\": 8873, \"postingEffectiveDate\": \"11.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"System Architect (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Systemplanung Koordination Gesamtverantwortung für die Planung, Koordination und Umsetzung von Systementwicklungsprojekten – einschließlich Definition von Meilensteinen, Zeitplänen und Ressourcenanforderungen Sicherstellung, dass alle Systeme die technischen und funktionalen Anforderungen erfüllen  […]\"}, {\"requisitionId\": 8629, \"postingEffectiveDate\": \"11.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Fluggerätbauer*in / Industriemechaniker*in (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Fügen, Anpassen und Setzen von Raumfahrt-Strukturkomponenten, einschließlich Funktionsüberprüfung Bohren, Reiben, Nieten, Montieren und Verbinden, Schleifen und Kleben von diversen Bauteilen Erzeugen von Passbohrungen Montage komplexer Strukturkomponenten (Metall) Arbeiten nach Zeichnung Durchführe […]\"}, {\"requisitionId\": 8967, \"postingEffectiveDate\": \"10.11.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Entwicklungsingenieur*in  Composites Manufacturing Technologies  (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Fertigungstechnologieentwicklung und -qualifizierung mit Schwerpunkt Composite für Luft- und Raumfahrtanwendungen Technische Betreuung und Optimierung der Fertigungsprozesse in der Serienproduktion Betreuung und technische Leitung von Prozessqualifikationen Durchführung von Versuchsprogrammen, Hers […]\"}], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 4, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:40.8293249Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [{\"requisitionId\": 8261, \"postingEffectiveDate\": \"20.10.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Teamleiter:in für die Elektronik-Fertigung (m,w,d)\", \"locations\": [{\"city\": \"Weßling bei München\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Fachliche und disziplinarische Verantwortung Du führst fachlich und disziplinarisch ein Team der Elektronikfertigung mit den Schwerpunkten Leiterplattenbestückung, Elektronikintegration und Kabelbaumfertigung. Fertigungsplanung und interdisziplinäre Zusammenarbeit Du planst und steuerst den Persona […]\"}, {\"requisitionId\": 7900, \"postingEffectiveDate\": \"16.10.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Technical Product Owner Software - Space & Defence Simulation (m/f/d)\", \"locations\": [{\"city\": \"Weßling bei München\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Lead and coordinate the development of the simulator’s core modules, including: Geometry module: simulation of satellite and system-of-systems positions and orientations (LEO, GEO, etc.) at each time step Scene generation module: modelling of the observed environment, including atmospheric effects  […]\"}, {\"requisitionId\": 8898, \"postingEffectiveDate\": \"15.10.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Du erlernst in der Fachausbildung die Grundlagen der manuellen und maschinellen Werkstoffbearbeitung Du erlernst fundierte Kenntnissen und Fertigkeiten in der Herstellung, Wartung und Reparatur von Maschinen, Geräten und Produktionsanlagen sowie in der Qualitätskontrolle Du erlernst manuelle und ma […]\"}, {\"requisitionId\": 8802, \"postingEffectiveDate\": \"15.10.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Qualitätssicherer*in für US-Raumfahrtprojekte (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Qualitätssichernde Betreuung von Raumfahrt Projekten in der Entwicklungs- und Serienphase Durchführung der Produktabnahmen / Audits mit dem Kunden, Erstellung der dazu notwendigen Abnahmedokumenten Bearbeitung von QS-relevanten Vorgängen (Freigaben, Erstellung der Abweichungsberichte, etc.) Leiten  […]\"}, {\"requisitionId\": 8857, \"postingEffectiveDate\": \"15.10.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Senior EGSE Development Engineer (m/w/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Entwicklung und Industrialisierung von EGSE-Systemen für Raumfahrtprojekte Spezifikation, Design und Integration von Testsystemen und Interface-Adaptern Entwicklung von TM/TC-, Power- und Datenschnittstellen-Testequipment Erstellung von Systemarchitekturen, Anforderungen und technischer Dokumentati […]\"}], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 5, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:41.8447178Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [{\"requisitionId\": 7649, \"postingEffectiveDate\": \"18.09.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"IT Specialist (m/w/d)\", \"locations\": [{\"city\": \"Mainz\", \"state\": \"Rheinland-Pfalz\", \"country\": \"DE\"}], \"externalDescription\": \" Verantwortung des IT Customer Service am Standort Bearbeitung von 1st- und 2nd-Level Supportanfragen Behebung systemtechnischer Probleme in Zusammenarbeit mit unserem zentralen IT-Dienstleister Verwaltung von IT-Hardware (Lager, Austausch, Bestellungen, …) Einrichtung von Arbeitsplätzen inkl. Windo […]\"}, {\"requisitionId\": 6782, \"postingEffectiveDate\": \"18.09.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Project Manager Earth Observation Missions (m/f/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Leading the preparation and execution of Earth Observation mission and system proposals for ESA, EC, DLR, commercial customers etc. Leading the project team throughout the development of the project Organize and lead regular project meetings to plan and review the project progress Analyse, define a […]\"}, {\"requisitionId\": 6218, \"postingEffectiveDate\": \"18.09.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Systems Engineering Manager (m/f/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Lead a team of Systems Engineers in their respective assignments on a project Act as main focal point on technical issues to Project Managers, AIT, PA/QA, SCM and Customers Define the system requirements, coordinated with the project management Define the systems engineering processes and generate  […]\"}, {\"requisitionId\": 8742, \"postingEffectiveDate\": \"17.09.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Thermal Engineer (m/f/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Conceptual design and sizing of thermal control systems, including definition of thermal concepts, hardware requirements, budgets, and identification of critical thermal areas Development, maintenance, and correlation of thermal models, as well as execution, verification, and assessment of thermal  […]\"}, {\"requisitionId\": 8719, \"postingEffectiveDate\": \"09.09.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Head of Finance Business Unit Digital (m/w/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Verantwortung für die integrierte finanzielle Steuerung der Business Unit Digital einschließlich P L, Bilanz und Cash einschließlich Planung, Budgetierung, Forecasting und Management-Reporting Sicherstellung der Ergebnis-, Bilanz- und Cashflow-Steuerung der OHB Digital Connect GmbH einschließlich V […]\"}], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 6, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:42.8150003Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [{\"requisitionId\": 8350, \"postingEffectiveDate\": \"12.06.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"System AIT Engineer\", \"locations\": [{\"city\": \"Brno-Medlánky\", \"country\": \"CZ\"}], \"externalDescription\": \" The System AIT Engineer is responsible for the definition and implementation of the AIT plan and the specification of all Ground Support Equipment (GSE) required for AIT phases. The role coordinates all AIT aspects, including preparation of work instructions as part of integration procedures. The p […]\"}, {\"requisitionId\": 8349, \"postingEffectiveDate\": \"12.06.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Optical System Engineer\", \"locations\": [{\"city\": \"Brno-Medlánky\", \"country\": \"CZ\"}], \"externalDescription\": \" The Optical System Engineer is responsible for the development, validation, and system-level integration of optical payloads within satellite systems across the full lifecycle from proposal phase to launch. This is an onsite position, located in Brno, Czech Republic. We are primarily considering ca […]\"}, {\"requisitionId\": 8342, \"postingEffectiveDate\": \"08.06.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"People & Communications Specialist\", \"locations\": [{\"city\": \"Brno-Medlánky\", \"country\": \"CZ\"}], \"externalDescription\": \" Do you enjoy working with people, creating engaging content, and helping build a positive company culture? Are you looking for a role where no two days are the same and where you can make a real impact from day one? We are looking for a motivated and proactive People Communications Specialist to jo […]\"}, {\"requisitionId\": 8319, \"postingEffectiveDate\": \"05.06.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Qualitätssicherer*in (m/w/d)\", \"locations\": [{\"city\": \"Augsburg\", \"state\": \"Bayern\", \"country\": \"DE\"}], \"externalDescription\": \" Qualitätssichernde Betreuung von Defence Projekten in der Entwicklungs- und Serienphase Durchführung der Produktabnahmen / Audits mit dem Kunden, Erstellung der dazu notwendigen Abnahmedokumenten Bearbeitung von QS-relevanten Vorgängen (Freigaben, Erstellung der Abweichungsberichte, etc.) Leiten vo […]\"}, {\"requisitionId\": 6013, \"postingEffectiveDate\": \"10.02.2026\", \"postingExpirationDate\": \"-\", \"displayJobTitle\": \"Softwareentwickler C++/ Embedded Engineer (m/w/d)\", \"locations\": [{\"city\": \"Bremen\", \"state\": \"Bremen\", \"country\": \"DE\"}], \"externalDescription\": \" Du entwickelst Softwarelösungen unter Einsatz von C++/C/embedded C Du implementierst Software-Komponenten und Schnittstellen in einem Team Du analysierst Systemanforderungen und erstellst Softwareanforderungen inklusive Verlinkung in die Softwarearchitektur und zu den Systemanforderungen Du erstell […]\"}], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  },
+  {
+   "url": "https://eu-fra.api.csod.com/rec-job-search/external/jobs",
+   "body": "{\"careerSiteId\": 4, \"careerSitePageId\": 4, \"pageNumber\": 7, \"pageSize\": 50, \"cultureId\": 4, \"searchText\": \"\", \"cultureName\": \"de-DE\", \"states\": [], \"countryCodes\": [], \"cities\": [], \"placeID\": \"\", \"radius\": null, \"postingsWithinDays\": null, \"customFieldCheckboxKeys\": [], \"customFieldDropdowns\": [], \"customFieldRadios\": []}",
+   "antwort": "{\"status\": \"Success\", \"timestamp\": \"2026-11-30T08:01:43.6777714Z\", \"data\": {\"totalCount\": 271, \"requisitions\": [], \"filters\": [{\"filterType\": \"Country\", \"doLocalize\": true, \"items\": [{\"key\": \"de\", \"text\": \"Country.DE\", \"count\": 282}, {\"key\": \"cz\", \"text\": \"Country.CZ\", \"count\": 6}]}, {\"filterType\": \"State\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 153}, {\"key\": \"bayern\", \"text\": \"Bayern\", \"count\": 93}, {\"key\": \"rheinland-pfalz\", \"text\": \"Rheinland-Pfalz\", \"count\": 23}, {\"key\": \"baden-württemberg\", \"text\": \"Baden-Württemberg\", \"count\": 2}, {\"key\": \"sachsen\", \"text\": \"Sachsen\", \"count\": 1}]}, {\"filterType\": \"City\", \"doLocalize\": false, \"items\": [{\"key\": \"bremen\", \"text\": \"Bremen\", \"count\": 157}, {\"key\": \"augsburg\", \"text\": \"Augsburg\", \"count\": 47}, {\"key\": \"weßling bei münchen\", \"text\": \"Weßling Bei München\", \"count\": 41}, {\"key\": \"mainz\", \"text\": \"Mainz\", \"count\": 22}, {\"key\": \"brno-medlánky\", \"text\": \"Brno-Medlánky\", \"count\": 6}]}, {\"filterType\": \"DatePosted\", \"doLocalize\": true, \"items\": [{\"key\": \"WithinSevenDays\", \"text\": \"WithinSevenDays\", \"count\": 24}, {\"key\": \"WithinFifteenDays\", \"text\": \"WithinFifteenDays\", \"count\": 89}, {\"key\": \"WithinThirtyDays\", \"text\": \"WithinThirtyDays\", \"count\": 130}, {\"key\": \"Anytime\", \"text\": \"Anytime\", \"count\": 271}]}], \"customFieldFilters\": [{\"id\": \"16\", \"items\": [{\"key\": \"29\", \"count\": 239}, {\"key\": \"31\", \"count\": 17}, {\"key\": \"30\", \"count\": 9}, {\"key\": \"560\", \"count\": 4}, {\"key\": \"559\", \"count\": 1}]}, {\"id\": \"74\", \"items\": [{\"key\": \"113\", \"count\": 125}, {\"key\": \"340\", \"count\": 46}, {\"key\": \"558\", \"count\": 42}, {\"key\": \"1858\", \"count\": 15}, {\"key\": \"410\", \"count\": 10}]}, {\"id\": \"76\", \"items\": [{\"key\": \"114\", \"count\": 79}, {\"key\": \"434\", \"count\": 74}, {\"key\": \"614\", \"count\": 69}, {\"key\": \"319\", \"count\": 20}, {\"key\": \"433\", \"count\": 19}]}, {\"id\": \"118\", \"items\": [{\"key\": \"no\", \"count\": 215}, {\"key\": \"yes\", \"count\": 56}]}, {\"id\": \"119\", \"items\": [{\"key\": \"no\", \"count\": 263}, {\"key\": \"yes\", \"count\": 8}]}]}}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "9101",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9101?c=career-ohb&lang=de-DE",
+   "title": "Unterauftragnehmer Manager:in (m/w/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "9030",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9030?c=career-ohb&lang=de-DE",
+   "title": "Systems Engineer (m/f/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "9028",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9028?c=career-ohb&lang=de-DE",
+   "title": "Senior Engineer Avionics (m/f/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "9014",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9014?c=career-ohb&lang=de-DE",
+   "title": "Fachkraft (m/w/d) Elektronikfertigung - Bestückung und Integration elektronischer Baugruppen",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "9010",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9010?c=career-ohb&lang=de-DE",
+   "title": "Architekt (m/w/d) Kryptographiesysteme",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "8783",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8783?c=career-ohb&lang=de-DE",
+   "title": "IT Systemingenieur:in (m/w/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "8671",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8671?c=career-ohb&lang=de-DE",
+   "title": "QA Inspector (m/f/d)",
+   "location": "Weßling bei München, DE"
+  },
+  {
+   "id": "8127",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8127?c=career-ohb&lang=de-DE",
+   "title": "Software Architekt:in (m/w/d)",
+   "location": "Mainz, DE"
+  },
+  {
+   "id": "7733",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7733?c=career-ohb&lang=de-DE",
+   "title": "Systems Engineer Satellite Operations (m/f/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "8380",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8380?c=career-ohb&lang=de-DE",
+   "title": "Informationsmanager:in (m/w/d)",
+   "location": "Bremen, DE; Weßling bei München, DE"
+  },
+  {
+   "id": "8922",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8922?c=career-ohb&lang=de-DE",
+   "title": "Leiter*in CFK Fertigung IPA (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8884",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8884?c=career-ohb&lang=de-DE",
+   "title": "Techniker*in Component Testing (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8873",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8873?c=career-ohb&lang=de-DE",
+   "title": "System Architect (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8629",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8629?c=career-ohb&lang=de-DE",
+   "title": "Fluggerätbauer*in / Industriemechaniker*in (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8967",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8967?c=career-ohb&lang=de-DE",
+   "title": "Entwicklungsingenieur*in Composites Manufacturing Technologies (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8261",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8261?c=career-ohb&lang=de-DE",
+   "title": "Teamleiter:in für die Elektronik-Fertigung (m,w,d)",
+   "location": "Weßling bei München, DE"
+  },
+  {
+   "id": "7900",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7900?c=career-ohb&lang=de-DE",
+   "title": "Technical Product Owner Software - Space & Defence Simulation (m/f/d)",
+   "location": "Weßling bei München, DE"
+  },
+  {
+   "id": "8898",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8898?c=career-ohb&lang=de-DE",
+   "title": "Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8802",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8802?c=career-ohb&lang=de-DE",
+   "title": "Qualitätssicherer*in für US-Raumfahrtprojekte (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "8857",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8857?c=career-ohb&lang=de-DE",
+   "title": "Senior EGSE Development Engineer (m/w/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "7649",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7649?c=career-ohb&lang=de-DE",
+   "title": "IT Specialist (m/w/d)",
+   "location": "Mainz, DE"
+  },
+  {
+   "id": "6782",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/6782?c=career-ohb&lang=de-DE",
+   "title": "Project Manager Earth Observation Missions (m/f/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "6218",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/6218?c=career-ohb&lang=de-DE",
+   "title": "Systems Engineering Manager (m/f/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "8742",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8742?c=career-ohb&lang=de-DE",
+   "title": "Thermal Engineer (m/f/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "8719",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8719?c=career-ohb&lang=de-DE",
+   "title": "Head of Finance Business Unit Digital (m/w/d)",
+   "location": "Bremen, DE"
+  },
+  {
+   "id": "8350",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8350?c=career-ohb&lang=de-DE",
+   "title": "System AIT Engineer",
+   "location": "Brno-Medlánky, CZ"
+  },
+  {
+   "id": "8349",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8349?c=career-ohb&lang=de-DE",
+   "title": "Optical System Engineer",
+   "location": "Brno-Medlánky, CZ"
+  },
+  {
+   "id": "8342",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8342?c=career-ohb&lang=de-DE",
+   "title": "People & Communications Specialist",
+   "location": "Brno-Medlánky, CZ"
+  },
+  {
+   "id": "8319",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8319?c=career-ohb&lang=de-DE",
+   "title": "Qualitätssicherer*in (m/w/d)",
+   "location": "Augsburg, DE"
+  },
+  {
+   "id": "6013",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/6013?c=career-ohb&lang=de-DE",
+   "title": "Softwareentwickler C++/ Embedded Engineer (m/w/d)",
+   "location": "Bremen, DE"
+  }
+ ]
+}

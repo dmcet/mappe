@@ -1,0 +1,44 @@
+{
+ "typ": "hrxml",
+ "firma": "Stadt Nürnberg",
+ "feed": {
+  "company": "Stadt Nürnberg",
+  "url": "https://online-service.nuernberg.de/jobs/details/search/",
+  "type": "hrxml",
+  "param": {
+   "kanal": "12"
+  }
+ },
+ "aufgenommen": "2026-11-29",
+ "abrufe": [
+  {
+   "url": "https://online-service.nuernberg.de/jobs/details/search/?data=%7B%22SearchParameters%22%3A%20%7B%22FirstItem%22%3A%201%2C%20%22CountItem%22%3A%20500%7D%2C%20%22SearchCriteria%22%3A%20%5B%7B%22CriterionName%22%3A%20%22PublicationChannel.Code%22%2C%20%22CriterionValue%22%3A%20%5B%2212%22%5D%7D%5D%2C%20%22LanguageCode%22%3A%20%22DE%22%7D",
+   "body": null,
+   "antwort": "{\"LanguageCode\": \"DE\", \"SearchResult\": {\"SearchResultCount\": 27, \"SearchResultCountAll\": 27, \"SearchResultItems\": [{\"MatchedObjectId\": \"8594\", \"MatchedObjectDescriptor\": {\"ID\": \"8594\", \"PositionID\": \"J000008594\", \"PositionTitle\": \"Lehrkräfte (w/m/d) für den kommunalen Schuldienst - berufliche Schulen der Stadt Nürnberg\", \"PublicationCode\": \"ab0dff0664b60fb9ab8b6694604ac0a1\", \"PositionURI\": \"https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=8594\", \"PositionShortURI\": \"index.php?ac=jobad&id=8594\", \"ApplyURI\": [\"https://online-service.nuernberg.de/jobs/index.php?ac=application&jobad_id=8594\"], \"PublicationLanguage\": {\"Code\": \"1\"}, \"PublicationChannel\": [{\"Id\": 12, \"StartDate\": \"2025-11-17\", \"EndDate\": \"2026-12-31\"}], \"PublicationEndDate\": \"2026-12-31\", \"PositionIndustry\": [], \"JobCategory\": [{\"Code\": \"92\", \"Name\": \"Lehrkraft Berufliche Schulen\"}], \"CareerLevel\": [{\"Code\": \"1\", \"Name\": \"Direkteinstieg allgemein\"}], \"TargetGroup\": [], \"PositionSchedule\": [{\"Code\": \"4\", \"Name\": \"Voll- oder Teilzeit\"}], \"PositionOfferingType\": [{\"Code\": \"3\", \"Name\": \"Unbefristet oder Befristet\"}], \"ParentOrganization\": \"10\", \"ParentOrganizationName\": \"Stadt Nürnberg\", \"PositionLocation\": [{\"Continent\": \"1\", \"ContinentName\": \"Europa\", \"Country\": \"46\", \"CountryName\": \"Deutschland\", \"CountryCode\": \"DE\", \"City\": \"22\", \"CityName\": \"Nürnberg\", \"PostalCode\": \"90491\", \"StreetName\": \"Äußere Bayreuther Straße\", \"BuildingNumber\": \"8\", \"Longitude\": 11.1161545, \"Latitude\": 49.4818328}], \"Organization\": \"40\", \"OrganizationName\": [\"Amt für Berufliche Schulen\"], \"LogoURI\": [\"\"], \"Payment\": \"BGr. A 13/14 BayBesG bzw. EGr. 13 TVöD\", \"PublicationStartDate\": \"2025-11-17\"}, \"RelevanceScore\": 0, \"RelevanceRank\": 1}, {\"MatchedObjectId\": \"6535\", \"MatchedObjectDescriptor\": {\"ID\": \"6535\", \"PositionID\": \"J000006535\", \"PositionTitle\": \"Pflegefachkraft (w/m/d)\", \"PublicationCode\": \"22bece053315dcb8f2b2bdd198608ffd\", \"PositionURI\": \"https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=6535\", \"PositionShortURI\": \"index.php?ac=jobad&id=6535\", \"ApplyURI\": [\"https://online-service.nuernberg.de/jobs/index.php?ac=application&jobad_id=6535\"], \"PublicationLanguage\": {\"Code\": \"1\"}, \"PublicationChannel\": [{\"Id\": 2, \"StartDate\": \"2026-08-12\", \"EndDate\": \"2026-12-31\"}, {\"Id\": 12, \"StartDate\": \"2026-07-02\", \"EndDate\": \"2026-12-31\"}, {\"Id\": 90, \"StartDate\": \"2026-08-12\", \"EndDate\": \"2026-12-31\"}], \"PublicationEndDate\": \"2026-12-31\", \"PositionIndustry\": [], \"JobCategory\": [{\"Code\": \"90\", \"Name\": \"Pflege\"}], \"CareerLevel\": [{\"Code\": \"1\", \"Name\": \"Direkteinstieg allgemein\"}], \"TargetGroup\": [], \"PositionSchedule\": [{\"Code\": \"4\", \"Name\": \"Voll- oder Teilzeit\"}], \"PositionOfferingType\": [{\"Code\": \"2\", \"Name\": \"Unbefristet\"}], \"ParentOrganization\": \"10\", \"ParentOrganizationName\": \"Stadt Nürnberg\", \"PositionLocation\": [{\"Continent\": \"1\", \"ContinentName\": \"Europa\", \"Country\": \"46\", \"CountryName\": \"Deutschland\", \"CountryCode\": \"DE\", \"CountrySubDivision\": \"4602\", \"CountrySubDivisionName\": \"Bayern\", \"City\": \"22\", \"CityName\": \"Nürnberg\", \"PostalCode\": \"90480\", \"StreetName\": \"Regensburger Straße 388\", \"Longitude\": 11.1274207, \"Latitude\": 49.4338792}], \"Organization\": \"117\", \"OrganizationName\": [\"NürnbergStift\"], \"LogoURI\": [\"\"], \"Payment\": \"EGr. P7 TVöD\", \"PublicationStartDate\": \"2026-07-02\"}, \"RelevanceScore\": 0, \"RelevanceRank\": 2}, {\"MatchedObjectId\": \"10626\", \"MatchedObjectDescriptor\": {\"ID\": \"10626\", \"PositionID\": \"J000010626\", \"PositionTitle\": \"Duales Studium Bauingenieurwesen (B. Eng.) Straßen-, Brücken- und Wasserbau\", \"PublicationCode\": \"5f1dca7b753b5646b86fa0e54bf01424\", \"PositionURI\": \"https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=10626\", \"PositionShortURI\": \"index.php?ac=jobad&id=10626\", \"ApplyURI\": [\"https://online-service.nuernberg.de/jobs/index.php?ac=application&jobad_id=10626\"], \"PublicationLanguage\": {\"Code\": \"1\"}, \"PublicationChannel\": [{\"Id\": 2, \"StartDate\": \"2026-10-15\", \"EndDate\": \"2027-01-06\"}, {\"Id\": 8, \"StartDate\": \"2026-10-15\", \"EndDate\": \"2027-01-06\"}, {\"Id\": 12, \"StartDate\": \"2026-10-15\", \"EndDate\": \"2027-01-06\"}], \"PublicationEndDate\": \"2027-01-06\", \"PositionIndustry\": [], \"JobCategory\": [{\"Code\": \"45\", \"Name\": \"Bau - Tiefbau\"}], \"CareerLevel\": [{\"Code\": \"3\", \"Name\": \"Ausbildungsangebote\"}, {\"Code\": \"12\", \"Name\": \"Duales Studium\"}], \"TargetGroup\": [], \"PositionSchedule\": [{\"Code\": \"1\", \"Name\": \"Vollzeit\"}], \"PositionOfferingType\": [{\"Code\": \"1\", \"Name\": \"Befristet\"}], \"ParentOrganization\": \"10\", \"ParentOrganizationName\": \"Stadt Nürnberg\", \"PositionLocation\": [{\"Continent\": \"1\", \"ContinentName\": \"Europa\", \"Country\": \"46\", \"CountryName\": \"Deutschland\", \"CountryCode\": \"DE\", \"CountrySubDivision\": \"4602\", \"CountrySubDivisionName\": \"Bayern\", \"City\": \"22\", \"CityName\": \"Nürnberg\", \"PostalCode\": \"90489\", \"StreetName\": \"Sulzbacher Straße\", \"BuildingNumber\": \"2-6\", \"Longitude\": 11.0590508, \"Latitude\": 49.4121699}], \"Organization\": \"37\", \"OrganizationName\": [\"Servicebetrieb Öffentlicher Raum Nürnberg\"], \"LogoURI\": [\"\"], \"Payment\": \"1.550,00 Euro\", \"PublicationStartDate\": \"2026-10-15\"}, \"RelevanceScore\": 0, \"RelevanceRank\": 3}], \"UserArea\": {\"ExecutionError\": 0}}}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "8594",
+   "url": "https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=8594",
+   "title": "Lehrkräfte (w/m/d) für den kommunalen Schuldienst - berufliche Schulen der Stadt Nürnberg",
+   "location": "Nürnberg",
+   "posted": "2025-11-17"
+  },
+  {
+   "id": "6535",
+   "url": "https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=6535",
+   "title": "Pflegefachkraft (w/m/d)",
+   "location": "Nürnberg",
+   "posted": "2026-08-12"
+  },
+  {
+   "id": "10626",
+   "url": "https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=10626",
+   "title": "Duales Studium Bauingenieurwesen (B. Eng.) Straßen-, Brücken- und Wasserbau",
+   "location": "Nürnberg",
+   "contract": "BEFRISTET",
+   "posted": "2026-10-15"
+  }
+ ]
+}

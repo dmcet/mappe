@@ -38,14 +38,16 @@ packages = ["mappe"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-extend-exclude = ["docs"]
+# feeds/leser is generated (see mappe/search/feeds/__init__.py): never edited or reformatted here.
+extend-exclude = ["docs", "mappe/search/feeds/leser"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
 
 [tool.coverage.run]
 source = ["mappe"]
-omit = ["mappe/migrations/*"]
+# feeds/leser is generated; tests/test_feeds.py replays a recorded response for every reader.
+omit = ["mappe/migrations/*", "mappe/search/feeds/leser/*"]
 
 [tool.coverage.report]
 skip_empty = true
