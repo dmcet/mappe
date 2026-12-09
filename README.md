@@ -7,7 +7,7 @@
 Named after the *Bewerbungsmappe*, the German application folder.
 
 A local web app that turns your master CV and a job listing into a tailored, ATS-friendly CV
-and cover letter (PDF) for IT jobs in the German market. Claude does the reasoning (reading,
+and cover letter (PDF) for jobs in the German market, in IT or any other field. Claude does the reasoning (reading,
 assessing, writing, reviewing); deterministic Python does everything else (fetching, skill
 matching, fact checks, ATS checks, rendering). Every statement in the generated documents is
 traced back to your CV.

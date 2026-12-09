@@ -2,7 +2,7 @@
 
 ### What is it?
 - A local, single-user web application that produces tailored, ATS-friendly application documents (CV and optional cover letter)
-- Focused on IT jobs in the German market
+- For jobs in the German market, in any field (it started with IT; prompts and search make no assumption about the occupation)
 - Architecture and technology decisions: see [architecture.md](architecture.md)
 
 ### Technical requirements
@@ -101,7 +101,7 @@ Multiple links result in **separate runs**, one per listing, each with its own s
      1. **Fact check (Python):** every bullet references valid source IDs; every number, date and skill in the output exists in the source CV. Violations go straight back to the author.
      2. **Render (Python):** content → Typst → PDF
      3. **ATS check (mostly Python, on the extracted PDF text):** parseability (reading order, contact details and section headings found), keyword coverage of required skills, checklist rules (bullets per role, dates present, keyword frequency limits). Claude only judges what Python can't (e.g. whether keywords are used naturally).
-     4. **Recruiter review (Claude):** simulates a German tech recruiter and scores the CV against a fixed rubric (criteria scored 1–5). Criterion: would the applicant be invited to a first round?
+     4. **Recruiter review (Claude):** simulates a recruiter in Germany who hires for the listing's field and scores the CV against a fixed rubric (criteria scored 1–5). Criterion: would the applicant be invited to a first round?
    - If any check fails or the rubric score is below the threshold, the concrete feedback goes back to the author for a rework
    - **Max. 4 iterations**; stop early when all checks pass, or when the score didn't improve for 2 iterations. The best-scoring version that passes the fact check is kept.
    - All iterations (content, PDF, reports) are stored as intermediates

@@ -1,7 +1,7 @@
 [project]
 name = "mappe"
 version = "0.1.0"
-description = "Local web app that tailors ATS-friendly CVs and cover letters for IT jobs in Germany"
+description = "Local web app that tailors ATS-friendly CVs and cover letters for jobs in Germany"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
