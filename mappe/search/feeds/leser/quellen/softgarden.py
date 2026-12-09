@@ -27,10 +27,39 @@ def parse_softgarden(payload: dict, feed: dict, base_url: str) -> list[dict]:
     return out
 
 
+def parse_jobfeed(payload: dict, feed: dict) -> list[dict]:
+    """schema.org-DataFeed mit JobPostings (softgarden-Karriereseiten auf eigener Domain: /jobs.feed.json)."""
+    out = []
+    for el in payload.get("dataFeedElement") or []:
+        j = el.get("item") or el
+        title = " ".join(html.unescape(j.get("title") or "").split())
+        if not title or not j.get("url"):
+            continue
+        orte = j.get("jobLocation") or []
+        orte = orte if isinstance(orte, list) else [orte]
+        where = ", ".join(dict.fromkeys(a.get("addressLocality") for a in ((o or {}).get("address") or {} for o in orte)
+                                        if isinstance(a, dict) and a.get("addressLocality")))
+        tele = "TELECOMMUTE" in str(j.get("jobLocationType") or "").upper()
+        art = " ".join(j.get("employmentType") if isinstance(j.get("employmentType"), list) else [str(j.get("employmentType") or "")])
+        kennung = j.get("identifier")
+        kennung = kennung.get("value") if isinstance(kennung, dict) else kennung
+        h = _feed_hit(feed, "softgarden", id=str(kennung or j["url"]),
+                      url=j["url"], title=title, location=where, remote="remote" if tele else _remote_from_location(where),
+                      posted=str(parse_day(j.get("datePosted")) or ""))
+        h["kind_exclude"] = ("Teilzeit" if re.fullmatch(r"\s*PART_TIME\s*", art) else
+                             _kind_from(art.replace("INTERN", "intern").replace("TEMPORARY", "")))
+        out.append(h)
+    return out
+
+
 def fetch_softgarden(feed: dict) -> list[dict]:
-    """softgarden-Karriereseite: dieselbe Abfrage wie das Listen-Widget der Seite. feed_param braucht
-    userId, projectId und pageId (stehen in der Abfrage des Widgets)."""
+    """softgarden-Karriereseite. Mit feed_param (userId, projectId, pageId aus der Abfrage des Listen-Widgets):
+    dieselbe Abfrage wie das Widget. Ohne: der öffentliche Stellen-Feed /jobs.feed.json der Karriereseite
+    (Karriereseiten auf eigener Domain, z. B. karriere.firma.de)."""
     p = feed.get("param") or {}
+    if not p.get("userId"):
+        u = urllib.parse.urlparse(feed["url"])
+        return parse_jobfeed(netz.get_json(f"{u.scheme or 'https'}://{u.netloc}/jobs.feed.json"), feed)
     body = {"userId": p.get("userId"), "projectId": p.get("projectId"), "pageId": p.get("pageId"), "locale": "de",
             "listState": {"search": "", "disableSearchInDescription": False,
                           "location": {"osmLocation": "", "range": 25, "coords": []},

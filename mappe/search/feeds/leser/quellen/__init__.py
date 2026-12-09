@@ -10,6 +10,7 @@ from __future__ import annotations
 import importlib
 import html
 import json
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -20,6 +21,7 @@ from ..basis import BERUF, GENDER, Zeile, _param, fetch_seiten
 from .aok import parse_aok
 from .bite import fetch_bite
 from .cornerstone import fetch_cornerstone
+from .concludis import fetch_concludis, parse_concludis
 from .dvinci import parse_dvinci
 from .elastic import fetch_elastic
 from .greenhouse import greenhouse_board, parse_greenhouse
@@ -64,6 +66,8 @@ def detect_feed_type(url: str) -> str | None:
         return "workday"
     if "smartrecruiters.com" in host:
         return "smartrecruiters"
+    if "/prj/lst/" in path:
+        return "concludis"
     if "dvinci" in host or path.endswith("jobpublication/list.json"):
         return "dvinci"
     if path.rstrip("/").endswith("/api/offers") or "recruitee.com" in host:
@@ -144,8 +148,12 @@ def _personio(feed: dict) -> list[dict]:
 
 
 def _dvinci(feed: dict) -> list[dict]:
+    """Ohne Portal: die Liste des ganzen Kontos. Mit Portal (/portal/NAME/… oder Karriereseite /de/p/NAME/…):
+    nur dessen Liste; manche Konten liefern ohne Portal einen Fehler (HTTP 422)."""
     u = urllib.parse.urlparse(feed["url"])
-    return parse_dvinci(netz.get_json(f"https://{u.netloc}/jobPublication/list.json"), feed)
+    portal = re.search(r"/(?:portal|(?:[a-z]{2}/)?p)/([\w-]+)", u.path)
+    pfad = f"/portal/{portal.group(1)}" if portal else ""
+    return parse_dvinci(netz.get_json(f"https://{u.netloc}{pfad}/jobPublication/list.json"), feed)
 
 
 def _greenhouse(feed: dict) -> list[dict]:
@@ -181,7 +189,10 @@ def _browser(feed: dict) -> list[dict]:
         browser = importlib.import_module("sammler.browser")  # nur mit Playwright vorhanden (Sammellauf)
     except ImportError as e:
         raise RuntimeError(f"Browser-Abruf nicht möglich: {e}") from e
-    return parse_links(browser.render(feed["url"]), feed, feed["url"], feed.get("muster"), "browser")
+    text = browser.render(feed["url"])
+    if "cJobboard.openJob" in text:  # eingebettetes concludis-Portal: Stellen stehen in onclick, nicht in Links
+        return [dict(h, source="feed:browser", query="Firmen-Feed browser") for h in parse_concludis(text, feed)]
+    return parse_links(text, feed, feed["url"], feed.get("muster"), "browser")
 
 
 # Typ -> Abruf(feed). Die Reihenfolge ist ohne Bedeutung; tests/test_antworten.py prüft, dass jeder Typ eine Aufnahme hat.
@@ -190,6 +201,7 @@ LESER = {
     "workday": fetch_workday,
     "smartrecruiters": fetch_smartrecruiters,
     "dvinci": _dvinci,
+    "concludis": fetch_concludis,
     "recruitee": lambda feed: parse_recruitee(netz.get_json(feed["url"]), feed),
     "rss": lambda feed: parse_rss(netz.get_text(feed["url"]), feed),
     "greenhouse": _greenhouse,

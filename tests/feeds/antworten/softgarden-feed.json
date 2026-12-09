@@ -1,0 +1,37 @@
+{
+ "typ": "softgarden",
+ "firma": "HIT Handelsgruppe",
+ "feed": {
+  "company": "HIT Handelsgruppe",
+  "url": "https://karriere.hit.de/",
+  "type": "softgarden"
+ },
+ "aufgenommen": "2026-12-09",
+ "abrufe": [
+  {
+   "url": "https://karriere.hit.de/jobs.feed.json",
+   "body": null,
+   "antwort": "{\"meta\": {\"llms\": \"https://karriere.hit.de/llms.txt\", \"source\": \"https://karriere.hit.de/\", \"schema\": \"https://schema.org/JobPosting\"}, \"@context\": \"https://schema.org\", \"@type\": \"DataFeed\", \"name\": \"Active job ads\", \"dateModified\": \"2026-12-09T20:41:34.824Z\", \"numberOfItems\": 807, \"dataFeedElement\": [{\"@type\": \"DataFeedItem\", \"dateModified\": \"2026-12-07T06:45:23.000Z\", \"item\": {\"@type\": \"JobPosting\", \"title\": \"Mitarbeiter (w/m/d) Obst & Gemüse\", \"url\": \"https://karriere.hit.de/jobs/14059749/Mitarbeiter-w-m-d-Obst-Gem%C3%BCse/\", \"datePosted\": \"2026-11-29T15:05:11.238+01:00\", \"identifier\": {\"name\": \"HIT - Markt\", \"@type\": \"PropertyValue\", \"value\": 14059749}, \"description\": \"<b>Hier zeigst du, was du drauf hast:</b>\\n<div class=\\\"section-content__body\\\">\\n<ul>\\n<li>Bunte Vielfalt und saftige Farben erwarten unsere Kunden in unserem Obst- und Gemüse-Bereich, denn hier trägt deine Arbeit Früchte: Von frischen Kräutern bis zur Wurzelknolle kennst du das Angebot genau und beantw […]\", \"employmentType\": \"OTHER\", \"hiringOrganization\": {\"@id\": \"https://karriere.hit.de\", \"url\": \"https://karriere.hit.de\", \"name\": \"HIT - Markt\", \"@type\": \"Organization\", \"sameAs\": \"https://karriere.hit.de\", \"aggregateRating\": {\"bestRating\": 5, \"ratingCount\": 1641, \"ratingValue\": 4.11, \"worstRating\": 1}, \"logo\": \"https://pcw-cdn.softgarden.de/uploads/dohle/de/widget/header/design/image_js2mvkd742isq?timestamp=1596011551659\"}, \"jobLocation\": {\"@type\": \"Place\"}}}, {\"@type\": \"DataFeedItem\", \"dateModified\": \"2026-12-07T06:45:23.000Z\", \"item\": {\"@type\": \"JobPosting\", \"title\": \"Verkäufer/ Kundenberater/ Quereinsteiger (w/m/d) in Lüdenscheid\", \"url\": \"https://karriere.hit.de/jobs/14081400/Verk%C3%A4ufer-Kundenberater-Quereinsteiger-w-m-d-in-L%C3%BCdenscheid/\", \"datePosted\": \"2026-11-29T15:05:10.602+01:00\", \"identifier\": {\"name\": \"HIT - Markt\", \"@type\": \"PropertyValue\", \"value\": 14081400}, \"description\": \"<b>Hier zeigst du, was du drauf hast:</b>\\n<div class=\\\"section-content__body\\\">\\n<ul>\\n<li>Unsere Kunden betreten einen unserer HIT-Märkte und sehen – eine riesige Auswahl frischer Lebensmittel und dein strahlendes Lächeln: Denn du bist im Markt stets zur Stelle, wenn sie eine Frage haben, du berätst ko […]\", \"employmentType\": \"OTHER\", \"hiringOrganization\": {\"@id\": \"https://karriere.hit.de\", \"url\": \"https://karriere.hit.de\", \"name\": \"HIT - Markt\", \"@type\": \"Organization\", \"sameAs\": \"https://karriere.hit.de\", \"aggregateRating\": {\"bestRating\": 5, \"ratingCount\": 1641, \"ratingValue\": 4.11, \"worstRating\": 1}, \"logo\": \"https://pcw-cdn.softgarden.de/uploads/dohle/de/widget/header/design/image_js2mvkd742isq?timestamp=1596011551659\"}, \"jobLocation\": {\"@type\": \"Place\"}}}, {\"@type\": \"DataFeedItem\", \"dateModified\": \"2026-12-07T06:45:23.000Z\", \"item\": {\"@type\": \"JobPosting\", \"title\": \"Mitarbeiter (w/m/d) Getränkemarkt\", \"url\": \"https://karriere.hit.de/jobs/7385570/Mitarbeiter-w-m-d-Getr%C3%A4nkemarkt/\", \"datePosted\": \"2026-11-29T15:05:26.358+01:00\", \"identifier\": {\"name\": \"HIT - Markt\", \"@type\": \"PropertyValue\", \"value\": 7385570}, \"description\": \"<b>Hier zeigst du, was du drauf hast:</b>\\n<div class=\\\"section-content__body\\\">\\n<ul>\\n<li>Prickelnde Einkaufserlebnisse erwarten unsere Kunden in unserem Getränkemarkt, denn hier sprudelst du nur so vor Begeisterung, berätst unsere Kunden mit Leidenschaft und hast immer eine gute Empfehlung parat.</li> […]\", \"employmentType\": \"TEMPORARY\", \"hiringOrganization\": {\"@id\": \"https://karriere.hit.de\", \"url\": \"https://karriere.hit.de\", \"name\": \"HIT - Markt\", \"@type\": \"Organization\", \"sameAs\": \"https://karriere.hit.de\", \"aggregateRating\": {\"bestRating\": 5, \"ratingCount\": 1641, \"ratingValue\": 4.11, \"worstRating\": 1}, \"logo\": \"https://pcw-cdn.softgarden.de/uploads/dohle/de/widget/header/design/image_js2mvkd742isq?timestamp=1596011551659\"}, \"jobLocation\": {\"@type\": \"Place\"}}}]}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "14059749",
+   "url": "https://karriere.hit.de/jobs/14059749/Mitarbeiter-w-m-d-Obst-Gem%C3%BCse/",
+   "title": "Mitarbeiter (w/m/d) Obst & Gemüse",
+   "posted": "2026-11-29"
+  },
+  {
+   "id": "14081400",
+   "url": "https://karriere.hit.de/jobs/14081400/Verk%C3%A4ufer-Kundenberater-Quereinsteiger-w-m-d-in-L%C3%BCdenscheid/",
+   "title": "Verkäufer/ Kundenberater/ Quereinsteiger (w/m/d) in Lüdenscheid",
+   "posted": "2026-11-29"
+  },
+  {
+   "id": "7385570",
+   "url": "https://karriere.hit.de/jobs/7385570/Mitarbeiter-w-m-d-Getr%C3%A4nkemarkt/",
+   "title": "Mitarbeiter (w/m/d) Getränkemarkt",
+   "posted": "2026-11-29"
+  }
+ ]
+}
