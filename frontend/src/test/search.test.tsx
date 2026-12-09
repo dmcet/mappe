@@ -1,8 +1,9 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { LiveContext } from "../live";
 import {
   ExportButtons,
+  FeedIndexNote,
   RoleSuggestions,
   TitleChips,
   initialForm,
@@ -212,6 +213,45 @@ describe("search page", () => {
     expect(screen.getByText("Searching jobs · 1/2 sources · 12 listings")).toBeInTheDocument();
     expect(screen.getByText("12 listings")).toBeInTheDocument();
     expect(screen.getByText("searching…")).toBeInTheDocument();
+  });
+});
+
+describe("company career pages index", () => {
+  const index = {
+    running: false,
+    progress: null,
+    feeds: 900,
+    failing: 1,
+    listings: 31204,
+    employers: 870,
+    updated_at: "2026-12-09T08:00:00",
+    stale: false,
+    errors: [{ company: "Acme", kind: "html", error: "HTTP Error 404", at: "2026-12-09T08:00:00" }],
+  };
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("shows how current the index is and starts a refresh", async () => {
+    const fetch = vi.fn(async () => new Response(JSON.stringify(index), { status: 200 }));
+    vi.stubGlobal("fetch", fetch);
+    render(<FeedIndexNote />);
+    expect(await screen.findByText(/31,204 listings from 870 employers/)).toBeInTheDocument();
+    expect(screen.getByText("1 could not be read")).toBeInTheDocument();
+    expect(screen.getByText("Acme: HTTP Error 404")).toBeInTheDocument();
+    fireEvent.click(screen.getByText("Refresh company sources"));
+    await waitFor(() =>
+      expect(fetch).toHaveBeenCalledWith("/api/search/feeds/refresh", expect.objectContaining({ method: "POST" })),
+    );
+  });
+
+  it("explains an empty index and locks the button while pages are read", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => new Response(JSON.stringify({ ...index, feeds: 0, running: true, errors: [] }), { status: 200 })),
+    );
+    render(<FeedIndexNote />);
+    expect(await screen.findByText(/not read yet/)).toBeInTheDocument();
+    expect(screen.getByText(/Reading them now/)).toBeInTheDocument();
+    expect(screen.getByText("Refresh company sources").closest("button")).toBeDisabled();
   });
 });
 

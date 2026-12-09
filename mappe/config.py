@@ -31,6 +31,7 @@ class ReviewConfig:
 class SearchConfig:
     sources: tuple[str, ...] = (
         "ba",
+        "companies",
         "bund",
         "interamt",
         "niedersachsen",
@@ -54,6 +55,16 @@ class SearchConfig:
 
 
 @dataclass(frozen=True)
+class FeedsConfig:
+    """The local index of employers' career pages ([search.feeds]). No Claude calls."""
+
+    refresh_hours: float = 24.0  # a search starts a refresh when the index is older
+    concurrency: int = 8  # feeds read at the same time (one per host)
+    timeout_seconds: float = 60.0  # per feed, all its pages
+    keep_days: int = 14  # listings of a feed that keeps failing are dropped after this
+
+
+@dataclass(frozen=True)
 class FetchConfig:
     timeout_seconds: float = 30.0  # download and text extraction together
     max_mb: float = 5.0  # larger pages are not listings
@@ -68,6 +79,7 @@ class Settings:
     llm_steps: dict[str, StepLLMConfig] = field(default_factory=dict)
     search: SearchConfig = field(default_factory=SearchConfig)
     fetch: FetchConfig = field(default_factory=FetchConfig)
+    feeds: FeedsConfig = field(default_factory=FeedsConfig)
     demo: bool = False  # canned Claude responses, no API calls (APP_DEMO=1)
     demo_delay_s: float = 0.0  # pause per demo "Claude call" (APP_DEMO_DELAY), to see the status
     search_only: bool = False  # job search only: no applications are built (APP_SEARCH_ONLY=1)
@@ -105,6 +117,7 @@ def load_settings(path: Path | None = None) -> Settings:
     }
 
     search_raw = dict(raw.get("search", {}))
+    feeds_raw = search_raw.pop("feeds", {})
     if "sources" in search_raw:
         search_raw["sources"] = tuple(search_raw["sources"])
 
@@ -116,6 +129,7 @@ def load_settings(path: Path | None = None) -> Settings:
         llm_steps=llm_steps,
         search=SearchConfig(**search_raw),
         fetch=FetchConfig(**raw.get("fetch", {})),
+        feeds=FeedsConfig(**feeds_raw),
         demo=_flag("APP_DEMO"),
         demo_delay_s=float(os.environ.get("APP_DEMO_DELAY", "0") or 0),
         search_only=_flag("APP_SEARCH_ONLY"),

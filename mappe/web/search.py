@@ -12,6 +12,7 @@ from mappe.config import get_settings
 from mappe.db import CV, JobHitRecord, SavedSearch, Search, SearchResult
 from mappe.domain.models import ParsedCV, Requirement
 from mappe.runner import activity
+from mappe.search.feeds import index
 from mappe.search.models import JobHit
 from mappe.search.queries import looks_technical, suggest_titles
 from mappe.search.service import (
@@ -112,6 +113,8 @@ async def _run(
     if not query.titles:
         raise HTTPException(400, "Enter at least one job title to search for")
     keys = sources if sources is not None else default_sources(settings, looks_technical(parsed))
+    if "companies" in keys:  # searched from the local index; refresh it in the background
+        index.get_indexer().ensure_fresh(session)
     unknown = [k for k in keys if k not in SOURCES]
     if unknown or not keys:
         raise HTTPException(400, f"Unknown sources: {unknown}" if unknown else "Choose a source")
@@ -210,6 +213,24 @@ def apply_hits(
         session.add(record)
     session.commit()
     return [run_summary(r) for r in runs]
+
+
+# --- the index of employers' career pages ------------------------------------------------
+
+
+@router.get("/search/feeds")
+def feed_index(session: SessionDep) -> dict:
+    """How current the index is, and which feeds failed at their last attempt."""
+    return index.get_indexer().summary(session)
+
+
+@router.post("/search/feeds/refresh", status_code=202)
+async def refresh_feed_index(session: SessionDep) -> dict:
+    """Read every career page again, in the background. Async: the task needs the loop."""
+    indexer = index.get_indexer()
+    if not indexer.start():
+        raise HTTPException(409, "The career pages are being read already")
+    return indexer.summary(session)
 
 
 # --- saved searches ---------------------------------------------------------------------

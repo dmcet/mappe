@@ -34,7 +34,8 @@ mappe/
   mail/       application email (body, .eml draft); handed to the mail app, never sent
   fetch/      listing fetch: HTTP → JSON-LD → main text → paste fallback
   search/     job APIs (sources/), queries, dedupe, rank, semantic; no Claude calls
-              feeds/: generated job source list and readers (German), see "Core rules"
+              feeds/: generated job source list and readers (German), see "Core rules";
+              feeds/index.py: background index of employers' career pages (source "companies")
   migrations/ Alembic (versions/000N_*.py), run automatically at startup
 prompts/      one Markdown prompt per Claude step (name = step name)
 frontend/src/ pages/, pages/run/, components/, api.ts, types.ts, live.tsx (SSE)
@@ -79,7 +80,8 @@ Python; Claude is only used for reasoning workloads").
   `mappe/search/feeds/leser/` and `tests/feeds/antworten/` are maintained outside this
   repository and arrive in automatic pull requests; the next one overwrites any change. They
   are excluded from ruff and coverage; `tests/test_feeds.py` replays a recorded response for
-  every reader. Mappe's own code around them (`search/sources/portals.py`) follows all rules.
+  every reader. Mappe's own code around them (`search/sources/portals.py`,
+  `search/sources/companies.py`, `search/feeds/index.py`) follows all rules.
 - **Demo mode** (`APP_DEMO=1`): every Claude step needs a canned answer in `llm/demo.py`,
   and job search uses `search/samples/*.json`. Add both when adding a step or a source.
 - Schema changes need a new Alembic migration in `mappe/migrations/versions/`.
