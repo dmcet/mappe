@@ -13,6 +13,7 @@ from dataclasses import asdict, dataclass, field
 
 # Human-readable names for steps and Claude calls.
 LABELS = {
+    "convert_cv": "Transcribing your PDF",
     "parse_cv": "Reading your CV",
     "suggest_roles": "Suggesting other roles",
     "parse_listing": "Reading the job listing",

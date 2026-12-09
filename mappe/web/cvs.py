@@ -2,14 +2,18 @@
 
 from __future__ import annotations
 
+import shutil
 from dataclasses import asdict
 from datetime import UTC, datetime
 
 from fastapi import APIRouter, HTTPException, Query, Request
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 from sqlmodel import Session, select
 
 from mappe.checks.completeness import check_cv
+from mappe.checks.conversion import PdfRejected, read_pdf
+from mappe.config import get_settings
 from mappe.db import CV, Run, SavedSearch, Search
 from mappe.domain.models import ParsedCV
 from mappe.domain.summary import summarize
@@ -18,6 +22,7 @@ from mappe.search.service import delete_saved, delete_search
 from mappe.web.deps import SessionDep, engine_of, remove_run
 
 router = APIRouter(prefix="/api/cvs")
+PDF_NAME = "source.pdf"
 
 # Fields the user can fill in directly; everything else is fixed by editing the Markdown.
 QUICK_FIELDS: dict[str, str] = {
@@ -64,6 +69,7 @@ def cv_summary(cv: CV, runs: int = 0) -> dict:
         "warnings": len(cv.warnings or []),
         "runs": runs,
         "roles_status": cv.roles_status,
+        "has_pdf": bool(cv.source_file),
         "created_at": cv.created_at,
         "updated_at": cv.updated_at,
     }
@@ -111,9 +117,66 @@ def create_cv(body: CVCreate, request: Request, session: SessionDep) -> dict:
     return cv_detail(cv, 0)
 
 
+@router.post("/pdf", status_code=201)
+async def create_cv_from_pdf(
+    request: Request, session: SessionDep, label: str = Query(...)
+) -> dict:
+    """Upload a CV as PDF (the request body). Claude transcribes it to Markdown, which the
+    user checks before it is parsed. Refused before any Claude call if it isn't a usable PDF."""
+    settings = get_settings()
+    if not label.strip():
+        raise HTTPException(400, "A label is required")
+    limit = int(settings.cv.max_pdf_mb * 1024 * 1024)
+    data = b""
+    async for chunk in request.stream():
+        data += chunk
+        if len(data) > limit:
+            raise HTTPException(413, f"The file is larger than {settings.cv.max_pdf_mb:g} MB")
+    try:
+        read_pdf(data, settings.cv.max_pdf_mb, settings.cv.max_pdf_pages)
+    except PdfRejected as exc:
+        raise HTTPException(400, str(exc)) from exc
+    cv = CV(label=label.strip(), markdown="", status=CVStatus.CONVERTING)
+    session.add(cv)
+    session.commit()
+    folder = settings.cvs_dir / str(cv.id)
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / PDF_NAME).write_bytes(data)
+    cv.source_file = f"cvs/{cv.id}/{PDF_NAME}"
+    session.add(cv)
+    session.commit()
+    engine_of(request).enqueue_cv(cv.id)  # type: ignore[arg-type]
+    return cv_detail(cv, 0)
+
+
 @router.get("/{cv_id}")
 def get_cv(cv_id: int, session: SessionDep) -> dict:
     return cv_detail(_get(session, cv_id), _run_count(session, cv_id))
+
+
+@router.get("/{cv_id}/source.pdf")
+def get_cv_pdf(cv_id: int, session: SessionDep) -> FileResponse:
+    """The uploaded PDF, shown next to its transcription."""
+    cv = _get(session, cv_id)
+    path = get_settings().data_dir / (cv.source_file or "missing")
+    if not cv.source_file or not path.is_file():
+        raise HTTPException(404, "This CV has no PDF")
+    return FileResponse(path, media_type="application/pdf")
+
+
+@router.post("/{cv_id}/convert")
+def convert_again(cv_id: int, request: Request, session: SessionDep) -> dict:
+    """Transcribe the uploaded PDF again (after a failure, or to start over)."""
+    cv = _get(session, cv_id)
+    if not cv.source_file:
+        raise HTTPException(409, "This CV has no PDF")
+    if cv.status in (CVStatus.CONVERTING, CVStatus.PARSING):
+        raise HTTPException(409, "CV is being processed")
+    cv.status, cv.parsed, cv.warnings, cv.error = CVStatus.CONVERTING, None, [], None
+    _clear_roles(cv)
+    _touch(session, cv)
+    engine_of(request).enqueue_cv(cv_id)
+    return cv_detail(cv, _run_count(session, cv_id))
 
 
 @router.patch("/{cv_id}/fields")
@@ -140,10 +203,15 @@ def update_fields(cv_id: int, values: dict[str, str], session: SessionDep) -> di
 
 @router.put("/{cv_id}/markdown")
 def update_markdown(cv_id: int, body: CVMarkdown, request: Request, session: SessionDep) -> dict:
-    """Save the edited Markdown and parse again (also retries a failed parse)."""
+    """Save the edited Markdown and parse again (also retries a failed parse). For a PDF
+    upload this is the gate: the user confirms the transcription, then the CV is parsed."""
     cv = _get(session, cv_id)
     if cv.status == CVStatus.PARSING:
         raise HTTPException(409, "CV is being parsed")
+    if cv.status == CVStatus.CONVERTING:
+        raise HTTPException(409, "The PDF is being transcribed")
+    if not body.markdown.strip():
+        raise HTTPException(400, "The CV text is empty")
     cv.markdown = body.markdown.strip()
     cv.status = CVStatus.PARSING
     cv.parsed = None
@@ -196,7 +264,7 @@ def delete_cv(
     """
     cv = _get(session, cv_id)
     engine = engine_of(request)
-    if cv.status == CVStatus.PARSING or engine.is_busy("cv", cv_id):
+    if cv.status in (CVStatus.PARSING, CVStatus.CONVERTING) or engine.is_busy("cv", cv_id):
         raise HTTPException(409, "The CV is being processed; delete it when that is done")
     runs = session.exec(select(Run).where(Run.cv_id == cv_id)).all()
     if runs and not cascade:
@@ -211,5 +279,6 @@ def delete_cv(
     session.flush()
     for search in session.exec(select(Search).where(Search.cv_id == cv_id)).all():
         delete_search(session, search)
+    shutil.rmtree(get_settings().cvs_dir / str(cv_id), ignore_errors=True)  # the uploaded PDF
     session.delete(cv)
     session.commit()
