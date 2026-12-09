@@ -37,6 +37,19 @@ SYNONYMS = {
     "dagger 2": "dagger",
     "gcp": "google cloud",
     "amazon web services": "aws",
+    "ms office": "microsoft office",
+    "msoffice": "microsoft office",
+    "office 365": "microsoft 365",
+    "ms 365": "microsoft 365",
+    "m365": "microsoft 365",
+    "ms excel": "excel",
+    "microsoft excel": "excel",
+    "ms word": "word",
+    "microsoft word": "word",
+    "ms powerpoint": "powerpoint",
+    "microsoft powerpoint": "powerpoint",
+    "ms teams": "microsoft teams",
+    "ms project": "microsoft project",
 }
 
 Coverage = Literal["match", "related", "missing"]

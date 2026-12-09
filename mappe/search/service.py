@@ -51,14 +51,25 @@ def make_client(timeout: float) -> httpx.AsyncClient:
     )
 
 
-def available_sources(settings: Settings) -> list[dict]:
+def default_sources(settings: Settings, technical: bool = True) -> list[str]:
+    """The configured sources; tech-only ones just for a CV that looks technical."""
+    return [
+        key
+        for key in settings.search.sources
+        if key not in SOURCES or technical or not SOURCES[key].tech_only
+    ]
+
+
+def available_sources(settings: Settings, technical: bool = True) -> list[dict]:
+    defaults = default_sources(settings, technical)
     return [
         {
             "key": s.key,
             "label": s.label,
             "home": s.home,
             "remote_only": s.remote_only,
-            "default": s.key in settings.search.sources,
+            "tech_only": s.tech_only,
+            "default": s.key in defaults,
         }
         for s in SOURCES.values()
     ]

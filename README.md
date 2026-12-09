@@ -133,6 +133,8 @@ in Python only and costs nothing; Claude is only called for the listings you pic
   and English variants ("Backend Engineer", "Backend-Entwickler"), as chips: click one to
   leave it out, or add your own. The other roles suggested for your CV are chips too, off
   by default; hover one to see why it fits, click it to search for it (in both languages).
+  This works for any career, not only IT: gendered forms such as "Sachbearbeiter/in",
+  "Referent*in" or "(m/w/d)" count as the same title.
 - The requirements are the same as for an application. Bundesagentur searches within each
   city's radius; the other sources only match the city names. A must-have hides
   listings that clearly contradict it. With fully remote jobs excluded as a must-have, the
@@ -142,7 +144,8 @@ in Python only and costs nothing; Claude is only called for the listings you pic
 - Sources: Bundesagentur für Arbeit, Arbeitnow, Remotive, Jobicy, Himalayas, the monthly
   Hacker News "Who is hiring?" thread, and Remote OK (off by default, mostly US jobs). Hacker
   News posts are free text; the app reads their first line (company, role, place) and keeps
-  the ones in Germany or remote and open to Germany. A source that fails is reported and
+  the ones in Germany or remote and open to Germany. It only lists tech jobs, so it is
+  preselected only when your CV looks technical. A source that fails is reported and
   skipped.
 - Each listing gets a score from 0 to 100 from skills from your CV found in the listing,
   title fit (against your CV's titles and the titles you searched for), **meaning** and freshness. Meaning comes from a local embedding model in the

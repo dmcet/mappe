@@ -9,6 +9,8 @@ semantic ranking (scheduled searches are not built).
 - Himalayas and Hacker News "Who is hiring?" were added (2026-11-13), both on by default.
   Remote OK now repairs its double-encoded text ("MÃ¼nchen"). A review of 12 real searches
   kept every source: each one led to an application or ranked in the top 20 (see §2).
+- The search works for any career (2026-12-09): neutral title detection, gender forms,
+  tech-only sources, occupations in the title fit; see §"Queries" and the ranking table.
 - Titles are chips (the CV's titles, on by default, plus the user's own); places and remote
   come from the requirements form, so there is one place to enter cities. Each city has its
   own radius (`"Nürnberg (30 km), Fürth (10 km)"` in the `location` requirement; without one,
@@ -90,8 +92,15 @@ confirmed CV + requirements
 Built in `search/queries.py` from `ParsedCV`, shown to the user as editable chips before searching:
 
 - **Titles:** the `headline` and the roles of the last two positions, cleaned of seniority words
-  and gender suffixes (`(m/w/d)`), plus German/English variants from a small map
+  and gender forms (`(m/w/d)`, `Sachbearbeiter/in`, `Referent*in`, `Referent/Referentin`,
+  `Verwaltungsfachangestellte/r`), plus German/English variants from a small map
   (`Software Engineer ↔ Softwareentwickler`, `Android Developer ↔ Android-Entwickler`, ...).
+  A headline segment is a title when it ends with a role noun, or when it is short (up to
+  4 words) and neither a list or phrase ("Python & Cloud", "10 Jahre Erfahrung") nor one of
+  the CV's skills. So titles of any career are found, not only IT ones.
+- **Sources:** a source marked `tech_only` (Hacker News) is preselected only when the CV
+  looks technical (`looks_technical`: a tech word in a title or a skill that names a tech
+  job). The user can always switch it on.
 - **Keywords:** the top skills: level `advanced` first, then the skills used most recently
   (reuse the years-per-skill logic from `checks/skills.py`).
 - **Other roles (opt-in):** after the CV is confirmed, one small Claude call (`suggest_roles`,
@@ -156,7 +165,8 @@ searches (remembered by `source + external_id`).
 | Freshness | 10 | Linear decay over `max_age_days` |
 
 BA hits have no description, so they score on title, occupation (`hauptberuf`, `alleBerufe`)
-and freshness only. Those scores get rescaled and the hit is labelled "title only" so it isn't
+and freshness only. The occupation counts for the title fit like the title itself
+(`JobHit.occupations`), so a listing titled with a slogan is still found by what it is. Those scores get rescaled and the hit is labelled "title only" so it isn't
 ranked unfairly. The hit card shows matched skills, e.g. "Kotlin, Compose, Coroutines (+4)".
 
 Phase 3 option: a local multilingual embedding model (`multilingual-e5-small` via

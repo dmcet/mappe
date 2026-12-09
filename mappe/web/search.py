@@ -13,11 +13,12 @@ from mappe.db import CV, JobHitRecord, SavedSearch, Search, SearchResult
 from mappe.domain.models import ParsedCV, Requirement
 from mappe.runner import activity
 from mappe.search.models import JobHit
-from mappe.search.queries import suggest_titles
+from mappe.search.queries import looks_technical, suggest_titles
 from mappe.search.service import (
     available_sources,
     build_query,
     collect,
+    default_sources,
     delete_saved,
     delete_search,
     save_search,
@@ -77,12 +78,13 @@ def suggestions(cv_id: int, session: SessionDep) -> dict:
     """Titles from the CV (searched by default), Claude's alternative roles (opt-in) and
     the form as the user last left it for this CV (``prefs``, None before the first save)."""
     cv = confirmed_cv(session, cv_id)
+    parsed = _parsed(cv)
     return {
         "prefs": cv.search_prefs,
-        "titles": suggest_titles(_parsed(cv)),
+        "titles": suggest_titles(parsed),
         "roles": [{k: r[k] for k in ("title", "title_alt", "reason")} for r in cv.roles or []],
         "roles_status": cv.roles_status,
-        "sources": available_sources(get_settings()),
+        "sources": available_sources(get_settings(), looks_technical(parsed)),
     }
 
 
@@ -109,7 +111,7 @@ async def _run(
     query = build_query(settings, titles or suggest_titles(parsed), requirements)
     if not query.titles:
         raise HTTPException(400, "Enter at least one job title to search for")
-    keys = sources if sources is not None else list(settings.search.sources)
+    keys = sources if sources is not None else default_sources(settings, looks_technical(parsed))
     unknown = [k for k in keys if k not in SOURCES]
     if unknown or not keys:
         raise HTTPException(400, f"Unknown sources: {unknown}" if unknown else "Choose a source")

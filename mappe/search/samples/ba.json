@@ -311,9 +311,73 @@
    "alleBerufe": [
     "Softwareentwickler/in"
    ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Sachbearbeiter/in Haushalt und Finanzen (m/w/d)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-10-23"
+   },
+   "vertragsdauer": "KEINE_ANGABE",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "10115",
+      "ort": "Berlin",
+      "region": "BERLIN",
+      "land": "DEUTSCHLAND"
+     }
+    }
+   ],
+   "veroeffentlichungszeitraum": {
+    "von": "2026-10-20"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-20",
+   "aenderungsdatum": "2026-10-20T10:51:52.029",
+   "hauptberuf": "Verwaltungsfachangestellte/r - Kommunalverwaltung",
+   "firma": "Stadt Musterstadt",
+   "referenznummer": "10000-1200000001-S",
+   "alleBerufe": [
+    "Verwaltungsfachangestellte/r - Kommunalverwaltung"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Verstärkung für unser Bürgeramt gesucht",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-10-23"
+   },
+   "vertragsdauer": "KEINE_ANGABE",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "20095",
+      "ort": "Hamburg",
+      "region": "HAMBURG",
+      "land": "DEUTSCHLAND"
+     }
+    }
+   ],
+   "veroeffentlichungszeitraum": {
+    "von": "2026-10-20"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-20",
+   "aenderungsdatum": "2026-10-20T10:51:52.029",
+   "hauptberuf": "Verwaltungsfachangestellte/r - Kommunalverwaltung",
+   "firma": "Bezirksamt Beispiel",
+   "referenznummer": "10000-1200000002-S",
+   "alleBerufe": [
+    "Verwaltungsfachangestellte/r - Kommunalverwaltung"
+   ]
   }
  ],
- "maxErgebnisse": 211,
+ "maxErgebnisse": 9,
  "page": 1,
  "size": 25,
  "woOutput": {

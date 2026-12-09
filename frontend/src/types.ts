@@ -385,6 +385,8 @@ export interface SearchSource {
   label: string;
   home: string;
   remote_only: boolean;
+  /** Only lists tech jobs; preselected only for a CV that looks technical. */
+  tech_only?: boolean;
   default: boolean;
 }
 

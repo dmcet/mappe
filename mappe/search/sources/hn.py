@@ -163,4 +163,5 @@ SOURCE = Source(
     home="https://news.ycombinator.com/submitted?id=whoishiring",
     fetch=fetch,
     parse=parse,
+    tech_only=True,
 )
