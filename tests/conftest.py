@@ -1,3 +1,4 @@
+import dataclasses
 import json
 
 import httpx
@@ -16,6 +17,8 @@ from mappe.llm.demo import (
     demo_roles,
     sample_cv,
 )
+from mappe.search import service
+from mappe.search.sources import SOURCES
 from mappe.search.sources.base import SAMPLES_DIR, clear_cache
 
 make_extracted = sample_cv
@@ -148,7 +151,11 @@ HOSTS = {
 
 @pytest.fixture
 def job_apis(monkeypatch):
-    """Serve the samples; ``job_apis.fail`` makes a source return HTTP 503."""
+    """Serve the samples; ``job_apis.fail`` makes a source return HTTP 503.
+
+    Like demo mode, the samples' dates are shifted so the newest is today; otherwise they
+    age past ``max_age_days`` and the tests start failing on their own.
+    """
 
     class Apis:
         fail: set[str] = set()
@@ -170,6 +177,15 @@ def job_apis(monkeypatch):
         return httpx.Response(200, json=payload)
 
     apis.handler = handler
+    for key, source in SOURCES.items():
+        parse = source.parse
+        monkeypatch.setitem(
+            SOURCES,
+            key,
+            dataclasses.replace(
+                source, parse=lambda p, parse=parse: service._as_of_today(parse(p))
+            ),
+        )
     monkeypatch.setattr(
         "mappe.search.service.make_client",
         lambda timeout: httpx.AsyncClient(transport=httpx.MockTransport(lambda r: apis.handler(r))),
