@@ -672,6 +672,7 @@ function SearchForm({ onSearched }: { onSearched: (s: SearchDetail) => void }) {
                   />
                   {s.label}
                   {s.remote_only && <span className="muted">remote{noRemote && ", skipped"}</span>}
+                  {s.tech_only && <span className="muted">tech jobs</span>}
                 </label>
               ))}
             </fieldset>

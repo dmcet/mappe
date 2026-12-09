@@ -33,6 +33,7 @@ class Source:
     fetch: Fetch  # one payload per request
     parse: Parse  # one payload -> hits
     remote_only: bool = False
+    tech_only: bool = False  # only lists tech jobs: not preselected for other CVs
     searches_places: bool = False  # filters by the search's cities itself (with a radius)
     full_text: bool = True  # hits carry the whole listing, so the pipeline needn't fetch it
 

@@ -187,7 +187,9 @@ def rank(
         text = " ".join([hit.title, hit.description, " ".join(hit.tags)])
         matched = [s for s in skills if s.pattern.search(text)]
         skill_fit = min(1.0, sum(s.weight for s in matched) / full)
-        tfit = title_fit(hit.title, titles)
+        # An occupation is "<title> - <field>"; the listing's own title may be a slogan.
+        named = [hit.title, *(o.split(" - ")[0] for o in hit.occupations)]
+        tfit = max(title_fit(name, titles) for name in named)
         fresh = _freshness(hit, today, max_age_days)
         meaning = (semantic or {}).get(hit.key)
         basis = "description" if hit.description else "title only"

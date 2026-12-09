@@ -101,6 +101,7 @@ def parse(payload: Any) -> list[JobHit]:
                 salary_currency="EUR" if low or high else None,
                 salary_period=period,
                 tags=list(dict.fromkeys(o for o in occupations if o)),
+                occupations=list(dict.fromkeys(o for o in occupations if o)),
                 posted_at=parse_date(
                     (job.get("veroeffentlichungszeitraum") or {}).get("von")
                     or job.get("aenderungsdatum")

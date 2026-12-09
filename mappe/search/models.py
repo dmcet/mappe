@@ -28,6 +28,9 @@ class JobHit(BaseModel):
     salary_period: SalaryPeriod | None = None
     description: str = ""  # plain text; empty when the source has none (Bundesagentur)
     tags: list[str] = Field(default_factory=list)  # tags, occupations, categories
+    # The occupation the source files the job under (Bundesagentur: "Verwaltungsfachangestellte/r
+    # - Kommunalverwaltung"); counts for the title fit next to the title.
+    occupations: list[str] = Field(default_factory=list)
     posted_at: date | None = None
     also_on: list[str] = Field(default_factory=list)  # other sources with the same listing
 

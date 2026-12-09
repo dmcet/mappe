@@ -12,7 +12,18 @@ from mappe.domain.roles import SuggestedRole
 MAX_TITLES = 8
 MAX_ROLES = 6
 
-_GENDER = re.compile(r"\(\s*[mwfdxi](?:\s*[/|,]\s*[mwfdxi]+)+\s*\)|\b[mwf]/[mwf]/[dx]\b", re.I)
+_GENDER = re.compile(
+    r"\(\s*[mwfdxi](?:\s*[/|,]\s*[mwfdxi]+)+\s*\)|\b[mwf]/[mwf]/[dx]\b"
+    r"|\(\s*(?:all genders|alle geschlechter|gn\*?|mensch)\s*\)",
+    re.I,
+)
+# Gendered endings of German titles: "Sachbearbeiter/in", "Referent*in", "Entwickler:innen",
+# "Verwaltungsfachangestellte/r", "Kaufmann/-frau". Lower case only ("HR/IT" stays).
+_GENDER_ENDING = re.compile(
+    r"(?<=[a-zäöüß])(?:[*:_]in(?:nen)?|/-?in(?:nen)?|\(in\)|/-?(?:frau|[rn])|\([rn]\))(?![a-zäöüß])"
+)
+# "Referent/Referentin", "Referentin/Referent": the same title twice.
+_GENDER_PAIR = re.compile(r"\b([A-ZÄÖÜ][a-zäöüß-]+?)(?:in)?\s*/\s*\1(?:in)?(?![a-zäöüß])")
 _SENIORITY = re.compile(
     r"\b(senior|junior|sr\.?|jr\.?|principal|head of|staff|expert|mid[- ]level)\b"
     r"|^\s*lead\b(?=\s+\w)",  # "Lead Developer", but keep "Tech Lead"
@@ -84,7 +95,7 @@ _WHOLE = {
     "it-berater": ["IT Consultant"],
     "technical architect": [],
 }
-# A headline segment counts as a job title only if it ends with one of these.
+# A headline segment that ends with one of these is a job title for sure.
 _ROLE_NOUN = re.compile(
     r"(engineer|developer|architect|consultant|manager|lead|administrator|scientist|analyst|"
     r"designer|tester|owner|master|cto|entwickler(in)?|ingenieur(in)?|architekt(in)?|"
@@ -93,9 +104,16 @@ _ROLE_NOUN = re.compile(
 )
 
 
+def strip_gender(title: str) -> str:
+    """'Sachbearbeiter/in (m/w/d)' -> 'Sachbearbeiter ': gender suffixes and endings removed."""
+    title = _GENDER.sub(" ", title)
+    title = _GENDER_PAIR.sub(r"\1", title)
+    return _GENDER_ENDING.sub("", title)
+
+
 def clean_title(title: str) -> str:
     """'Senior Backend Engineer (m/w/d)' -> 'Backend Engineer'."""
-    title = _GENDER.sub(" ", title)
+    title = strip_gender(title)
     title = re.split(r"\s+(?:@|at|bei)\s+|[|·•]", title)[0]
     title = _SENIORITY.sub(" ", title)
     title = re.sub(r"\s+", " ", title).strip(" -,/")
@@ -121,15 +139,45 @@ def title_variants(title: str) -> list[str]:
     return []
 
 
-def headline_titles(headline: str | None) -> list[str]:
-    """'Software Architect | System Engineer | Python & Cloud' -> the two job titles."""
-    segments = re.split(r"\s*[|·•/]\s*|\s+-\s+", headline or "")
-    return [seg for seg in segments if _ROLE_NOUN.search(clean_title(seg))]
+# Words that make a headline segment a list or a phrase, not a job title.
+_NOT_A_TITLE = re.compile(
+    r"[&+,;.!?\d]|\b(und|and|mit|with|für|for|about|aus|from|in|im|seit|since|years?|jahren?)\b",
+    re.I,
+)
+MAX_TITLE_WORDS = 4
+
+
+def _is_title(segment: str, skills: set[str]) -> bool:
+    """A role noun for sure; otherwise a short segment that is neither a list or phrase
+    ("Python & Cloud", "10 Jahre Erfahrung") nor one of the CV's skills ("Kotlin")."""
+    title = clean_title(segment)
+    if not title:
+        return False
+    if _ROLE_NOUN.search(title):
+        return True
+    return (
+        len(title.split()) <= MAX_TITLE_WORDS
+        and not _NOT_A_TITLE.search(title)
+        and title.casefold() not in skills
+    )
+
+
+def headline_titles(headline: str | None, skills: set[str] | None = None) -> list[str]:
+    """'Software Architect | System Engineer | Python & Cloud' -> the two job titles.
+
+    ``skills`` are the CV's skill names (casefolded): a segment that only names one isn't a
+    title. Gendered pairs ("Referent/Referentin") are joined before the headline is split.
+    """
+    headline = _GENDER_ENDING.sub("", _GENDER_PAIR.sub(r"\1", headline or ""))
+    segments = re.split(r"\s*[|·•/]\s*|\s+-\s+", headline)
+    return [seg for seg in segments if _is_title(seg, skills or set())]
 
 
 def suggest_titles(cv: ParsedCV) -> list[str]:
     """Headline titles and the two most recent roles (no student jobs), plus DE/EN variants."""
-    raw = headline_titles(cv.headline)
+    skills = {s.name.casefold() for s in cv.skills}
+    skills |= {t.casefold() for p in cv.positions for t in p.technologies}
+    raw = headline_titles(cv.headline, skills)
     recent = sorted(cv.positions, key=lambda p: (p.end is None, p.end or "", p.start), reverse=True)
     raw += [p.role for p in recent if not STUDENT_ROLES.search(p.role)][:2]
 
@@ -192,6 +240,22 @@ def _skill_title(cv: ParsedCV) -> str | None:
     return f"{best.name} Developer" if best else None
 
 
+_TECH_TITLE = re.compile(
+    r"software|entwickl|developer|engineer|devops|programm|informatik|\bit\b|\bdata\b|daten"
+    r"|architect|architekt|admin|\bsre\b|\bqa\b|cloud|security|machine learning"
+    r"|\bml\b|\bki\b|\bai\b",
+    re.I,
+)
+
+
+def looks_technical(cv: ParsedCV) -> bool:
+    """Whether the CV reads like a tech career: a tech word in a title, or a skill that
+    names a tech job. Only decides which sources are preselected, never what is found."""
+    if any(_TECH_TITLE.search(t) for t in suggest_titles(cv)):
+        return True
+    return any(s.name.casefold() in _TITLE_SKILLS | _DEV_FIELDS for s in cv.skills)
+
+
 def fact_ids(cv: ParsedCV) -> set[str]:
     ids = set()
     for p in cv.positions:
@@ -204,7 +268,7 @@ def fact_ids(cv: ParsedCV) -> set[str]:
 
 def _tidy(title: str) -> str:
     """Strip gender suffixes and stray punctuation, but keep "Lead" and the like."""
-    return re.sub(r"\s+", " ", _GENDER.sub(" ", title)).strip(" -,/")
+    return re.sub(r"\s+", " ", strip_gender(title)).strip(" -,/")
 
 
 def filter_roles(cv: ParsedCV, roles: list[SuggestedRole]) -> list[dict]:

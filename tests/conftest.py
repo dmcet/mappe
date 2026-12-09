@@ -24,6 +24,50 @@ from mappe.search.sources.base import SAMPLES_DIR, clear_cache
 make_extracted = sample_cv
 
 
+def admin_cv() -> ExtractedCV:
+    """A CV outside IT: a clerk in public administration."""
+    from mappe.domain.extraction import ExtractedPosition, ExtractedSkill
+
+    return sample_cv(
+        name="Erika Beispiel",
+        headline="Verwaltungsfachangestellte | Sachbearbeiterin Haushalt | MS Office & Doppik",
+        links=[],
+        skills=[
+            ExtractedSkill(name="Haushaltsrecht", level="Fortgeschritten"),
+            ExtractedSkill(name="MS Office", level="Fortgeschritten"),
+            ExtractedSkill(name="Doppik", level=""),
+        ],
+        certifications=[],
+        positions=[
+            ExtractedPosition(
+                company="Stadt Beispielstadt",
+                client="",
+                role="Sachbearbeiterin Haushalt",
+                location="Berlin",
+                start="2019-01",
+                end="",
+                is_current=True,
+                responsibilities=["Haushaltsplanung für drei Ämter"],
+                achievements=[],
+                technologies=["SAP"],
+            ),
+            ExtractedPosition(
+                company="Landratsamt Musterkreis",
+                client="",
+                role="Verwaltungsfachangestellte",
+                location="Potsdam",
+                start="2014-09",
+                end="2018-12",
+                is_current=False,
+                responsibilities=["Bearbeitung von Anträgen im Bürgeramt"],
+                achievements=[],
+                technologies=[],
+            ),
+        ],
+        projects=[],
+    )
+
+
 USAGE = Usage(
     input_tokens=2000, output_tokens=1500, cache_read_input_tokens=0, cache_creation_input_tokens=0
 )
