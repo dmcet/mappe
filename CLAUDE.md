@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Mappe (after the German *Bewerbungsmappe*) is a local, single-user web app that turns a master
-CV and a job listing into a tailored, ATS-friendly CV and cover letter (PDF) for IT jobs in
+CV and a job listing into a tailored, ATS-friendly CV and cover letter (PDF) for jobs in
 Germany. Claude does the reasoning steps; deterministic Python does everything else.
 
 Read before larger changes:
@@ -86,7 +86,7 @@ Python; Claude is only used for reasoning workloads").
   and job search uses `search/samples/*.json`. Add both when adding a step or a source.
 - Schema changes need a new Alembic migration in `mappe/migrations/versions/`.
 - Default models: Opus 5.5 (`claude-opus-5-5`) for parsing CV, match, author CV, claims check;
-  Haiku 5.5 for listing parsing; Sonnet 5.5 for role suggestions, cover letter and recruiter.
+  Haiku 5.5 for listing parsing and for transcribing a PDF CV (`convert_cv`); Sonnet 5.5 for role suggestions, cover letter and recruiter.
 - The cost ledger is kept even when runs or CVs are deleted.
 
 ## Commands

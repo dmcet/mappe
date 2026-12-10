@@ -172,6 +172,51 @@ export function CvDetailPage() {
         />
       </div>
 
+      {data.status === "converting" && (
+        <Section>
+          <WibblingSpinner verbs={["Transcribing your PDF"]} info="Claude copies the text into Markdown, nothing added" />
+        </Section>
+      )}
+      {data.status === "waiting_for_markdown" && (
+        <Section title="Check the text" eyebrow="Needs you" className="panel--you">
+          <p>
+            This is your PDF as text. Everything later is based on it and on nothing else, so compare it with the
+            PDF and correct what is wrong or missing. Then have it read.
+          </p>
+          {data.warnings.length > 0 && (
+            <ul className="panel--warn">
+              {data.warnings.map((w) => (
+                <li key={w}>{w}</li>
+              ))}
+            </ul>
+          )}
+          <div className="grid-2">
+            <textarea rows={30} value={markdown} onChange={(e) => setMarkdown(e.target.value)} aria-label="CV text (Markdown)" />
+            <iframe className="pdf-preview" title="Your PDF" src={`/api/cvs/${id}/source.pdf`} />
+          </div>
+          <div className="actions">
+            <Button
+              variant="glow"
+              sparkle
+              loading={action.busy}
+              disabled={!markdown.trim()}
+              onClick={() => action.run(() => api.reparseCv(id, markdown).then(cv.setData))}
+            >
+              The text is right: read my CV
+            </Button>
+            <Button variant="ghost" loading={action.busy} onClick={() => action.run(() => api.convertCv(id).then(cv.setData))}>
+              Transcribe again
+            </Button>
+          </div>
+        </Section>
+      )}
+      {data.status === "failed" && data.has_pdf && !data.markdown && (
+        <Section title="The PDF could not be transcribed" className="panel--warn">
+          <Button variant="ghost" loading={action.busy} onClick={() => action.run(() => api.convertCv(id).then(cv.setData))}>
+            Try again
+          </Button>
+        </Section>
+      )}
       {data.status === "parsing" && (
         <Section>
           <WibblingSpinner verbs={["Reading your CV"]} info="Claude extracts every position, bullet and skill" />
@@ -199,7 +244,7 @@ export function CvDetailPage() {
         </Section>
       )}
 
-      {data.warnings.length > 0 && (
+      {data.warnings.length > 0 && data.status !== "waiting_for_markdown" && (
         <Section title={`Missing or unclear (${data.warnings.length})`} className="panel--warn">
           <ul>
             {data.warnings.map((w) => (
@@ -241,7 +286,7 @@ export function CvDetailPage() {
 
       {data.parsed && <Extracted cv={data} />}
 
-      {data.status !== "parsing" && (
+      {!["parsing", "converting", "waiting_for_markdown"].includes(data.status) && (data.markdown || !data.has_pdf) && (
         <Section title={data.status === "failed" ? "Retry" : "Edit and parse again"}>
           <div className="stack">
             <textarea rows={14} value={markdown} onChange={(e) => setMarkdown(e.target.value)} />

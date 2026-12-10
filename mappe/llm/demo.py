@@ -18,6 +18,7 @@ from mappe.domain.author import (
     Title,
     full_draft,
 )
+from mappe.domain.conversion import ConvertedCV
 from mappe.domain.extraction import (
     ExtractedCertification,
     ExtractedCV,
@@ -106,6 +107,33 @@ def sample_cv(**overrides) -> ExtractedCV:
     )
     data.update(overrides)
     return ExtractedCV(**data)
+
+
+DEMO_MARKDOWN = """# Jane Doe
+Senior Backend Engineer | Python & Cloud
+jane@example.com · Berlin · https://github.com/janedoe
+
+## Experience
+### Senior Backend Engineer, Acme GmbH (04/2021 – today)
+Berlin
+- Own the payments API
+- Cut p99 latency by 40%
+
+### Backend Engineer, Beta AG (04/2017 – 03/2021)
+Hamburg, for Gamma Bank
+- Built data pipelines
+
+## Skills
+Python (Fortgeschritten), Kubernetes (Grundlagen), PostgreSQL
+
+## Education
+### M.Sc. Computer Science, TU Berlin (10/2014 – 03/2017)
+"""
+
+
+def demo_converted() -> ConvertedCV:
+    """What a PDF upload turns into in demo mode: always the sample CV."""
+    return ConvertedCV(markdown=DEMO_MARKDOWN)
 
 
 def demo_cv() -> ExtractedCV:
@@ -311,6 +339,8 @@ def demo_roles() -> RoleSuggestions:
 
 
 def demo_response(step: str, output: type[BaseModel]) -> BaseModel:
+    if step == "convert_cv" and output is ConvertedCV:
+        return demo_converted()
     if step == "parse_cv" and output is ExtractedCV:
         return demo_cv()
     if step == "suggest_roles" and output is RoleSuggestions:

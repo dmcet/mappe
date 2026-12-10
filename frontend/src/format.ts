@@ -41,6 +41,8 @@ export const STATUS_LABELS: Record<string, string> = {
   delivering: "Delivering",
   done: "Ready to send",
   failed: "Failed",
+  converting: "Transcribing PDF",
+  waiting_for_markdown: "Check the text",
   parsing: "Parsing",
   waiting_for_confirmation: "Needs confirmation",
   confirmed: "Confirmed",
@@ -58,6 +60,7 @@ export function tone(status: string): Tone {
 }
 
 export const STEP_NAMES: Record<string, string> = {
+  convert_cv: "PDF transcription",
   parse_cv: "CV parsing",
   parse_listing: "Listing parsing",
   match: "Fit assessment",

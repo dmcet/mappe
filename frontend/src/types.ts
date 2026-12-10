@@ -1,6 +1,12 @@
 // Shapes of the JSON API (mappe/web/*.py).
 
-export type CVStatus = "parsing" | "waiting_for_confirmation" | "confirmed" | "failed";
+export type CVStatus =
+  | "converting"
+  | "waiting_for_markdown"
+  | "parsing"
+  | "waiting_for_confirmation"
+  | "confirmed"
+  | "failed";
 
 export type RunStatus =
   | "created"
@@ -74,6 +80,8 @@ export interface CVSummary {
   error: string | null;
   cost_usd: number;
   warnings: number;
+  /** Uploaded as PDF: the file is kept and shown next to its transcription. */
+  has_pdf?: boolean;
   runs: number;
   roles_status: RolesStatus;
   created_at: string;

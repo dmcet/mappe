@@ -55,6 +55,12 @@ class SearchConfig:
 
 
 @dataclass(frozen=True)
+class CVConfig:
+    max_pdf_mb: float = 5.0  # larger uploads are not CVs
+    max_pdf_pages: int = 10
+
+
+@dataclass(frozen=True)
 class FeedsConfig:
     """The local index of employers' career pages ([search.feeds]). No Claude calls."""
 
@@ -80,6 +86,7 @@ class Settings:
     search: SearchConfig = field(default_factory=SearchConfig)
     fetch: FetchConfig = field(default_factory=FetchConfig)
     feeds: FeedsConfig = field(default_factory=FeedsConfig)
+    cv: CVConfig = field(default_factory=CVConfig)
     demo: bool = False  # canned Claude responses, no API calls (APP_DEMO=1)
     demo_delay_s: float = 0.0  # pause per demo "Claude call" (APP_DEMO_DELAY), to see the status
     search_only: bool = False  # job search only: no applications are built (APP_SEARCH_ONLY=1)
@@ -91,6 +98,10 @@ class Settings:
     @property
     def runs_dir(self) -> Path:
         return self.data_dir / "runs"
+
+    @property
+    def cvs_dir(self) -> Path:
+        return self.data_dir / "cvs"
 
     def llm_for(self, step: str) -> StepLLMConfig:
         return self.llm_steps.get(step, self.llm_default)
@@ -130,6 +141,7 @@ def load_settings(path: Path | None = None) -> Settings:
         search=SearchConfig(**search_raw),
         fetch=FetchConfig(**raw.get("fetch", {})),
         feeds=FeedsConfig(**feeds_raw),
+        cv=CVConfig(**raw.get("cv", {})),
         demo=_flag("APP_DEMO"),
         demo_delay_s=float(os.environ.get("APP_DEMO_DELAY", "0") or 0),
         search_only=_flag("APP_SEARCH_ONLY"),

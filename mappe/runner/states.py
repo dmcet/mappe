@@ -6,6 +6,8 @@ from enum import StrEnum
 
 
 class CVStatus(StrEnum):
+    CONVERTING = "converting"  # a PDF upload is transcribed to Markdown (Claude)
+    WAITING_FOR_MARKDOWN = "waiting_for_markdown"  # the user checks the transcription
     PARSING = "parsing"
     WAITING_FOR_CONFIRMATION = "waiting_for_confirmation"
     CONFIRMED = "confirmed"

@@ -56,6 +56,20 @@ export interface DocumentEdit {
 export const api = {
   cvs: () => request<CVSummary[]>("GET", "/api/cvs"),
   cv: (id: number) => request<CVDetail>("GET", `/api/cvs/${id}`),
+  /** Upload a CV as PDF (the file is the request body); Claude transcribes it to Markdown. */
+  createCvFromPdf: async (label: string, file: Blob): Promise<CVDetail> => {
+    const res = await fetch(`/api/cvs/pdf?label=${encodeURIComponent(label)}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/pdf" },
+      body: file,
+    });
+    if (!res.ok) {
+      const data = await res.json().catch(() => ({ detail: res.statusText }));
+      throw new ApiError(res.status, typeof data.detail === "string" ? data.detail : JSON.stringify(data.detail));
+    }
+    return (await res.json()) as CVDetail;
+  },
+  convertCv: (id: number) => request<CVDetail>("POST", `/api/cvs/${id}/convert`),
   createCv: (label: string, markdown: string) =>
     request<CVDetail>("POST", "/api/cvs", { label, markdown }),
   updateCvFields: (id: number, values: Record<string, string>) =>

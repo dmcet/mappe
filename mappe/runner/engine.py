@@ -153,7 +153,9 @@ class Engine:
     def _requeue_interrupted(self) -> None:
         with Session(get_engine()) as session:
             stmt = select(CV.id).where(
-                (CV.status == CVStatus.PARSING) | (CV.roles_status == "suggesting")
+                (CV.status == CVStatus.CONVERTING)
+                | (CV.status == CVStatus.PARSING)
+                | (CV.roles_status == "suggesting")
             )
             for cv_id in session.exec(stmt):
                 self.enqueue_cv(cv_id)

@@ -1,5 +1,7 @@
 """CV jobs.
 
+A PDF upload first: Claude transcribes it to Markdown -> comparison with the PDF's text ->
+the user checks the Markdown. Then, as for pasted Markdown:
 Parsing: Claude extraction -> fact IDs -> completeness checks -> confirmation gate.
 After confirmation: one small call suggests alternative roles for the job search.
 """
@@ -12,8 +14,10 @@ from datetime import UTC, datetime
 from sqlmodel import Session
 
 from mappe.checks.completeness import check_cv
+from mappe.checks.conversion import compare, read_pdf
 from mappe.config import Settings
 from mappe.db import CV, get_engine
+from mappe.domain.conversion import ConvertedCV
 from mappe.domain.extraction import ExtractedCV, to_parsed_cv
 from mappe.domain.match import render_cv
 from mappe.domain.models import ParsedCV
@@ -38,10 +42,49 @@ async def process_cv(cv_id: int, settings: Settings) -> None:
         if cv is None:
             return
         status, roles_status = cv.status, cv.roles_status
-    if status == CVStatus.PARSING:
+    if status == CVStatus.CONVERTING:
+        await convert_cv(cv_id, settings)
+    elif status == CVStatus.PARSING:
         await parse_cv(cv_id, settings)
     elif status == CVStatus.CONFIRMED and roles_status == "suggesting":
         await suggest_roles(cv_id, settings)
+
+
+async def convert_cv(cv_id: int, settings: Settings) -> None:
+    """Transcribe the uploaded PDF to Markdown, compare it with the PDF's text (Python) and
+    stop: the user checks the Markdown before the CV is parsed."""
+    with Session(get_engine()) as session:
+        cv = session.get(CV, cv_id)
+        if cv is None or cv.status != CVStatus.CONVERTING or not cv.source_file:
+            return
+        activity.update("Transcribing your PDF", phase="converting", title=f"CV · {cv.label}")
+        try:
+            data = (settings.data_dir / cv.source_file).read_bytes()
+            text, pages = read_pdf(data, settings.cv.max_pdf_mb, settings.cv.max_pdf_pages)
+            converted, usage = await client.structured(
+                settings,
+                step="convert_cv",
+                output=ConvertedCV,
+                # One call per upload: nothing is read again, so no cache markers.
+                blocks=[Block(pdf=data), instructions("convert_cv")],
+                task="Transcribe the CV in the PDF above to Markdown.",
+            )
+            if not converted.markdown.strip():
+                raise ValueError("the transcription is empty")
+        except Exception as exc:  # noqa: BLE001 - shown to the user, who can retry
+            log.exception("CV %s: transcribing the PDF failed", cv_id)
+            cv.status = CVStatus.FAILED
+            cv.error = str(exc)
+        else:
+            cv.markdown = converted.markdown.strip()
+            activity.update("Comparing with the PDF (Python)")
+            cv.warnings = compare(cv.markdown, text, pages)
+            cv.cost_usd += cost_usd(settings.llm_for("convert_cv").model, usage)
+            cv.status = CVStatus.WAITING_FOR_MARKDOWN
+            cv.error = None
+        cv.updated_at = datetime.now(UTC)
+        session.add(cv)
+        session.commit()
 
 
 async def parse_cv(cv_id: int, settings: Settings) -> None:
