@@ -97,7 +97,8 @@ def fetch_ba_employers(cfg: dict, log: list) -> list[dict]:
     """Stellen von Firmen ohne Feed über die Arbeitgebersuche der BA (ohne Suchtitel).
 
     Deckt nur ab, was die Firma selbst bei der BA einstellt; das kann die ganze Stellenliste sein
-    oder nur ein Teil. Die Titel- und Ortsfilter greifen danach wie bei jeder BA-Stelle."""
+    oder nur ein Teil. Mit "was" (Liste) wird je Suchbegriff abgefragt und nach ID entdoppelt.
+    Die Titel- und Ortsfilter greifen danach wie bei jeder BA-Stelle."""
     hits = []
     base = {"angebotsart": 1, "veroeffentlichtseit": cfg["max_age_days"], "zeitarbeit": "false", "pav": "false"}
     for firm in cfg.get("ba_employers") or []:
@@ -109,13 +110,22 @@ def fetch_ba_employers(cfg: dict, log: list) -> list[dict]:
                 names += ba_employer_names(data.get("facetten"), [term], firm.get("ohne") or [])
                 time.sleep(0.2)
             names = list(dict.fromkeys(names))
-            got = []
+            got, ids = [], set()
             for name in names:
-                part, total = fetch_ba_query(dict(base, arbeitgeber=name, size=100), f"Arbeitgeber {name}", cfg.get("ba_max_pages", 6))
-                got += part
-                if total > len(part):
-                    log.append(f"{label} ABGESCHNITTEN bei {name!r}: {total} vorhanden")
-                time.sleep(0.2)
+                # Mit "was" je Suchbegriff abfragen (große Arbeitgeber, deren Liste sonst abbricht), sonst alle Stellen
+                for was in firm.get("was") or [None]:
+                    params = dict(base, arbeitgeber=name, size=100)
+                    if was:
+                        params["was"] = was
+                    query = f"Arbeitgeber {name}" + (f" / {was}" if was else "")
+                    part, total = fetch_ba_query(params, query, cfg.get("ba_max_pages", 6))
+                    if total > len(part):
+                        log.append(f"{label} ABGESCHNITTEN bei {name!r}{f' / {was!r}' if was else ''}: {total} vorhanden")
+                    for h in part:
+                        if h["id"] not in ids:
+                            ids.add(h["id"])
+                            got.append(h)
+                    time.sleep(0.2)
             for h in got:
                 h["employer_search"] = True
             hits += got

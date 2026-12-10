@@ -1,0 +1,41 @@
+{
+ "typ": "workable",
+ "firma": "Walaris GmbH",
+ "feed": {
+  "company": "Walaris GmbH",
+  "url": "https://apply.workable.com/walaris/",
+  "type": "workable"
+ },
+ "aufgenommen": "2026-12-09",
+ "abrufe": [
+  {
+   "url": "https://apply.workable.com/api/v1/widget/accounts/walaris",
+   "body": null,
+   "antwort": "{\"name\": \"Walaris\", \"description\": \"<p>Founded at\\nStanford University, Walaris develops autonomous AI-based solutions focused on\\nenhancing situational awareness. Our AirScout software platform uses artificial\\nintelligence, sensor fusion, and edge computing to detect threats in the air, on\\nwater, or on the ground. Our cutting-edge tech […]\", \"jobs\": [{\"title\": \"C2 Software Engineer\", \"shortcode\": \"F13BAE85C9\", \"code\": \"\", \"employment_type\": \"Full-time\", \"telecommuting\": false, \"department\": \"Engineering\", \"url\": \"https://apply.workable.com/j/F13BAE85C9\", \"shortlink\": \"https://apply.workable.com/j/F13BAE85C9\", \"application_url\": \"https://apply.workable.com/j/F13BAE85C9/apply\", \"published_on\": \"2026-11-20\", \"created_at\": \"2026-11-20\", \"country\": \"Germany\", \"city\": \"Nuremberg\", \"state\": \"Bavaria\", \"education\": \"\", \"experience\": \"\", \"function\": \"Engineering\", \"industry\": \"Information Technology and Services\", \"locations\": [{\"country\": \"Germany\", \"countryCode\": \"DE\", \"city\": \"Nuremberg\", \"region\": \"Bavaria\", \"hidden\": false}]}, {\"title\": \"DevOps & Software Test Engineer\", \"shortcode\": \"54F3F646D6\", \"code\": \"\", \"employment_type\": \"Full-time\", \"telecommuting\": false, \"department\": \"Engineering\", \"url\": \"https://apply.workable.com/j/54F3F646D6\", \"shortlink\": \"https://apply.workable.com/j/54F3F646D6\", \"application_url\": \"https://apply.workable.com/j/54F3F646D6/apply\", \"published_on\": \"2026-11-13\", \"created_at\": \"2026-11-13\", \"country\": \"Germany\", \"city\": \"Nuremberg\", \"state\": \"Bavaria\", \"education\": \"\", \"experience\": \"\", \"function\": \"Engineering\", \"industry\": \"Information Technology and Services\", \"locations\": [{\"country\": \"Germany\", \"countryCode\": \"DE\", \"city\": \"Nuremberg\", \"region\": \"Bavaria\", \"hidden\": false}]}, {\"title\": \"HR Associate\", \"shortcode\": \"E7C5802A5F\", \"code\": \"\", \"employment_type\": \"Part-time\", \"telecommuting\": false, \"department\": \"Human Resources\", \"url\": \"https://apply.workable.com/j/E7C5802A5F\", \"shortlink\": \"https://apply.workable.com/j/E7C5802A5F\", \"application_url\": \"https://apply.workable.com/j/E7C5802A5F/apply\", \"published_on\": \"2026-11-25\", \"created_at\": \"2026-11-25\", \"country\": \"Germany\", \"city\": \"Nuremberg\", \"state\": \"Bavaria\", \"education\": \"\", \"experience\": \"\", \"function\": \"Human Resources\", \"industry\": \"Information Technology and Services\", \"locations\": [{\"country\": \"Germany\", \"countryCode\": \"DE\", \"city\": \"Nuremberg\", \"region\": \"Bavaria\", \"hidden\": false}]}]}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "F13BAE85C9",
+   "url": "https://apply.workable.com/j/F13BAE85C9",
+   "title": "C2 Software Engineer",
+   "location": "Nuremberg, Germany",
+   "posted": "2026-11-20"
+  },
+  {
+   "id": "54F3F646D6",
+   "url": "https://apply.workable.com/j/54F3F646D6",
+   "title": "DevOps & Software Test Engineer",
+   "location": "Nuremberg, Germany",
+   "posted": "2026-11-13"
+  },
+  {
+   "id": "E7C5802A5F",
+   "url": "https://apply.workable.com/j/E7C5802A5F",
+   "title": "HR Associate",
+   "location": "Nuremberg, Germany",
+   "posted": "2026-11-25",
+   "kind_exclude": "Teilzeit"
+  }
+ ]
+}
