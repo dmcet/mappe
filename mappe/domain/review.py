@@ -39,6 +39,12 @@ def render_claims(
         techs[p.id] = ", ".join(p.technologies)
         for f in p.responsibilities + p.achievements:
             texts[f.id] = f.text
+    for e in cv.education:
+        texts[e.id] = (
+            f"Education: {e.qualification}, {e.institution} ({e.start or '?'}–{e.end or '?'})"
+        )
+    for c in cv.certifications:
+        texts[c.id] = f"Certification: {c.name}, {c.issuer or '?'} ({c.year or '?'})"
     for f in cv.projects + cv.publications + cv.volunteering:
         texts[f.id] = f.text
 
