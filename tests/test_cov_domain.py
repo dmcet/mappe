@@ -6,7 +6,7 @@ from mappe.domain.author import AuthorBullet
 from mappe.domain.extraction import ExtractedSkill, _skills
 from mappe.domain.listing import _clean, _to_int, from_job_posting
 from mappe.domain.match import render_cv
-from mappe.domain.models import Contact, Fact, ParsedCV, Position
+from mappe.domain.models import Certification, Contact, Education, Fact, ParsedCV, Position
 from mappe.domain.review import render_claims
 from mappe.domain.summary import merged_months
 from mappe.llm.demo import demo_author_cv, demo_listing
@@ -76,6 +76,20 @@ def test_render_claims_includes_extra_items_with_their_facts():
     lines = render_claims(cv, doc, None).splitlines()
     i = lines.index("E1: Built a CLI")
     assert lines[i + 1] == "    [proj1] Open-source CLI tool"
+
+
+def test_render_claims_shows_cited_education_and_certifications():
+    cv = _cv(
+        education=[Education(id="edu1", qualification="M.Sc. Informatik", institution="FAU")],
+        certifications=[Certification(id="cert1", name="iSAQB CPSA-F", issuer="Certible")],
+    )
+    doc = demo_author_cv().model_copy(
+        update={"profile": "Architect", "profile_fact_ids": ["edu1", "cert1"], "bullets": []}
+    )
+    text = render_claims(cv, doc, None)
+    assert "    [edu1] Education: M.Sc. Informatik, FAU (?–?)" in text
+    assert "    [cert1] Certification: iSAQB CPSA-F, Certible (?)" in text
+    assert "(unknown)" not in text
 
 
 def test_merged_months_skips_positions_without_a_valid_start():
