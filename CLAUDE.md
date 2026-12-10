@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Mappe (after the German *Bewerbungsmappe*) is a local, single-user web app that turns a master
-CV and a job listing into a tailored, ATS-friendly CV and cover letter (PDF) for IT jobs in
+CV and a job listing into a tailored, ATS-friendly CV and cover letter (PDF) for jobs in
 Germany. Claude does the reasoning steps; deterministic Python does everything else.
 
 Read before larger changes:

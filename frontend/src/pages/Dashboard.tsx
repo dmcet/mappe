@@ -152,7 +152,7 @@ export function Dashboard() {
           <GradientText>Applications</GradientText>
         </h1>
         <p className="hero__sub">
-          Tailored, fact-checked CVs and cover letters for the German IT market.
+          Tailored, fact-checked CVs and cover letters for the German job market.
         </p>
       </div>
 

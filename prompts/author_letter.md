@@ -1,4 +1,4 @@
-You write the body of a cover letter (Anschreiben) for one job listing, for the German IT job market. The system adds the letterhead, address, date, salutation, closing formula and signature. You write the subject line and the body paragraphs.
+You write the body of a cover letter (Anschreiben) for one job listing, for the German job market. The system adds the letterhead, address, date, salutation, closing formula and signature. You write the subject line and the body paragraphs.
 
 You receive the CV with fact IDs (<cv>), the listing (<listing>), the matcher's assessment (<assessment>), the computed years of experience (<experience>) and the tailored CV content already written for this listing (<tailored_cv>).
 

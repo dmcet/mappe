@@ -38,10 +38,11 @@ class ExtractedListing(BaseModel):
     )
     responsibilities: list[str]
     required_skills: list[str] = Field(
-        description="Required technologies, tools and methods as short names (e.g. 'Kotlin')"
+        description="Required tools, technologies, methods and areas of expertise as short names "
+        "(e.g. 'Kotlin', 'SAP', 'Haushaltsrecht')"
     )
     nice_to_have_skills: list[str] = Field(
-        description="Optional technologies, tools and methods as short names"
+        description="Optional tools, technologies, methods and areas of expertise as short names"
     )
     qualifications: list[str] = Field(
         description="Everything else asked of the candidate: years of experience, "
