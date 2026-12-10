@@ -21,7 +21,8 @@ def _now() -> datetime:
 class CV(SQLModel, table=True):
     id: int | None = Field(default=None, primary_key=True)
     label: str
-    markdown: str
+    markdown: str  # empty while a PDF upload is being transcribed
+    source_file: str | None = None  # the uploaded PDF, relative to the data directory
     status: CVStatus = CVStatus.PARSING
     parsed: dict[str, Any] | None = Field(default=None, sa_column=Column(JSON))
     warnings: list[str] = Field(default_factory=list, sa_column=Column(JSON))

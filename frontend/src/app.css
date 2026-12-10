@@ -435,3 +435,8 @@ td ul { margin: 0; }
 .search-progress__item--running .search-progress__dot { background: var(--pui-grad-to); animation: pui-breathe 1.2s ease-in-out infinite; }
 .search-progress__item--done .search-progress__dot { background: var(--good); }
 .search-progress__item--failed .search-progress__dot { background: var(--bad); }
+
+/* The uploaded PDF next to its transcription (CV page). */
+.pdf-preview { width: 100%; min-height: 36rem; border: 1px solid var(--pui-border, rgba(255, 255, 255, 0.15)); border-radius: 0.5rem; background: #fff; }
+.feed-index { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-top: 0.5rem; }
+.feed-index__errors { display: inline-block; }

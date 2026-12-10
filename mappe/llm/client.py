@@ -7,7 +7,7 @@ Prompt layout, built for caching (the cache matches byte-identical prefixes):
 
     system:  COMMON_SYSTEM                        identical for every step
     user:    [shared blocks]  CV, listing        identical across the steps of a run
-             [step blocks]    instructions, step context
+             [step blocks]    instructions, step context (convert_cv: the PDF itself)
              task                                 per call, never cached
 
 Measured on the API: the structured-output schema is part of the cached prefix (a call
@@ -20,6 +20,7 @@ marker on content that is never reused only adds the 25% cache-write premium.
 
 from __future__ import annotations
 
+import base64
 from dataclasses import dataclass
 from functools import lru_cache
 
@@ -61,10 +62,12 @@ COMMON_SYSTEM = (
 
 @dataclass(frozen=True)
 class Block:
-    """One text block of the user message. ``cache`` puts a cache breakpoint after it."""
+    """One block of the user message: text, or a PDF document (``pdf``, then ``text`` is
+    ignored). ``cache`` puts a cache breakpoint after it."""
 
-    text: str
+    text: str = ""
     cache: bool = False
+    pdf: bytes | None = None
 
 
 def load_prompt(name: str) -> str:
@@ -83,6 +86,10 @@ def _content(blocks: list[Block], task: str) -> list[dict]:
     marked = 0
     for block in blocks:
         item: dict = {"type": "text", "text": block.text}
+        if block.pdf is not None:
+            data = base64.standard_b64encode(block.pdf).decode("ascii")
+            source = {"type": "base64", "media_type": "application/pdf", "data": data}
+            item = {"type": "document", "source": source}
         if block.cache and marked < MAX_BREAKPOINTS:
             item["cache_control"] = {"type": "ephemeral"}
             marked += 1

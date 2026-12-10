@@ -64,7 +64,7 @@ created
 (any) → failed   (error stored, step can be retried from the UI)
 ```
 
-CV parsing is a separate, per-CV flow (`parsing → waiting_for_confirmation → confirmed`); runs can only be created with a confirmed CV.
+CV parsing is a separate, per-CV flow (`parsing → waiting_for_confirmation → confirmed`); runs can only be created with a confirmed CV. A CV uploaded as PDF starts earlier: `converting` (Claude transcribes the PDF, sent as a document block, to Markdown; step `convert_cv`) `→ waiting_for_markdown` (user gate: the Markdown next to the PDF, with the warnings of `checks/conversion.py`, which compares numbers, addresses and word coverage with the PDF's text layer) `→ parsing`. The gate comes before the parse on purpose: everything later trusts the Markdown, and the more expensive parse isn't spent on a broken transcription. The PDF is kept under `cvs/<id>/source.pdf` on the volume and deleted with the CV.
 
 **Job-search-only mode** (`APP_SEARCH_ONLY=1`): the engine queues no runs, neither new ones nor those interrupted in a working status (they continue when the app starts without the flag), and the API refuses to create or continue one with 409. CV jobs and the job search are untouched.
 

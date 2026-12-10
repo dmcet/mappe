@@ -23,7 +23,7 @@
   - a link to a job listing, or a list of links
     - the listing is fetched automatically via HTTP (schema.org `JobPosting` JSON-LD first, then main-text extraction)
     - if fetching fails (bot protection, login wall, JS-only page), the user pastes the listing text in the UI
-  - a CV in Markdown format of the candidate
+  - the candidate's CV, pasted as Markdown or uploaded as PDF. A PDF is transcribed to Markdown by Claude (verbatim, nothing added); Python compares the result with the PDF's own text, and the user checks the Markdown next to the PDF before anything is extracted from it
   - the web UI remembers CVs, so the same (already parsed and confirmed) CV can be reused for multiple positions at different points in time
   - a list of requirements to check the listing against (e.g. desired benefits, job location, remote work, onsite days, salary range)
     - each requirement is marked as **must-have** (failing it stops the run before any expensive step) or **nice-to-have** (influences the match score)

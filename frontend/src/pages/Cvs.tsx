@@ -11,6 +11,7 @@ export function Cvs() {
   const cvs = useResource(() => api.cvs(), [version("any")]);
   const [label, setLabel] = useState("");
   const [markdown, setMarkdown] = useState("");
+  const [pdf, setPdf] = useState<File | null>(null);
   const action = useAction();
   const navigate = useNavigate();
 
@@ -40,14 +41,16 @@ export function Cvs() {
               </footer>
             </GlassCard>
           ))}
-          {cvs.data && cvs.data.length === 0 && <p className="empty">No CVs yet. Paste your first one.</p>}
+          {cvs.data && cvs.data.length === 0 && <p className="empty">No CVs yet. Add your first one.</p>}
         </div>
-        <Section title="Add a CV" eyebrow="Markdown">
+        <Section title="Add a CV" eyebrow="PDF or Markdown">
           <form
             className="stack"
             onSubmit={async (e) => {
               e.preventDefault();
-              const cv = await action.run(() => api.createCv(label, markdown));
+              const cv = await action.run(() =>
+                pdf ? api.createCvFromPdf(label, pdf) : api.createCv(label, markdown),
+              );
               if (cv) navigate(`/cvs/${cv.id}`);
             }}
           >
@@ -56,12 +59,27 @@ export function Cvs() {
               <input value={label} onChange={(e) => setLabel(e.target.value)} placeholder="Master CV (DE)" required />
             </label>
             <label>
-              CV (Markdown)
-              <textarea rows={14} value={markdown} onChange={(e) => setMarkdown(e.target.value)} required />
+              CV as PDF (or paste it below)
+              <input
+                type="file"
+                accept="application/pdf,.pdf"
+                onChange={(e) => setPdf(e.target.files?.[0] ?? null)}
+              />
             </label>
+            {pdf ? (
+              <p className="hint">
+                Claude transcribes the PDF to Markdown. You check the text next to the PDF before anything is
+                extracted from it.
+              </p>
+            ) : (
+              <label>
+                CV (Markdown)
+                <textarea rows={14} value={markdown} onChange={(e) => setMarkdown(e.target.value)} required />
+              </label>
+            )}
             <ErrorNote error={action.error} />
             <Button type="submit" variant="glow" sparkle loading={action.busy}>
-              Parse CV
+              {pdf ? "Upload PDF" : "Parse CV"}
             </Button>
           </form>
         </Section>
