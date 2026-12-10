@@ -41,9 +41,9 @@ def parse_links(html_text: str, feed: dict, base_url: str, muster: str | None = 
         title = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", inner)).split())[:200]
         title = re.sub(r"\s*(Externer Link|\(Öffnet neues Fenster\)|Jetzt bewerben)\s*", " ", title).strip()  # KBA, dbh
         title = re.sub(r"^(?:Zur Person|Interner Link zu der Seite)\s*:\s*", "", title)  # KBS, KKH
-        if re.fullmatch(r"(?:(?:mehr erfahren|weiterlesen|mehr|details|zur stelle|zum stellenangebot|zum job|job ansehen|stelle ansehen|more|read more|learn more)\W*)+",
+        if re.fullmatch(r"(?:(?:mehr erfahren|weiterlesen|mehr|details(?: ansehen)?|zur stelle|zum stellenangebot|zum job|job ansehen|stelle ansehen|more|read more|learn more)\W*)+",
                         title, re.I):
-            # DSV, OGE: Linktext ist nur "Mehr erfahren", der Titel steht in der Überschrift davor (höchstens 1500 Zeichen).
+            # DSV, OGE, AUCOTEC ("Details ansehen"): Linktext ist nur "Mehr erfahren", der Titel steht in der Überschrift davor (höchstens 1500 Zeichen).
             # MB-Satellite: Tabelle, der Titel steht in der ersten Zelle derselben Zeile – die nähere Fundstelle gilt.
             stueck = html_text[max(0, treffer.start() - 1500):treffer.start()]
             davor = list(re.finditer(r"<h[1-4]\b[^>]*>(.*?)</h[1-4]>", stueck, re.I | re.S))

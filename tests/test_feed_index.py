@@ -71,7 +71,7 @@ def test_feeds_come_from_the_source_list(tmp_path, monkeypatch):
             "feed_typ": "personio",
             "ba_arbeitgeber": ["Beta"],
         },
-        {"name": "Gamma", "ba_arbeitgeber": ["Gamma GmbH"]},
+        {"name": "Gamma", "ba_arbeitgeber": ["Gamma GmbH"], "ba_was": ["Entwickler", "IT"]},
     ]
     path = tmp_path / "quellen.jsonl"
     path.write_text("\n".join(json.dumps(r) for r in rows) + "\n\n", encoding="utf-8")
@@ -92,7 +92,12 @@ def test_feeds_come_from_the_source_list(tmp_path, monkeypatch):
     }
     assert feeds[0].sector == "Banking" and feeds[3].sector is None
     assert feeds[2].spec == {"company": "Acme", "terms": ["Acme AG"], "ohne": ["Acme Bau"]}
-    assert feeds[4].spec["ohne"] == []
+    assert feeds[4].spec == {
+        "company": "Gamma",
+        "terms": ["Gamma GmbH"],
+        "ohne": [],
+        "was": ["Entwickler", "IT"],
+    }
 
     real = index.load_feeds()  # the list that ships with the app
     assert len(real) > 500 and len({f.key for f in real}) == len(real)

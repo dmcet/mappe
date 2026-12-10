@@ -19,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from .. import netz
 from ..basis import BERUF, GENDER, Zeile, _param, fetch_seiten
 from .aok import parse_aok
+from .avature import fetch_avature
 from .bite import fetch_bite
 from .cornerstone import fetch_cornerstone
 from .concludis import fetch_concludis, parse_concludis
@@ -36,12 +37,14 @@ from .kasten import parse_kasten
 from .ldbv import parse_ldbv
 from .lever import fetch_lever, parse_ashby
 from .links import parse_links
+from .myjobboard import fetch_myjobboard
 from .myjobshop import fetch_myjobshop
 from .oracle import fetch_oracle
 from .pcsx import fetch_pcsx
 from .persis import parse_persis
 from .personio import parse_personio
 from .phenom import fetch_phenom
+from .piasp import fetch_piasp
 from .recruitee import parse_recruitee
 from .rexx import fetch_rexx
 from .rss import parse_rss
@@ -54,6 +57,7 @@ from .softgarden import fetch_softgarden
 from .successfactors import fetch_successfactors
 from .tke import fetch_tke
 from .transnetbw import parse_transnetbw
+from .workable import fetch_workable
 from .workday import fetch_workday
 
 
@@ -84,6 +88,14 @@ def detect_feed_type(url: str) -> str | None:
         return "cornerstone"
     if host.endswith("interamt.de") and "trefferliste" in path:
         return "interamt"
+    if host == "apply.workable.com":
+        return "workable"
+    if host.endswith("myjobboard.de"):
+        return "myjobboard"
+    if host.endswith(".pi-asp.de") and "/bewerber-web" in path:
+        return "piasp"
+    if path.rstrip("/").endswith("/careers/searchjobs"):
+        return "avature"
     return None
 
 
@@ -195,6 +207,9 @@ def _browser(feed: dict) -> list[dict]:
     return parse_links(text, feed, feed["url"], feed.get("muster"), "browser")
 
 
+# Typen, die Playwright brauchen (Sammellauf): ohne Abnahme beim Eintragen, ohne Aufnahme für die Tests, nicht nach Mappe
+BROWSER_TYPEN = frozenset({"browser", "piasp"})
+
 # Typ -> Abruf(feed). Die Reihenfolge ist ohne Bedeutung; tests/test_antworten.py prüft, dass jeder Typ eine Aufnahme hat.
 LESER = {
     "personio": _personio,
@@ -233,6 +248,10 @@ LESER = {
     "lever": fetch_lever,
     "ashby": _ashby,
     "cornerstone": fetch_cornerstone,
+    "workable": fetch_workable,
+    "myjobboard": fetch_myjobboard,
+    "avature": fetch_avature,
+    "piasp": fetch_piasp,
     "json": _json,
     "html": _html,
     "browser": _browser,

@@ -36,6 +36,7 @@ SOURCE_FIELDS = {
     "feed_muster",
     "ba_arbeitgeber",
     "ba_ohne",
+    "ba_was",
 }
 
 
@@ -80,9 +81,9 @@ def test_every_source_has_a_reader_and_every_reader_a_recording():
     recorded = {json.loads(p.read_text(encoding="utf-8"))["typ"] for p in RECORDINGS}
     used = {s["feed_typ"] for s in sources() if s.get("feed_typ")}
     assert used <= set(quellen.LESER)
-    # "browser" needs a browser Mappe doesn't have; it shares the reader of "html".
-    assert (set(quellen.LESER) | used) - recorded == {"browser"}
-    assert "browser" not in used
+    # Browser readers need a browser Mappe doesn't have: no recording, and no source uses them.
+    assert (set(quellen.LESER) | used) - recorded == quellen.BROWSER_TYPEN
+    assert not used & quellen.BROWSER_TYPEN
 
 
 def test_source_list_has_only_the_known_fields():

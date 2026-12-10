@@ -73,6 +73,8 @@ def load_feeds(path: Path | None = None) -> list[Feed]:
             feeds.append(Feed(f"{name} · {url}", name, kind, host, sector, spec))
         if row.get("ba_arbeitgeber") and (not urls or kind in LINK_READERS):
             spec = {"company": name, "terms": row["ba_arbeitgeber"], "ohne": row.get("ba_ohne", [])}
+            if row.get("ba_was"):  # large employers: one query per search term
+                spec["was"] = row["ba_was"]
             feeds.append(Feed(f"ba:{name}", name, "ba", BA_HOST, sector, spec))
     return feeds
 
