@@ -320,6 +320,7 @@
 {"ba_arbeitgeber": ["Christian-Albrechts-Universität"], "branche": "Hochschul- & Wissenschafts-IT", "karriereseite": "https://www.uni-kiel.de/", "name": "Christian-Albrechts-Universität zu Kiel"}
 {"feed_typ": "personio", "feed_url": ["https://chrono24.jobs.personio.de/xml"], "name": "Chrono24"}
 {"branche": "Kirchliche und Wohlfahrts-IT", "feed_typ": "recruitee", "feed_url": ["https://churchdesk.recruitee.com/api/offers/"], "karriereseite": "https://career.churchdesk.com/", "name": "ChurchDesk GmbH"}
+{"branche": "Marktforschung, Handelsdaten & Datenprodukte", "feed_typ": "ashby", "feed_url": ["https://jobs.ashbyhq.com/Cint"], "karriereseite": "https://jobs.ashbyhq.com/Cint", "name": "Cint"}
 {"ba_arbeitgeber": ["CISPA"], "branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "html", "feed_url": ["https://career.cispa.de/jobs"], "karriereseite": "https://career.cispa.de/jobs", "name": "CISPA"}
 {"branche": "Kommunale IT-Dienstleister anderer Länder", "feed_muster": "gute-einstellung\\.stadt-muenster\\.de/jobposting/", "feed_typ": "html", "feed_url": ["https://www.citeq.de/karriere"], "karriereseite": "https://www.citeq.de/karriere", "name": "citeq (Stadt Münster)"}
 {"ba_arbeitgeber": ["Citkomm"], "branche": "Kommunale IT-Dienstleister anderer Länder", "karriereseite": "https://www.citkomm.de", "name": "Citkomm"}
@@ -378,6 +379,7 @@
 {"branche": "Abrechnungszentren und Apothekensoftware im Gesundheitswesen", "feed_typ": "personio", "feed_url": ["https://dampsoft.jobs.personio.de/xml"], "karriereseite": "https://www.dampsoft.de/karriere/", "name": "DAMPSOFT"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "workday", "feed_url": ["https://danaher.wd1.myworkdayjobs.com/DanaherJobs"], "karriereseite": "https://www.leica-microsystems.com/company/careers/", "name": "Danaher Deutschland (inkl. Leica Microsystems)"}
 {"ba_arbeitgeber": ["Data Modul"], "branche": "Elektrotechnik", "feed_typ": "rexx", "feed_url": ["https://career.data-modul.com/de"], "karriereseite": "https://career.data-modul.com/de", "name": "Data Modul"}
+{"branche": "Software für IT-Betrieb, Monitoring & Datenbanken", "feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/datadog/jobs"], "karriereseite": "https://careers.datadoghq.com/", "name": "Datadog"}
 {"ba_arbeitgeber": ["Dataport"], "feed_typ": "rexx", "feed_url": ["https://karriere.dataport.de/stellenangebote.html"], "karriereseite": "https://karriere.dataport.de/stellenangebote.html", "name": "Dataport"}
 {"feed_typ": "workday", "feed_url": ["https://datev.wd3.myworkdayjobs.com/Datev_Careers"], "name": "DATEV eG"}
 {"feed_typ": "workday", "feed_url": ["https://iqvia.wd1.myworkdayjobs.com/IQVIA?q=DAVASO"], "karriereseite": "https://www.davaso.de/karriere", "name": "DAVASO (IQVIA)"}
@@ -522,6 +524,7 @@
 {"feed_muster": "/jobs/[^/]+/\\d+", "feed_typ": "html", "feed_url": ["https://karriere.dvz-mv.de/"], "karriereseite": "https://karriere.dvz-mv.de/", "name": "DVZ Datenverarbeitungszentrum Mecklenburg-Vorpommern"}
 {"ba_arbeitgeber": ["Wertpapier- Service Bank"], "feed_muster": "/job/\\d+/", "feed_typ": "html", "feed_url": ["https://dwpbank.softgarden.io/de/vacancies"], "karriereseite": "https://www.dwpbank.de/karriere/", "name": "dwpbank (Deutsche WertpapierService Bank)"}
 {"ba_arbeitgeber": ["DWS"], "branche": "Asset Management, Fondsgesellschaften & Spezialfinanzierer", "karriereseite": "https://careers.dws.com/", "name": "DWS Group"}
+{"branche": "Marktforschung, Handelsdaten & Datenprodukte", "feed_typ": "workday", "feed_url": ["https://dynata.wd108.myworkdayjobs.com/careers"], "karriereseite": "https://dynata.wd108.myworkdayjobs.com/careers", "name": "Dynata"}
 {"feed_typ": "successfactors", "feed_url": ["https://jobs.dzbank.de/search/?q=&locationsearch="], "karriereseite": "https://jobs.dzbank.de/search/", "name": "DZ BANK"}
 {"branche": "Banken & Versicherungen inkl. Banken-IT", "feed_typ": "html", "feed_url": ["https://vr.mein-check-in.de/dzhyp"], "karriereseite": "https://dzhyp.de/de/karriere/", "name": "DZ HYP AG"}
 {"ba_arbeitgeber": ["DZNE"], "branche": "Großforschung, Wetter und Raumfahrt", "karriereseite": "https://www.dzne.de/en/career/jobs/", "name": "DZNE Neurodegenerative Erkrankungen"}
@@ -923,6 +926,7 @@
 {"branche": "Unternehmenssoftware-Hersteller", "feed_typ": "html", "feed_url": ["https://ingentis.onlyfy.jobs/en"], "karriereseite": "https://www.ingentis.com/karriere", "name": "Ingentis"}
 {"branche": "Bahn & öffentlicher Verkehr", "feed_typ": "rexx", "feed_url": ["https://init-portal-hansecom.rexx-systems.com/stellenangebote.html"], "karriereseite": "https://cs.initse.com/karriere/", "name": "INIT Cloud Solutions / HanseCom (init-Gruppe)"}
 {"ba_arbeitgeber": ["init innovation in traffic systems"], "feed_typ": "rexx", "feed_url": ["https://init-portal.rexx-recruitment.com/stellenangebote.html"], "karriereseite": "https://www.initse.com/ende/jobs/", "name": "init SE"}
+{"branche": "Kernsysteme für Versicherungen & Banken", "feed_typ": "html", "feed_url": ["https://karriere.innovas.de/stellenangebote-it/"], "karriereseite": "https://karriere.innovas.de/stellenangebote-it/", "name": "innovas"}
 {"ba_arbeitgeber": ["INTER Krankenversicherung"], "branche": "Banken & Versicherungen inkl. Banken-IT", "feed_typ": "html", "feed_url": ["https://jobs.guidecom.de/jobportal/inter/viewAusschreibungen.html"], "karriereseite": "https://jobs.guidecom.de/jobportal/inter/viewAusschreibungen.html", "name": "INTER Versicherungsgruppe"}
 {"ba_arbeitgeber": ["InterCard"], "karriereseite": "https://www.intercard.org/", "name": "InterCard"}
 {"branche": "Bausparkassen und Kreditauskunfteien", "feed_muster": "/jobs/", "feed_typ": "html", "feed_url": ["https://jobs.interhyp.de/category/software-engineering/c0cc9caf-8f3e-46c6-8dfc-78f5f50cc4dc"], "karriereseite": "https://jobs.interhyp.de/", "name": "Interhyp AG"}
