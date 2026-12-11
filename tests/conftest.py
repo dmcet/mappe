@@ -145,7 +145,11 @@ def fake_llm(monkeypatch):
 
 
 class FakeEmbedder:
-    """Bag-of-words vectors: deterministic, instant, no model download."""
+    """Bag-of-words vectors: deterministic, instant, no model download.
+
+    Words are bucketed with crc32, not ``hash()``: that one is salted per process, so the
+    vectors (and with them the ranking of near-ties) would change from run to run.
+    """
 
     name = "fake"
 
@@ -154,6 +158,7 @@ class FakeEmbedder:
 
     def embed(self, texts):
         import re
+        import zlib
 
         import numpy as np
 
@@ -161,7 +166,7 @@ class FakeEmbedder:
         out = np.zeros((len(texts), 256), dtype=np.float32)
         for i, text in enumerate(texts):
             for word in re.findall(r"\w+", text.casefold()):
-                out[i, hash(word) % 256] += 1.0
+                out[i, zlib.crc32(word.encode("utf-8")) % 256] += 1.0
         return out
 
 
