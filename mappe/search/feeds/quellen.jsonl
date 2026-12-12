@@ -839,6 +839,7 @@
 {"feed_typ": "personio", "feed_url": ["https://governikus.jobs.personio.de/xml"], "karriereseite": "https://governikus.jobs.personio.de/", "name": "Governikus"}
 {"branche": "Entwicklerwerkzeuge, Middleware & JVM-Ökosystem", "feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/gradle/jobs"], "karriereseite": "https://gradle.com/careers/", "name": "Gradle (Develocity)"}
 {"branche": "Software für IT-Betrieb, Monitoring & Datenbanken", "feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs"], "karriereseite": "https://job-boards.greenhouse.io/grafanalabs", "name": "Grafana Labs"}
+{"branche": "Energieversorger & Netzbetreiber", "feed_typ": "personio", "feed_url": ["https://gpe.jobs.personio.de/xml"], "karriereseite": "https://green-planet-energy.de/", "name": "Green Planet Energy"}
 {"branche": "IT-Sicherheit", "feed_typ": "personio", "feed_url": ["https://greenbone-ag.jobs.personio.de/xml"], "karriereseite": "https://www.greenbone.net/karriere/", "name": "Greenbone AG"}
 {"ba_arbeitgeber": ["Greenovative"], "branche": "Elektrotechnik", "feed_typ": "html", "feed_url": ["https://www.greenovative.de/karriere/stellenanzeigen/"], "karriereseite": "https://www.greenovative.de/karriere/stellenanzeigen/", "name": "Greenovative"}
 {"branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://jobapplication.hrworks.de/de?companyId=jfec98a"], "karriereseite": "https://www.greenpocket.com/", "name": "GreenPocket"}
