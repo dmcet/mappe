@@ -2302,7 +2302,7 @@
 {"ba_arbeitgeber": ["XIMA MEDIA"], "branche": "Fachsoftware Steuer/Recht/Buchhaltung/Verwaltung", "feed_typ": "html", "feed_url": ["https://www.xima.de/karriere"], "karriereseite": "https://www.xima.de/karriere", "name": "XIMA MEDIA GmbH"}
 {"ba_arbeitgeber": ["xitavis"], "karriereseite": "https://www.xitavis.com/karriere/", "name": "xitavis GmbH"}
 {"ba_arbeitgeber": ["XXXLutz"], "branche": "Handel Non-Food – Konzern- und Verbund-IT", "karriereseite": "https://karriere.xxxlutz.at/", "name": "XXXLutz Deutschland (XXXLdigital)"}
-{"feed_typ": "ashby", "feed_url": ["https://jobs.ashbyhq.com/yazio"], "karriereseite": "https://www.yazio.com/en/jobs", "name": "YAZIO GmbH"}
+{"branche": "Consumer-Apps & App-Produktfirmen", "feed_typ": "ashby", "feed_url": ["https://jobs.ashbyhq.com/yazio"], "karriereseite": "https://www.yazio.com/en/jobs", "name": "YAZIO GmbH"}
 {"ba_arbeitgeber": ["Yokogawa"], "branche": "Messtechnik", "feed_typ": "html", "feed_url": ["https://www.yokogawa.com/de/about/careers/"], "karriereseite": "https://www.yokogawa.com/de/", "name": "Yokogawa Deutschland"}
 {"feed_typ": "successfactors", "feed_url": ["https://jobs.yunextraffic.com/search/?q=&locationsearch=Germany"], "karriereseite": "https://jobs.yunextraffic.com/", "name": "Yunex Traffic"}
 {"ba_arbeitgeber": ["Zalando SE"], "feed_typ": "html", "feed_url": ["https://jobs.zalando.com/en/jobs"], "karriereseite": "https://jobs.zalando.com", "name": "Zalando SE"}
