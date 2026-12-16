@@ -61,6 +61,7 @@
 {"branche": "Konsumgüter-Konzern-IT", "feed_typ": "successfactors", "feed_url": ["https://careers.kaercher.com/search/?q=&locationsearch=Deutschland"], "karriereseite": "https://careers.kaercher.com/", "name": "Alfred Kärcher SE & Co. KG"}
 {"ba_arbeitgeber": ["Alfred-Wegener-Institut"], "branche": "Großforschung, Wetter und Raumfahrt", "karriereseite": "https://www.awi.de/en/work-study/jobs.html", "name": "Alfred-Wegener-Institut (AWI)"}
 {"ba_arbeitgeber": ["Allane"], "branche": "Asset Management, Fondsgesellschaften & Spezialfinanzierer", "feed_typ": "personio", "feed_url": ["https://allane.jobs.personio.de/xml"], "karriereseite": "https://allane.jobs.personio.de", "name": "Allane Mobility Group (Allane SE)"}
+{"feed_typ": "personio", "feed_url": ["https://allgeier-inovar-gmbh.jobs.personio.com/xml"], "karriereseite": "https://www.allgeier-inovar.de/karriere", "name": "Allgeier Inovar GmbH"}
 {"ba_arbeitgeber": ["Allgeier IT"], "name": "Allgeier IT GmbH Düsseldorf"}
 {"branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://www.mein-check-in.de/auew"], "karriereseite": "http://www.auew.de/karriere/", "name": "Allgäuer Überlandwerk"}
 {"ba_arbeitgeber": ["Alliance Healthcare Deutschland"], "branche": "Abrechnungszentren und Apothekensoftware im Gesundheitswesen", "karriereseite": "https://www.alliance-healthcare.de/karriere", "name": "Alliance Healthcare Deutschland (Cencora)"}
