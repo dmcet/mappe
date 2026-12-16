@@ -27,6 +27,7 @@ from .dvinci import parse_dvinci
 from .elastic import fetch_elastic
 from .greenhouse import greenhouse_board, parse_greenhouse
 from .henkel import fetch_henkel
+from .hibob import fetch_hibob
 from .hrxml import fetch_hrxml
 from .interamt import parse_interamt
 from .jibe import fetch_jibe
@@ -84,6 +85,8 @@ def detect_feed_type(url: str) -> str | None:
         return "lever"
     if "ashbyhq.com" in host:
         return "ashby"
+    if host.endswith(".careers.hibob.com"):
+        return "hibob"
     if host.endswith(".csod.com") and "/careersite/" in path:
         return "cornerstone"
     if host.endswith("interamt.de") and "trefferliste" in path:
@@ -245,6 +248,7 @@ LESER = {
     "phenom": fetch_phenom,
     "pcsx": fetch_pcsx,
     "henkel": fetch_henkel,
+    "hibob": fetch_hibob,
     "lever": fetch_lever,
     "ashby": _ashby,
     "cornerstone": fetch_cornerstone,
