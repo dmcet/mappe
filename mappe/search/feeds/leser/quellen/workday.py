@@ -63,13 +63,17 @@ def _walk_facets(facets: list) -> list[dict]:
     return out
 
 
-def workday_germany_facet(facets: list) -> dict:
-    """Facette, die auf Deutschland einschränkt: Länderfacette, sonst deutsche Standorte."""
+def workday_germany_facet(facets: list) -> dict | None:
+    """Facette, die auf Deutschland einschränkt: Länderfacette, sonst deutsche Standorte. None: die Karriereseite
+    hat erkennbar nur Stellen im Ausland (Fluence, 16.12.2026: sonst kamen alle Auslandsstellen)."""
     flat = _walk_facets(facets)
     for f in flat:
         if re.search(r"country", f.get("facetParameter") or "", re.I):
             ids = [v["id"] for v in f.get("values") or [] if re.fullmatch(r"germany|deutschland", v.get("descriptor") or "", re.I)]
-            return {f["facetParameter"]: ids} if ids else {}
+            if ids:
+                return {f["facetParameter"]: ids}
+            vals = f.get("values") or []
+            return None if vals and all(FOREIGN.search(v.get("descriptor") or "") for v in vals) else {}
     for f in flat:
         if (f.get("facetParameter") or "").lower() == "locations":
             vals = f.get("values") or []
@@ -78,6 +82,8 @@ def workday_germany_facet(facets: list) -> dict:
             ids = [v["id"] for v in vals if not FOREIGN.search(v.get("descriptor") or "")]
             if ids and len(ids) < len(vals):
                 return {"locations": ids}
+            if vals and not ids:
+                return None
     return {}
 
 
@@ -107,7 +113,10 @@ def fetch_workday(feed: dict) -> list[dict]:
     host, site, api, searches, facets = workday_endpoint(feed["url"])
     if not any(re.search(r"country|locations", k, re.I) for k in facets):
         probe = netz.post_json(api, {"appliedFacets": facets, "limit": 1, "offset": 0, "searchText": ""})
-        facets = {**facets, **workday_germany_facet(probe.get("facets"))}
+        de = workday_germany_facet(probe.get("facets"))
+        if de is None:
+            return []
+        facets = {**facets, **de}
     hits = []
     for s in searches:
         total = 0
