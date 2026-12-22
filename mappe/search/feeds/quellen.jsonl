@@ -822,6 +822,7 @@
 {"ba_arbeitgeber": ["Pohl-Boskamp"], "branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "rexx", "feed_url": ["https://www.pohl-boskamp.de/karriere/stellenangebote/"], "karriereseite": "https://www.pohl-boskamp.de/karriere", "name": "G. Pohl-Boskamp"}
 {"branche": "Konsumgüter-Konzern-IT", "feed_typ": "rexx", "feed_url": ["https://jobs.gabor.com/"], "karriereseite": "https://jobs.gabor.com/", "name": "Gabor Shoes"}
 {"branche": "Software Wohnungswirtschaft/Immobilienverwaltung", "feed_typ": "html", "feed_url": ["https://www.gag-koeln.de/unternehmen/karriere"], "karriereseite": "https://www.gag-koeln.de/unternehmen/karriere", "name": "GAG Immobilien AG"}
+{"ba_arbeitgeber": ["Gamma Communications"], "branche": "Telekommunikation", "karriereseite": "https://gammagroup.co/company/careers-vacancies-germany/", "name": "Gamma Communications GmbH"}
 {"ba_arbeitgeber": "Gantner Electronic", "branche": "Zeiterfassung, Zutrittskontrolle & Workforce-Management", "karriereseite": "https://gantner.com/en/about-us/career/jobs-germany", "name": "Gantner Electronic"}
 {"ba_arbeitgeber": ["GASAG"], "branche": "Energieversorger & Netzbetreiber", "karriereseite": "https://www.gasag-gruppe.de/karriere/stellenangebote/", "name": "GASAG AG"}
 {"ba_arbeitgeber": ["Gauss Fusion"], "branche": "Kerntechnik und Endlagerung", "feed_typ": "personio", "feed_url": ["https://gauss.jobs.personio.com/xml"], "karriereseite": "https://www.gauss-fusion.com/", "name": "Gauss Fusion"}
