@@ -2221,6 +2221,7 @@
 {"ba_arbeitgeber": ["Transdev"], "branche": "Bahn & öffentlicher Verkehr", "karriereseite": "https://www.transdev.de/de/karriere/stellenangebote", "name": "Transdev GmbH"}
 {"branche": "Lebensmittel – Konzern-IT", "feed_muster": "/de/jobs/[0-9]", "feed_typ": "html", "feed_url": ["https://job.transgourmet-deutschland.de/de/jobs"], "karriereseite": "https://job.transgourmet-deutschland.de/de/jobs", "name": "Transgourmet Deutschland"}
 {"feed_typ": "transnetbw", "feed_url": ["https://webservices.transnetbw.de/jobs/json/"], "karriereseite": "https://jobs.transnetbw.de/Jobs/1", "name": "TransnetBW GmbH"}
+{"branche": "Logistik & Post", "feed_typ": "workday", "feed_url": ["https://trimble.wd1.myworkdayjobs.com/TrimbleCareers"], "karriereseite": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers", "name": "Transporeon"}
 {"branche": "Touristik, Reise & Ticketing", "feed_typ": "personio", "feed_url": ["https://travelcircus.jobs.personio.de/xml"], "karriereseite": "https://travelcircus.jobs.personio.de", "name": "Travelcircus GmbH"}
 {"branche": "IT-Sicherheit", "feed_typ": "workday", "feed_url": ["https://trendmicro.wd3.myworkdayjobs.com/External_TrendLife"], "karriereseite": "https://www.trendmicro.com/de_de/about/careers.html", "name": "Trend Micro Deutschland"}
 {"branche": "Energieversorger & Netzbetreiber", "feed_typ": "html", "feed_url": ["https://jobs.trianel.com/jobportal/trianel/viewAusschreibungen.html"], "karriereseite": "https://www.trianel.com/karriere/jobs", "name": "Trianel"}
