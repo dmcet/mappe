@@ -1,0 +1,56 @@
+{
+ "typ": "json",
+ "firma": "Helmholtz-Gemeinschaft (Zentren)",
+ "feed": {
+  "company": "Helmholtz-Gemeinschaft (Zentren)",
+  "url": "https://www.helmholtz.de/api/v1/jobs/?search%5Bpage%5D=1",
+  "type": "json",
+  "param": {
+   "liste": "content.colPos0.0.content.data.documents.list.results",
+   "titel": "title",
+   "ort": "teaser",
+   "id": "url",
+   "link": "url"
+  }
+ },
+ "aufgenommen": "2026-12-23",
+ "abrufe": [
+  {
+   "url": "https://www.helmholtz.de/api/v1/jobs/?search%5Bpage%5D=1",
+   "body": null,
+   "antwort": "{\"id\": 100183, \"type\": \"Standard\", \"slug\": \"/jobs\", \"media\": [], \"seo\": {\"title\": \"api.helmholtz.de.org: Jobs\", \"meta\": [{\"name\": \"generator\", \"content\": \"TYPO3 CMS x T3Headless\"}], \"link\": [{\"rel\": \"alternate\", \"hreflang\": \"de-DE\", \"href\": \"https://www.helmholtz.de/api/v1/jobs/\"}, {\"rel\": \"alternate\", \"hreflang\": \"en-EN\", \"href\": \"https://www.helmholtz.de/api/v1/en/jobs/\"}, {\"rel\": \"alternate\", \"hreflang\": \"x-default\", \"href\": \"https://www.helmholtz.de/api/v1/jobs/\"}], \"htmlAttrs\": {\"lang\": \"de\", \"dir\": null}, \"bodyAttrs\": {\"class\": \"pid-100183 layout-layout-0\"}}, \"meta\": {\"title\": \"Jobs\", \"subtitle\": \"\", \"abstract\": \"\", \"description\": \"\", \"keywords\": \"\", \"canonical\": \"\", \"robots\": {\"noIndex\": false, \"noFollow\": false}, \"author\": \"\", \"ogTitle\": \"Jobs\", \"ogDescription\": \"\", \"ogImage\": null, \"twitterTitle\": \"Jobs\", \"twitterDescription\": \"\", \"twitterCard\": \"summary\", \"twitterImage\": null}, \"categories\": \"\", \"breadcrumbs\": [], \"appearance\": {\"layout\": \"layout-0\", \"backendLayout\": \"default\"}, \"content\": {\"colPos0\": [{\"id\": 101718, \"type\": \"solr_pi_results\", \"colPos\": 0, \"categories\": \"\", \"appearance\": {\"layout\": \"default\", \"frameClass\": \"default\", \"spaceBefore\": \"\", \"spaceAfter\": \"\"}, \"content\": {\"header\": \"\", \"subheader\": \"\", \"headerLayout\": 0, \"headerPosition\": \"\", \"headerLink\": \"\", \"data\": {\"form\": {\"additionalFilters\": [], \"existingParameters\": null, \"pluginNamespace\": \"search\", \"name\": null, \"value\": null, \"pageUid\": null, \"languageUid\": null, \"query\": null}, \"documents\": {\"pagination\": {\"currentPage\": 1, \"numberOfPages\": 31}, \"list\": {\"count\": 303, \"results\": [{\"mark\": \"Work placement\", \"title\": \"Studentische Pflichtpraktika sowie Grund-/Vorpraktikum m/w/d\", \"subtitle\": \"Forschungszentrum Jülich\", \"teaser\": \"Standort: Jülich\", \"url\": \"https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-029\", \"isExternal\": true}, {\"mark\": \"Work placement\", \"title\": \"Studentische freiwillige, studienbegleitende Praktika von maximal drei Monaten Dauer\", \"subtitle\": \"Forschungszentrum Jülich\", \"teaser\": \"Standort: Jülich\", \"url\": \"https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-030\", \"isExternal\": true}, {\"mark\": \"Work placement\", \"title\": \"Freiwillige Praktika ohne Studienbezug\", \"subtitle\": \"Forschungszentrum Jülich\", \"teaser\": \"Standort: Jülich\", \"url\": \"https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-031\", \"isExternal\": true}, {\"mark\": \"Work placement\", \"title\": \"Verpflichtende Praktika ohne Studienbezug m/w/d\", \"subtitle\": \"Forschungszentrum Jülich\", \"teaser\": \"Standort: Jülich\", \"url\": \"https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-033\", \"isExternal\": true}, {\"mark\": \"Work placement\", \"title\": \"Schülerpflichtpraktikum (w/m/d)\", \"subtitle\": \"Forschungszentrum Jülich\", \"teaser\": \"Standort: Jülich\", \"url\": \"https://www.fz-juelich.de/de/karriere/stellenangebote/2023P-001\", \"isExternal\": true}]}}, \"facets\": [{\"type\": \"options\", \"name\": \"fieldOfWork\", \"label\": \"Arbeitsbereich\", \"options\": [{\"label\": \"Administration, Verwaltung\", \"type\": \"radio\", \"value\": \"Administration, Verwaltung\", \"documentCount\": 9, \"selected\": false}, {\"label\": \"Administrative staff\", \"type\": \"radio\", \"value\": \"Administrative staff\", \"documentCount\": 25, \"selected\": false}, {\"label\": \"Auszubildende\", \"type\": \"radio\", \"value\": \"Auszubildende\", \"documentCount\": 7, \"selected\": false}, {\"label\": \"Diplom & Master\", \"type\": \"radio\", \"value\": \"Diplom & Master\", \"documentCount\": 7, \"selected\": false}, {\"label\": \"Diploma & Master Thesis\", \"type\": \"radio\", \"value\": \"Diploma & Master Thesis\", \"documentCount\": 4, \"selected\": false}]}, {\"type\": \"options\", \"name\": \"headquarter\", \"label\": \"Standort\", \"options\": [{\"label\": \"Antarktis (Neumayer Station)\", \"type\": \"radio\", \"value\": \"Antarktis (Neumayer Station)\", \"documentCount\": 4, \"selected\": false}, {\"label\": \"Berlin\", \"type\": \"radio\", \"value\": \"Berlin\", \"documentCount\": 18, \"selected\": false}, {\"label\": \"Bonn\", \"type\": \"radio\", \"value\": \"Bonn\", \"documentCount\": 13, \"selected\": false}, {\"label\": \"Brainergy Park Jülich\", \"type\": \"radio\", \"value\": \"Brainergy Park Jülich\", \"documentCount\": 7, \"selected\": false}, {\"label\": \"Bremen\", \"type\": \"radio\", \"value\": \"Bremen\", \"documentCount\": 1, \"selected\": false}]}, {\"type\": \"options\", \"name\": \"center\", \"label\": \"Zentrum\", \"options\": [{\"label\": \"Alfred-Wegener-Institut, Helmholtz-Zentrum für Polar- und Meeresforschung\", \"type\": \"radio\", \"value\": \"AWI\", \"documentCount\": 25, \"selected\": false}, {\"label\": \"Deutsches Elektronen-Synchrotron DESY\", \"type\": \"radio\", \"value\": \"DESY\", \"documentCount\": 15, \"selected\": false}, {\"label\": \"Deutsches Krebsforschungszentrum\", \"type\": \"radio\", \"value\": \"DKFZ\", \"documentCount\": 23, \"selected\": false}, {\"label\": \"Deutsches Zentrum für Neurodegenerative Erkrankungen\", \"type\": \"radio\", \"value\": \"DZNE\", \"documentCount\": 18, \"selected\": false}, {\"label\": \"GFZ Helmholtz-Zentrum für Geoforschung\", \"type\": \"radio\", \"value\": \"GFZ\", \"documentCount\": 24, \"selected\": false}]}], \"facetsActive\": null, \"sorting\": [], \"allResultCount\": 303, \"currentSearch\": \"/api/v1/jobs/\", \"arguments\": null}}}]}, \"i18n\": [{\"languageId\": 0, \"locale\": \"de_DE.UTF-8\", \"title\": \"deutsch\", \"navigationTitle\": \"Deutsch\", \"twoLetterIsoCode\": \"de\", \"hreflang\": \"de-DE\", \"direction\": \"ltr\", \"flag\": \"flags-de\", \"link\": \"/api/v1/jobs/\", \"active\": 1, \"current\": 0, \"available\": 1}, {\"languageId\": 1, \"locale\": \"en_GB.UTF-8\", \"title\": \"englisch\", \"navigationTitle\": \"English\", \"twoLetterIsoCode\": \"en\", \"hreflang\": \"en-EN\", \"direction\": \"ltr\", \"flag\": \"flags-gb\", \"link\": \"/api/v1/en/jobs/\", \"active\": 0, \"current\": 0, \"available\": 1}]}"
+  }
+ ],
+ "erwartet": [
+  {
+   "id": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-029",
+   "url": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-029",
+   "title": "Studentische Pflichtpraktika sowie Grund-/Vorpraktikum m/w/d",
+   "location": "Standort: Jülich"
+  },
+  {
+   "id": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-030",
+   "url": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-030",
+   "title": "Studentische freiwillige, studienbegleitende Praktika von maximal drei Monaten Dauer",
+   "location": "Standort: Jülich"
+  },
+  {
+   "id": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-031",
+   "url": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-031",
+   "title": "Freiwillige Praktika ohne Studienbezug",
+   "location": "Standort: Jülich"
+  },
+  {
+   "id": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-033",
+   "url": "https://www.fz-juelich.de/de/karriere/stellenangebote/2024P-033",
+   "title": "Verpflichtende Praktika ohne Studienbezug m/w/d",
+   "location": "Standort: Jülich"
+  },
+  {
+   "id": "https://www.fz-juelich.de/de/karriere/stellenangebote/2023P-001",
+   "url": "https://www.fz-juelich.de/de/karriere/stellenangebote/2023P-001",
+   "title": "Schülerpflichtpraktikum (w/m/d)",
+   "location": "Standort: Jülich"
+  }
+ ]
+}

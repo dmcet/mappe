@@ -13,7 +13,10 @@ def _feld(obj, pfad: str):
     for teil in (pfad or "").split("."):
         if not teil:
             continue
-        obj = obj.get(teil) if isinstance(obj, dict) else None
+        if isinstance(obj, list):  # Helmholtz: content.colPos0.0.content… (Zahl = Stelle in der Liste)
+            obj = obj[int(teil)] if teil.isdigit() and int(teil) < len(obj) else None
+        else:
+            obj = obj.get(teil) if isinstance(obj, dict) else None
     return obj
 
 
