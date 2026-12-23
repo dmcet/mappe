@@ -98,7 +98,7 @@
 {"branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_muster": "AOK Rheinland-Pfalz/Saarland", "feed_typ": "aok", "feed_url": ["https://www.aok.de/karriere/applications.json"], "karriereseite": "https://www.aok.de/karriere/stellenangebote/", "name": "AOK Rheinland-Pfalz/Saarland"}
 {"branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_muster": "AOK Rheinland/Hamburg", "feed_typ": "aok", "feed_url": ["https://www.aok.de/karriere/applications.json"], "karriereseite": "https://www.aok.de/karriere/stellenangebote/", "name": "AOK Rheinland/Hamburg"}
 {"branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_muster": "AOK Sachsen-Anhalt", "feed_typ": "aok", "feed_url": ["https://www.aok.de/karriere/applications.json"], "karriereseite": "https://www.aok.de/karriere/stellenangebote/", "name": "AOK Sachsen-Anhalt"}
-{"feed_typ": "dvinci", "feed_url": ["https://karriere.aok-systems.de/jobPublication/list.json"], "name": "AOK Systems GmbH"}
+{"feed_typ": "dvinci", "feed_url": ["https://karriere.aok-systems.de/jobPublication/list.json"], "karriereseite": "https://www.aok-systems.de/karriere", "name": "AOK Systems GmbH"}
 {"ba_arbeitgeber": ["apetito"], "branche": "Lebensmittel – Konzern-IT", "karriereseite": "https://www.apetito.de/kontakt/karriere", "name": "apetito"}
 {"ba_arbeitgeber": ["apo.com Group", "Apo-Discounter", "apo.com"], "branche": "Abrechnungszentren und Apothekensoftware im Gesundheitswesen", "karriereseite": "https://apo.jobs.personio.de/", "name": "apo.com Group"}
 {"ba_arbeitgeber": ["Apollo-Optik Holding"], "feed_muster": "\\b(it|software|entwickler|developer|engineer|java|kotlin|backend|data|cloud|devops|architekt|sap)\\b", "feed_typ": "html", "feed_url": ["https://karriere.apollo.de/jobs/"], "karriereseite": "https://karriere.apollo.de/jobs/", "name": "Apollo-Optik (Zentrale)"}
@@ -124,7 +124,7 @@
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "successfactors", "feed_url": ["https://careers.astellas.com/search/?q=&locationsearch="], "karriereseite": "https://careers.astellas.com", "name": "Astellas"}
 {"branche": "Verteidigung, Luft- und Raumfahrtindustrie", "feed_typ": "html", "feed_url": ["https://www.astos.de/company/careers"], "karriereseite": "https://www.astos.de/company/careers", "name": "Astos Solutions"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "workday", "feed_url": ["https://astrazeneca.wd3.myworkdayjobs.com/Careers"], "karriereseite": "https://careers.astrazeneca.com", "name": "AstraZeneca"}
-{"feed_typ": "rss", "feed_url": ["https://karriere.astrum-it.de/jobs.rss"], "name": "ASTRUM IT"}
+{"feed_typ": "rss", "feed_url": ["https://karriere.astrum-it.de/jobs.rss"], "karriereseite": "https://www.astrum-it.de/karriere", "name": "ASTRUM IT"}
 {"ba_arbeitgeber": ["atacama Software"], "branche": "Gesetzliche Krankenkassen & Kassen-IT", "feed_typ": "softgarden", "feed_url": ["https://karriere.atacama.de/"], "karriereseite": "https://karriere.atacama.de/", "name": "atacama Software GmbH"}
 {"ba_arbeitgeber": ["ATLAS ELEKTRONIK"], "branche": "Verteidigung, Luft- und Raumfahrtindustrie", "feed_typ": "html", "feed_url": ["https://jobs.tkmsgroup.com/de"], "karriereseite": "https://jobs.tkmsgroup.com/de", "name": "ATLAS ELEKTRONIK (TKMS-Gruppe)"}
 {"branche": "Entwicklerwerkzeuge, Middleware & JVM-Ökosystem", "feed_typ": "html", "feed_url": ["https://www.atlassian.com/company/careers/all-jobs"], "karriereseite": "https://www.atlassian.com/company/careers/all-jobs", "name": "Atlassian"}
