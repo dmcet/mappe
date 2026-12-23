@@ -42,7 +42,7 @@ def fetch_ba(cfg: dict, log: list) -> list[dict]:
     base = {"angebotsart": 1, "veroeffentlichtseit": cfg["max_age_days"], "size": 100, "page": 1,
             # serverseitig: keine Zeitarbeit (ANÜ), keine private Arbeitsvermittlung
             "zeitarbeit": "false", "pav": "false"}
-    titles = [*cfg["titles"], *[t for t in cfg.get("android_titles", []) if t not in cfg["titles"]]]
+    titles = [*cfg["titles"], *[t for t in (cfg.get("nebenliste") or {}).get("titles", []) if t not in cfg["titles"]]]
     runs = [(t, p, r) for t in titles for p, r in cfg["places"]]
     runs += [(t, None, None) for t in titles]  # bundesweit, nur mit Homeoffice
     for title, place, radius in runs:
