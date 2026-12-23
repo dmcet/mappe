@@ -134,9 +134,37 @@ ANCHOR = re.compile(r"<a\b([^>]*)>(.*?)</a>", re.I | re.S)
 HREF = re.compile(r"""href\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", re.I)
 GENDER = re.compile(r"\(\s*(?:[mwfdxi]\s*/\s*){2,3}[mwfdxi]\s*\)|\b(?:m/w/d|w/m/d|m/f/d|f/m/d|d/m/w|w/d/m|m/w/x|w/m/x)\b|"
                     r"\(\s*(?:all genders|gn\*?|alle geschlechter)\s*\)|\*in\b|:in\b|/-?in\b", re.I)
-BERUF = re.compile(r"entwickler|developer|engineer|architekt|architect|software|informatik|programmier|"
-                   r"consultant|berater|administrator|referent|sachbearbeit|spezialist|specialist|manager|"
-                   r"leiter|lead\b|analyst|tester|scrum|product owner|devops|werkstudent|praktik|ausbildung", re.I)
+# Berufswörter: woran der Leser für Karriereseiten und die Abnahme einer Quelle einen Stellentitel erkennen, wenn die
+# Gender-Kennung fehlt. Für alle Berufe, nicht nur Büro und IT. Bewusst eng gefasst, wo ein Wort auch in der Navigation
+# einer Firmenseite steht ("Wasserkraft", "Anleitung", "Bürgermeister", "Techniker Krankenkasse", "Pädagogik"):
+# tests/test_sammler.py, Klasse Berufswoerter, hält beide Listen fest. Reicht das für eine Quelle nicht, nimmt
+# feed_param.alle_titel mit feed_muster jeden Link.
+BERUF = re.compile(
+    # Büro, IT, Verwaltung
+    r"entwickler|developer|engineer|architekt|architect|software|informatik|programmier|"
+    r"consultant|berater|administrator|referent|sachbearbeit|spezialist|specialist|manager|"
+    r"leiter|lead\b|analyst|tester|scrum|product owner|devops|werkstudent|praktik|ausbildung|"
+    r"kaufmann|kauffrau|kaufleute|buchhalter|controller\b|\w+prüfer(?:in)?\b|jurist(?:in)?\b|sekretär|"
+    r"redakteur|designer(?:in)?\b|koordinator|coordinator|einkäufer|\w+wirt(?:in)?\b|"
+    # Gesundheit, Soziales, Bildung
+    r"(?:fach|hilfs|pflege|lehr|reinigungs|service|büro|führungs|nachwuchs|betreuungs|küchen|verkaufs|sicherheits|"
+    r"aushilfs|schreib|assistenz|produktions|lager|honorar|zusatz|präsenz)kr(?:aft|äfte)\b|"
+    r"pfleger(?:in)?\b|krankenschwester|hebamme|\b(?:\w+)?(?:arzt|ärztin|ärzte)\b|therapeut(?:in|en)?\b|sanitäter|"
+    r"erzieher(?:in)?\b|pädagog(?:e|in|en)\b|\w+lehrer(?:in)?\b|dozent(?:in)?\b|\w*helfer(?:in)?\b|"
+    r"assisten(?:t|tin|z)\b|\bassistant\b|apotheker|laborant|"
+    # Technik, Handwerk, Logistik, Handel, Gastronomie
+    r"techniker(?:in)?\b(?! krankenkasse)|technician|mechaniker|mechatroniker|elektriker|elektroniker|monteur|"
+    r"installateur|schlosser|schweißer|\w+(?<!bürger)meister(?:in)?\b|\w+führer(?:in)?\b|\w*fahrer(?:in)?\b|"
+    r"tischler|schreiner|maurer|\bmaler(?:in)?\b|lackierer|dachdecker|zimmerer|klempner|\w+leger(?:in)?\b|"
+    r"\w+bauer(?:in)?\b|\w+macher(?:in)?\b|bäcker|konditor|metzger|fleischer|friseur|gärtner|"
+    r"köchin|\w+koch\b|\bkoch\s*[/(]|kellner|lagerist|logistiker|disponent|verkäufer|kassierer|"
+    # Wissenschaft, Leitung, Einstieg, englische Titel
+    r"ingenieur|wissenschaftl|scientist|researcher|chemiker|physiker|biolog(?:e|in)\b|"
+    r"(?:team|abteilungs|bereichs|gruppen|projekt|pflegedienst|stations|schicht|filial|markt|küchen|bau|werk|betriebs|"
+    r"einrichtungs|kita|schul|heim|wohnbereichs|praxis|standort|niederlassungs|sachgebiets|referats|amts|haus)leitung\b|"
+    r"aushilfe|minijob|trainee|volontär|auszubildende|azubi|duales studium|"
+    r"\bnurse\b|\bteacher\b|accountant|\bofficer\b|\bclerk\b|\boperator\b|supervisor|recruiter|\bdirector\b|\bhead of\b",
+    re.I)
 
 
 def _muster_passt(feed: dict, *texte) -> bool:
