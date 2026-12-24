@@ -9,7 +9,7 @@ import urllib.parse
 import urllib.request
 
 from .. import netz
-from ..basis import _feed_hit, _remote_from_location, _sf_date, _sf_text
+from ..basis import _feed_hit, _remote_from_location, _sf_date, _sf_text, link_basis
 
 
 # SAP SuccessFactors Career Site Builder: Suchseite /search/?q=…&locationsearch=… ist serverseitig
@@ -22,6 +22,7 @@ SF_SPAN = '<span\\b[^>]*class="[^"]*{}[^"]*"[^>]*>(.*?)</span>'
 
 def parse_successfactors(html_text: str, feed: dict, base_url: str) -> list[dict]:
     out, seen = [], set()
+    base_url = link_basis(html_text, base_url)
     rows = SF_ROW.findall(html_text) or [html_text]  # ohne Tabelle: nur die Titel-Links
     for row in rows:
         for m in SF_TITLE.finditer(row):

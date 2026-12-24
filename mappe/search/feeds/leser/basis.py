@@ -65,6 +65,17 @@ def _feed_hit(feed: dict, ftype: str, **kw) -> dict:
     return h
 
 
+BASE_TAG = re.compile(r"<base\b([^>]*)>", re.I)
+
+
+def link_basis(html_text: str, base_url: str) -> str:
+    """Adresse, gegen die relative Links einer Seite gelten: <base href>, wenn die Seite eins setzt, sonst ihre eigene."""
+    for m in BASE_TAG.finditer(re.sub(r"<!--.*?-->", "", html_text or "", flags=re.S)):
+        if (h := HREF.search(m.group(1))):
+            return urllib.parse.urljoin(base_url, html.unescape(next((g for g in h.groups() if g), "")).strip())
+    return base_url
+
+
 def _remote_from_location(loc: str) -> str | None:
     return "remote" if GERMANY_WIDE.search(loc or "") else None
 

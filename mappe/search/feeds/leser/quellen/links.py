@@ -9,7 +9,7 @@ import re
 import urllib.parse
 import urllib.request
 
-from ..basis import ANCHOR, BERUF, GENDER, HREF, REXX_HEAD, _feed_hit, _param
+from ..basis import ANCHOR, BERUF, GENDER, HREF, REXX_HEAD, _feed_hit, _param, link_basis
 
 
 LABEL = re.compile(r"""\b(?:aria-label|title)\s*=\s*(?:"([^"]*)"|'([^']*)')""", re.I)
@@ -24,7 +24,7 @@ def parse_links(html_text: str, feed: dict, base_url: str, muster: str | None = 
     Berufswort im Text plus eine Adresse, die nach Detailseite aussieht. Mit muster: nur Links, auf
     deren Adresse oder Text der Ausdruck passt (und die nach einer Stelle aussehen)."""
     out, seen = [], set()
-    base = urllib.parse.urlparse(base_url)
+    base, basis = urllib.parse.urlparse(base_url), link_basis(html_text, base_url)
     rx = re.compile(muster, re.I) if muster else None
     for treffer in ANCHOR.finditer(html_text):
         attrs, inner = treffer.group(1), treffer.group(2)
@@ -32,7 +32,7 @@ def parse_links(html_text: str, feed: dict, base_url: str, muster: str | None = 
         href = html.unescape(next((g for g in m.groups() if g), "")).strip() if m else ""
         if not href or href.startswith(("#", "mailto:", "tel:", "javascript:")):
             continue
-        url = urllib.parse.urljoin(base_url, href)
+        url = urllib.parse.urljoin(basis, href)
         u = urllib.parse.urlparse(url)
         if u.scheme not in ("http", "https") or (u.netloc == base.netloc and u.path.rstrip("/") == base.path.rstrip("/") and not u.query):
             continue

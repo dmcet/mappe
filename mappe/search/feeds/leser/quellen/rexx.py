@@ -7,7 +7,7 @@ import re
 import urllib.parse
 import urllib.request
 
-from ..basis import REXX_HEAD, _feed_hit, _remote_from_location, fetch_seiten
+from ..basis import REXX_HEAD, _feed_hit, _remote_from_location, fetch_seiten, link_basis
 
 
 # rexx-Portale: jede Stelle hat eine eigene Seite ".../<Titel>-de-j<Nummer>.html" (auch -en-j…, Paessler: -eng-j…)
@@ -18,6 +18,7 @@ REXX_INFO = re.compile(r'<div\b[^>]*class="[^"]*info_item[^"]*"[^>]*>(.*?)</div>
 def parse_rexx(html_text: str, feed: dict, base_url: str) -> list[dict]:
     """Stellenliste eines rexx-Portals aus dem HTML (ohne Browser). Ort steht nicht verlässlich im Link."""
     out, seen = [], set()
+    base_url = link_basis(html_text, base_url)
     for href, jid, inner in REXX_LINK.findall(html_text):
         # Steht der Titel als Überschrift im Link (ADAC: <h2 class="title">, darunter Ort, Gesellschaft, Kategorie),
         # nur die Überschrift nehmen; der erste Info-Kasten danach ist der Ort
