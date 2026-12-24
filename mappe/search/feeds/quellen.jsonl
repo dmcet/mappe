@@ -436,7 +436,7 @@
 {"feed_muster": "/project/", "feed_typ": "html", "feed_url": ["https://www.cryptovision.com/de/karriere/"], "karriereseite": "https://www.cryptovision.com/de/karriere/", "name": "cv cryptovision"}
 {"branche": "IT-Sicherheit", "feed_typ": "personio", "feed_url": ["https://cyan.jobs.personio.com/xml"], "karriereseite": "https://cyan.jobs.personio.com/", "name": "cyan Security Group GmbH"}
 {"ba_arbeitgeber": ["Cyberport"], "branche": "Handel Non-Food – Konzern- und Verbund-IT", "feed_typ": "rexx", "feed_url": ["https://karriere.cyberport.de/stellenangebote.html"], "karriereseite": "https://karriere.cyberport.de/", "name": "Cyberport GmbH"}
-{"feed_typ": "personio", "feed_url": ["https://d-velop.jobs.personio.de/xml"], "karriereseite": "https://karriere.d-velop.de/stellenanzeigen/", "name": "d.velop"}
+{"feed_muster": "/career/", "feed_param": {"seite": "_paged"}, "feed_typ": "html", "feed_url": ["https://karriere.d-velop.de/stellenanzeigen/"], "karriereseite": "https://karriere.d-velop.de/stellenanzeigen/", "name": "d.velop"}
 {"ba_arbeitgeber": ["DAAD"], "branche": "Hochschul- & Wissenschafts-IT", "feed_typ": "successfactors", "feed_url": ["https://karriere.daad.de/search/?q=&locationsearch="], "karriereseite": "https://karriere.daad.de/", "name": "DAAD (Deutscher Akademischer Austauschdienst)"}
 {"feed_typ": "successfactors", "feed_url": ["https://careers.dachser.com/go/ITD/9193455/"], "karriereseite": "https://careers.dachser.com/", "name": "Dachser"}
 {"ba_arbeitgeber": ["DAK-Gesundheit"], "feed_typ": "successfactors", "feed_url": ["https://karriere.dak.de/search/?q=&locationsearch="], "karriereseite": "https://karriere.dak.de/go/Stellenangebote/9002455/", "name": "DAK-Gesundheit"}

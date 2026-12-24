@@ -8,7 +8,7 @@ import time
 import urllib.parse
 
 from .. import netz
-from ..basis import _feed_hit, _remote_from_location
+from ..basis import _feed_hit, _remote_from_location, link_basis
 
 # Titel-Link einer Stelle: <a … href="…/JobDetail/<slug>/<id>">Titel</a>; "Apply"/"Share" zeigen auf andere Adressen
 TITEL = re.compile(r'<a\b[^>]*href="(?P<url>[^"]*/JobDetail/[^"]*?/(?P<id>\d+))"[^>]*>(?P<titel>.*?)</a>', re.I | re.S)
@@ -24,6 +24,7 @@ def parse_avature(text: str, feed: dict, basis: str) -> list[dict]:
     """Avature-Stellenliste (…/careers/SearchJobs): je Stelle ein Titel-Link auf JobDetail/<slug>/<id>; die Unterzeile
     danach (Bereich | Land | Ort | Gesellschaft) wird als Ort genommen."""
     out, ids = [], set()
+    basis = link_basis(text, basis)
     treffer = list(TITEL.finditer(text))
     for i, m in enumerate(treffer):
         title = _text(m.group("titel"))
