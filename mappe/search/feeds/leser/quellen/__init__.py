@@ -180,12 +180,15 @@ def _ashby(feed: dict) -> list[dict]:
     return parse_ashby(netz.get_json(f"https://api.ashbyhq.com/posting-api/job-board/{firma}"), feed)
 
 
+JSON_SEITEN = 200  # nur als Bremse, falls eine Seite nie endet; Malteser hat 43 Seiten zu 25 Stellen
+
+
 def _json(feed: dict) -> list[dict]:
     url = feed["url"]
     if "{seite}" not in url:
         return parse_json_liste(netz.get_json(url), feed)
     hits, ids = [], set()  # TÜV NORD: Seiten über {seite} in der Adresse (1, 2, …) bis keine neue Stelle kommt
-    for n in range(1, 41):
+    for n in range(1, JSON_SEITEN + 1):
         neu = [h for h in parse_json_liste(netz.get_json(url.replace("{seite}", str(n))), feed) if h["id"] not in ids]
         if not neu:
             break
