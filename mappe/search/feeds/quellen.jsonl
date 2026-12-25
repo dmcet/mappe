@@ -2502,7 +2502,7 @@
 {"ba_arbeitgeber": ["Westfalenbahn"], "branche": "Bahn & öffentlicher Verkehr", "feed_typ": "html", "feed_url": ["https://www.westfalenbahn.de/erreichbar/job-und-karriere/"], "karriereseite": "https://www.westfalenbahn.de/erreichbar/job-und-karriere/", "name": "Westfalenbahn"}
 {"ba_arbeitgeber": ["Westfleisch"], "branche": "Lebensmittel – Konzern-IT", "feed_typ": "html", "feed_url": ["https://karriere.westfleisch.de/jobs"], "karriereseite": "https://karriere.westfleisch.de/jobs", "name": "Westfleisch"}
 {"feed_typ": "successfactors", "feed_url": ["https://careers.westinghousenuclear.com/search/?q=&locationsearch=Germany"], "karriereseite": "https://careers.westinghousenuclear.com/search/?q=&locationsearch=Germany", "name": "Westinghouse Electric Germany"}
-{"feed_muster": "/karriere/job/(?!initiativ)", "feed_typ": "html", "feed_url": ["https://www.westlotto.de/karriere/jobboerse/"], "karriereseite": "https://www.westlotto.de/karriere/", "name": "WestLotto"}
+{"ba_arbeitgeber": ["Westdeutsche Lotterie"], "feed_muster": "/karriere/job/(?!initiativ)", "feed_typ": "html", "feed_url": ["https://www.westlotto.de/karriere/jobboerse/"], "karriereseite": "https://www.westlotto.de/karriere/", "name": "WestLotto"}
 {"ba_arbeitgeber": ["Westnetz"], "branche": "Energieversorger & Netzbetreiber", "name": "Westnetz"}
 {"ba_arbeitgeber": ["WetterOnline"], "branche": "Großforschung, Wetter und Raumfahrt", "karriereseite": "https://wo.wetteronline.de/en/career", "name": "WetterOnline"}
 {"branche": "Banken & Versicherungen inkl. Banken-IT", "feed_typ": "successfactors", "feed_url": ["https://stellenangebote.wgv.de/search/?q=&locationsearch="], "karriereseite": "https://karriere.wgv.de/", "name": "WGV Versicherungen"}
