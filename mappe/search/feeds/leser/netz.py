@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import gzip
-import http.client
 import http.cookiejar
 import json
 import time
@@ -16,24 +15,18 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; mappe/0.1; personal job search too
 
 def _fetch(url: str, headers: dict | None = None, data: bytes | None = None, retries: int = 2) -> bytes:
     last = None
-    gzip_noetig = False
     for attempt in range(retries + 1):
         try:
-            h = dict(headers or UA)
-            if gzip_noetig:
-                # Manche Server brechen große unkomprimierte Antworten ab (CHECK24, 02.12.2026: IncompleteRead
-                # bei ~130 KB); komprimiert kommt die Seite vollständig.
-                h["Accept-Encoding"] = "gzip"
+            # Immer komprimiert anfragen. Ohne diese Zeile meldet Python "Accept-Encoding: identity": Manche Server
+            # brechen große unkomprimierte Antworten ab (CHECK24, 02.12.2026: IncompleteRead bei ~130 KB), und die
+            # Workday-Portale beantworten solche Abrufe mit "429 Too Many Requests" (25.12.2026).
+            h = {"Accept-Encoding": "gzip", **(headers or UA)}
             req = urllib.request.Request(url, headers=h, data=data)
             with urllib.request.urlopen(req, timeout=30) as r:
                 body = r.read()
                 if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
                     body = gzip.decompress(body)
                 return body
-        except http.client.IncompleteRead as e:
-            last = e
-            gzip_noetig = True
-            time.sleep(2 * (attempt + 1))
         except Exception as e:  # noqa: BLE001 - eine Quelle darf den Lauf nicht stoppen
             last = e
             time.sleep(2 * (attempt + 1))
