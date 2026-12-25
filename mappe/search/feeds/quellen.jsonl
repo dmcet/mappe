@@ -1569,7 +1569,7 @@
 {"ba_arbeitgeber": ["Mollie"], "branche": "Finanzmarkt- & Zahlungsinfrastruktur", "feed_typ": "ashby", "feed_url": ["https://jobs.ashbyhq.com/mollie"], "karriereseite": "https://jobs.mollie.com", "name": "Mollie"}
 {"ba_arbeitgeber": ["Mondelez"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.mondelezinternational.com/careers/", "name": "Mondelez Deutschland"}
 {"branche": "Entwicklerwerkzeuge, Middleware & JVM-Ökosystem", "feed_typ": "greenhouse", "feed_url": ["https://boards-api.greenhouse.io/v1/boards/mongodb/jobs"], "karriereseite": "https://www.mongodb.com/company/careers/see-jobs", "name": "MongoDB"}
-{"ba_arbeitgeber": ["Moog"], "branche": "Verteidigung, Luft- und Raumfahrtindustrie", "karriereseite": "https://www.moog.com/careers.html", "name": "Moog GmbH (Böblingen)"}
+{"ba_arbeitgeber": ["Moog"], "branche": "Verteidigung, Luft- und Raumfahrtindustrie", "feed_typ": "workday", "feed_url": ["https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site"], "karriereseite": "https://www.moog.com/careers.html", "name": "Moog GmbH (Böblingen)"}
 {"ba_arbeitgeber": ["Motel One"], "branche": "Touristik, Reise & Ticketing", "karriereseite": "https://jobs.motel-one.com/", "name": "Motel One Group"}
 {"branche": "Fertigungs-IT, MES & CAD/CAM-Software", "feed_typ": "myjobshop", "feed_url": ["https://jobs.mpdv.com/search"], "karriereseite": "https://www.mpdv.com/karriere/", "name": "MPDV"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "workday", "feed_url": ["https://msd.wd5.myworkdayjobs.com/SearchJobs"], "karriereseite": "https://jobs.msd.com", "name": "MSD Sharp & Dohme"}
@@ -1841,7 +1841,7 @@
 {"ba_arbeitgeber": ["Boorberg"], "branche": "Bildungs- & Fachverlage mit Digitalplattformen", "karriereseite": "https://www.boorberg.de", "name": "Richard Boorberg Verlag"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "sfunify", "feed_url": ["https://jobs.richard-wolf.com/"], "karriereseite": "https://jobs.richard-wolf.com/", "name": "Richard Wolf"}
 {"ba_arbeitgeber": ["Richter+Frenzel"], "branche": "Technischer Großhandel & B2B-Handel", "feed_typ": "html", "feed_url": ["https://www.richter-frenzel.de/unternehmen/karriere/stellenangebote-bei-r-f"], "karriereseite": "https://www.richter-frenzel.de/unternehmen/karriere/stellenangebote-bei-r-f", "name": "Richter+Frenzel"}
-{"branche": "Öffentlich-rechtlicher Rundfunk", "feed_muster": "/(jobs|stellen)/[a-z]", "feed_param": {"seite": "paged"}, "feed_typ": "html", "feed_url": ["https://www.riedel.net/career/"], "karriereseite": "https://www.riedel.net/career/", "name": "Riedel Communications"}
+{"branche": "Öffentlich-rechtlicher Rundfunk", "feed_muster": "/(jobs|stellen)/[a-z]", "feed_typ": "html", "feed_url": ["https://www.riedel.net/career/"], "karriereseite": "https://www.riedel.net/career/", "name": "Riedel Communications"}
 {"branche": "Logistik & Post", "feed_muster": "/companies/riege/\\d+", "feed_typ": "html", "feed_url": ["https://join.com/companies/riege"], "karriereseite": "https://join.com/companies/riege", "name": "Riege Software International GmbH"}
 {"feed_typ": "successfactors", "feed_url": ["https://jobsearch.createyourowncareer.com/Riverty/search/?q=&locationsearch=Germany"], "karriereseite": "https://jobsearch.createyourowncareer.com/Riverty/search/", "name": "Riverty (Bertelsmann)"}
 {"branche": "Fachsoftware Steuer/Recht/Buchhaltung/Verwaltung", "feed_muster": "bewerbermanagement\\.net/jobposting/", "feed_typ": "html", "feed_url": ["https://riwa.de/karriere/"], "karriereseite": "https://riwa.de/karriere/", "name": "RIWA GmbH"}
@@ -2250,7 +2250,7 @@
 {"ba_arbeitgeber": ["TenneT TSO"], "name": "TenneT TSO GmbH"}
 {"ba_arbeitgeber": ["Terma"], "branche": "Verteidigung, Luft- und Raumfahrtindustrie", "karriereseite": "https://www.terma.com/careers/", "name": "Terma GmbH"}
 {"ba_arbeitgeber": ["Terraplan"], "karriereseite": "https://www.terraplan.com/", "name": "Terraplan GmbH & Co. KG"}
-{"ba_arbeitgeber": ["tesa"], "ba_ohne": ["Randstad"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.tesa.com/de-de/karriere", "name": "tesa"}
+{"ba_arbeitgeber": ["tesa"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.tesa.com/de-de/karriere", "name": "tesa"}
 {"branche": "Großforschung, Wetter und Raumfahrt", "feed_typ": "workday", "feed_url": ["https://ag.wd3.myworkdayjobs.com/Airbus?locations=f5811cef9cb50118ca5ff56a4c0af44a&locations=f5811cef9cb501008f6f2e6a4c0a6548"], "karriereseite": "https://www.tesat.de/career", "name": "Tesat-Spacecom GmbH & Co. KG"}
 {"ba_arbeitgeber": ["Tessloff"], "branche": "Bildungs- & Fachverlage mit Digitalplattformen", "karriereseite": "https://www.tessloff.com", "name": "Tessloff Verlag"}
 {"ba_arbeitgeber": ["Testo SE", "Testo Industrial Services"], "branche": "Messtechnik", "karriereseite": "https://www.testo.com/de-DE/karriere", "name": "Testo SE & Co. KGaA"}
