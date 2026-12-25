@@ -1423,6 +1423,7 @@
 {"ba_arbeitgeber": ["LMU Klinikum", "Klinikum der Universität München"], "branche": "Krankenhaus-IT & Klinik-Software", "feed_param": {"id": "id", "link": "https://www.lmu-klinikum.de{url}", "titel": "job_title"}, "feed_typ": "json", "feed_url": ["https://www.lmu-klinikum.de/api/v1/career/search.json"], "karriereseite": "https://www.lmu-klinikum.de/jobs", "name": "LMU Klinikum München"}
 {"ba_arbeitgeber": ["LOBBE"], "branche": "Wasser, Entsorgung & kommunale Unternehmen", "feed_typ": "html", "feed_url": ["https://www.lobbe.de/karriere/stellenangebote/"], "karriereseite": "https://www.lobbe.de/karriere/stellenangebote/", "name": "LOBBE Gruppe"}
 {"ba_arbeitgeber": ["Lobster DATA"], "branche": "Unternehmenssoftware-Hersteller", "feed_typ": "personio", "feed_url": ["https://lobster-data-gmbh.jobs.personio.com/xml"], "karriereseite": "https://lobster-data-gmbh.jobs.personio.com", "name": "Lobster DATA GmbH"}
+{"ba_arbeitgeber": ["Loewe"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.loewe.tv/de/karriere", "name": "Loewe Technology"}
 {"ba_arbeitgeber": ["LogPay"], "branche": "Finanzmarkt- & Zahlungsinfrastruktur", "feed_typ": "html", "feed_url": ["https://app.hrlab.de/de/jobs/logpay_financial_services_gmbh?raw_layout=&channel_id=74"], "karriereseite": "https://www.logpay.de/ueber-logpay/karriere.html", "name": "LogPay Financial Services GmbH"}
 {"ba_arbeitgeber": ["Logwin"], "branche": "Logistik & Post", "karriereseite": "https://www.logwin-logistics.com/people/entry/career-entry", "name": "Logwin"}
 {"branche": "Medizin/Medizintechnik & Chemie/Pharma", "feed_typ": "sfunify", "feed_url": ["https://jobs.lohmann-rauscher.com/"], "karriereseite": "https://jobs.lohmann-rauscher.com/", "name": "Lohmann & Rauscher"}
@@ -1608,6 +1609,7 @@
 {"ba_arbeitgeber": ["Nestlé"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.nestle.de/jobs", "name": "Nestlé Deutschland"}
 {"ba_arbeitgeber": ["NetAachen"], "branche": "Telekommunikation", "feed_typ": "html", "feed_url": ["https://netaachen-unternehmen.de/karriere-stellenangebote/"], "karriereseite": "https://netaachen-unternehmen.de/karriere", "name": "NetAachen"}
 {"branche": "Telekommunikation", "feed_muster": "/stellen/", "feed_typ": "html", "feed_url": ["https://netcologne-unternehmen.de/karriere/stellenangebote/"], "karriereseite": "https://netcologne-unternehmen.de/karriere/stellenangebote/", "name": "NetCologne GmbH"}
+{"ba_arbeitgeber": ["NetCom"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://www.netcom-bw.de/karriere", "name": "NetCom BW"}
 {"ba_arbeitgeber": ["netcup"], "branche": "Internet-Infrastruktur & Hosting", "karriereseite": "https://www.netcup.com/de/jobs", "name": "netcup GmbH (ANEXIA-Gruppe)"}
 {"branche": "Banken & Versicherungen inkl. Banken-IT", "feed_typ": "html", "feed_url": ["https://jobs.netfonds.de/de"], "karriereseite": "https://www.netfonds.de/karriere", "name": "Netfonds AG"}
 {"ba_arbeitgeber": ["Netto Marken-Discount"], "ba_was": ["Entwickler", "Software", "Informatik", "IT"], "branche": "Lebensmittel – Konzern-IT", "karriereseite": "https://www.netto-online.de/karriere", "name": "Netto Marken-Discount"}
@@ -1807,6 +1809,7 @@
 {"branche": "Behörden & Landes-/Bundes-IT", "feed_typ": "html", "feed_url": ["https://rechnungshof.baden-wuerttemberg.de/karriere/stellenangebote"], "karriereseite": "https://rechnungshof.baden-wuerttemberg.de/karriere/stellenangebote", "name": "Rechnungshof Baden-Württemberg"}
 {"branche": "Entwicklerwerkzeuge, Middleware & JVM-Ökosystem", "feed_typ": "workday", "feed_url": ["https://redhat.wd5.myworkdayjobs.com/jobs"], "karriereseite": "https://careers.redhat.com/", "name": "Red Hat"}
 {"feed_typ": "smartrecruiters", "feed_url": ["https://jobs.smartrecruiters.com/redcare-pharmacy"], "name": "Redcare Pharmacy"}
+{"ba_arbeitgeber": ["Reemtsma"], "branche": "Konsumgüter-Konzern-IT", "karriereseite": "https://www.reemtsma.com/", "name": "Reemtsma"}
 {"branche": "Software für die Energiewirtschaft", "feed_typ": "personio", "feed_url": ["https://reev.jobs.personio.de/xml"], "karriereseite": "https://reev.jobs.personio.de/", "name": "reev GmbH"}
 {"ba_arbeitgeber": ["Regierung von Mittelfranken"], "branche": "Kommunalverwaltungen", "karriereseite": "https://www.regierung.mittelfranken.bayern.de/", "name": "Regierung von Mittelfranken"}
 {"feed_param": {"key": "abc9316cbd49d4332c54d691cfc75eb25043f709"}, "feed_typ": "bite", "feed_url": ["https://www.regioit.de/karriere/aktuelle-stellenangebote"], "karriereseite": "https://www.regioit.de/karriere/aktuelle-stellenangebote", "name": "regio iT (inkl. votegroup)"}
