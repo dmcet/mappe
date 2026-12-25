@@ -63,6 +63,20 @@ def _walk_facets(facets: list) -> list[dict]:
     return out
 
 
+# Standorte mit Länderkürzel am Ende: "Böblingen, DE" ist Inland, "Tewkesbury, GBR" Ausland. Das allgemeine Muster hält
+# jedes Kürzel aus zwei Buchstaben für einen US-Bundesstaat und kennt die aus drei Buchstaben nicht.
+INLAND = re.compile(r"(?:,\s*(?:DE|DEU)|\bgermany|\bdeutschland)\s*$", re.I)
+LAND3 = re.compile(r",\s*[A-Z]{3}\s*$")
+
+
+def ausland(ort: str) -> bool:
+    """Ob ein Standort einer Workday-Facette erkennbar im Ausland liegt."""
+    ort = ort or ""
+    if INLAND.search(ort):
+        return False
+    return bool(LAND3.search(ort) or FOREIGN.search(ort))
+
+
 def workday_germany_facet(facets: list) -> dict | None:
     """Facette, die auf Deutschland einschränkt: Länderfacette, sonst deutsche Standorte. None: die Karriereseite
     hat erkennbar nur Stellen im Ausland (Fluence, 16.12.2026: sonst kamen alle Auslandsstellen)."""
@@ -79,7 +93,7 @@ def workday_germany_facet(facets: list) -> dict | None:
             vals = f.get("values") or []
             # Nur einschränken, wenn es erkennbar Auslandsorte gibt; dann alle anderen Orte behalten. EWE hat nur deutsche
             # Orte, viele davon unbekannt (Oldenburg, Aurich): früher blieben nur die bekannten (Berlin, Bremen) übrig.
-            ids = [v["id"] for v in vals if not FOREIGN.search(v.get("descriptor") or "")]
+            ids = [v["id"] for v in vals if not ausland(v.get("descriptor"))]
             if ids and len(ids) < len(vals):
                 return {"locations": ids}
             if vals and not ids:
